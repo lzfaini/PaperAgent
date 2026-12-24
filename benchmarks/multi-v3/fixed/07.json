@@ -1,0 +1,286 @@
+{
+  "question": "比较 agentbench 和 agentboard 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "agentbench",
+      "cid": "agentbench:0014:c532eac8626b",
+      "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types"
+    },
+    {
+      "pid": "agentboard",
+      "cid": "agentboard:0001:24b8f190aea8",
+      "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+    }
+  ],
+  "direct": {
+    "result": "AgentBench 提出将大语言模型作为智能体评估的概念并定义八类环境；AgentBoard 则提供配套的开源评估框架以支持分析性评估。",
+    "seconds": 0.8436,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 232,
+      "output_tokens": 46,
+      "total_tokens": 278,
+      "peak_input_tokens": 232,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 232,
+          "output_tokens": 46,
+          "estimated_input_tokens": 147
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "agentbench",
+        "cid": "agentbench:0014:c532eac8626b",
+        "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types",
+        "finding": "AGENTBENCH 通过引入评估大语言模型作为智能体的概念，提出了一套标准化的综合基准测试框架。",
+        "ms": 765
+      },
+      {
+        "pid": "agentboard",
+        "cid": "agentboard:0001:24b8f190aea8",
+        "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents",
+        "finding": "AGENTBOARD 是一个开创性的综合基准测试和开源评估框架，专门针对分析性评估大语言模型智能体而设计。",
+        "ms": 1585
+      }
+    ],
+    "seconds": 1.5868,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 318,
+      "output_tokens": 89,
+      "total_tokens": 407,
+      "peak_input_tokens": 165,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 165,
+          "output_tokens": 40,
+          "estimated_input_tokens": 80
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 153,
+          "output_tokens": 49,
+          "estimated_input_tokens": 74
+        }
+      ]
+    }
+  },
+  "serial": {
+    "result": [
+      {
+        "pid": "agentbench",
+        "cid": "agentbench:0014:c532eac8626b",
+        "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types",
+        "finding": "AGENTBENCH 通过引入评估大语言模型作为智能体的概念，提出了一套标准化的综合基准测试框架。",
+        "ms": 715
+      },
+      {
+        "pid": "agentboard",
+        "cid": "agentboard:0001:24b8f190aea8",
+        "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents",
+        "finding": "AGENTBOARD 是一个开创性的综合基准测试和开源评估框架，专门针对分析性评估大语言模型智能体而设计。",
+        "ms": 927
+      }
+    ],
+    "seconds": 1.6429,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 318,
+      "output_tokens": 89,
+      "total_tokens": 407,
+      "peak_input_tokens": 165,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 165,
+          "output_tokens": 40,
+          "estimated_input_tokens": 80
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 153,
+          "output_tokens": 49,
+          "estimated_input_tokens": 74
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "AgentBench 提出将 LLM 作为智能体评估的概念并定义八类环境；AgentBoard 则提供配套的开源评估框架以支持分析性评估。",
+    "seconds": 0.8446,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 289,
+      "output_tokens": 46,
+      "total_tokens": 335,
+      "peak_input_tokens": 289,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 289,
+          "output_tokens": 46,
+          "estimated_input_tokens": 237
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "AgentBench 提出将 LLM 作为智能体评估的概念并定义八类环境；AgentBoard 则提供配套的开源评估框架以支持分析性评估。",
+          "quotes": [
+            {
+              "citation": "[agentbench/agentbench:0014:c532eac8626b]",
+              "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types"
+            },
+            {
+              "citation": "[agentboard/agentboard:0001:24b8f190aea8]",
+              "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "AgentBench 定义八类环境有依据，AgentBoard 提供配套开源框架及支持分析性评估均有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "contradiction",
+            "scores": {
+              "entailment": 0.10126610845327377,
+              "neutral": 0.19678032398223877,
+              "contradiction": 0.7019535899162292
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 65
+      }
+    },
+    "seconds": 1.1549,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 252,
+      "output_tokens": 43,
+      "total_tokens": 295,
+      "peak_input_tokens": 252,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 252,
+          "output_tokens": 43,
+          "estimated_input_tokens": 177
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 1409,
+    "output_tokens": 313,
+    "total_tokens": 1722,
+    "peak_input_tokens": 289,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 232,
+        "output_tokens": 46,
+        "estimated_input_tokens": 147
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 165,
+        "output_tokens": 40,
+        "estimated_input_tokens": 80
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 153,
+        "output_tokens": 49,
+        "estimated_input_tokens": 74
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 165,
+        "output_tokens": 40,
+        "estimated_input_tokens": 80
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 153,
+        "output_tokens": 49,
+        "estimated_input_tokens": 74
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 289,
+        "output_tokens": 46,
+        "estimated_input_tokens": 237
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 252,
+        "output_tokens": 43,
+        "estimated_input_tokens": 177
+      }
+    ]
+  }
+}

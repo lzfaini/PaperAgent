@@ -1,0 +1,14 @@
+{
+  "total_papers": 160,
+  "total_chunks": 12834,
+  "table_chunks": 1486,
+  "papers_with_tables": 157,
+  "total_table_blocks": 1617,
+  "reused_from_80_paper_index": 6288,
+  "newly_encoded_unique_chunks": 6541,
+  "vector_reuse_from_80_pct": 49.0,
+  "encode_seconds": 2635.24,
+  "atomic_publish_seconds": 4.21,
+  "active_index": "f3e1f562503a4bb19d5c145299dcd768",
+  "rebuild_message": "索引更新完成，现可检索 160 篇文档（复用 12834 段向量，新编码 0 段）。"
+}

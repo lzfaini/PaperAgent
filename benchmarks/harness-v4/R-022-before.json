@@ -1,0 +1,165 @@
+{
+  "id": "R-022",
+  "version": "before",
+  "question": "Self-RAG 在推理时如何决定是否需要检索？",
+  "model": "qwen/qwen3.7-plus",
+  "seconds": 28.24,
+  "trace": "turn-0000-b62a9b8c",
+  "action": "refuse",
+  "status": "degraded",
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 15127,
+    "output_tokens": 671,
+    "total_tokens": 15798,
+    "peak_input_tokens": 3288,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 566,
+        "output_tokens": 83,
+        "estimated_input_tokens": 731,
+        "status": "completed",
+        "started_at": "2026-12-15T13:04:03.904700+00:00",
+        "ended_at": "2026-12-15T13:04:06.406920+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1526,
+        "output_tokens": 166,
+        "estimated_input_tokens": 1988,
+        "status": "completed",
+        "started_at": "2026-12-15T13:04:06.407320+00:00",
+        "ended_at": "2026-12-15T13:04:10.601117+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1033,
+        "output_tokens": 109,
+        "estimated_input_tokens": 862,
+        "status": "completed",
+        "started_at": "2026-12-15T13:04:10.601586+00:00",
+        "ended_at": "2026-12-15T13:04:13.528253+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2569,
+        "output_tokens": 83,
+        "estimated_input_tokens": 2517,
+        "status": "completed",
+        "started_at": "2026-12-15T13:04:20.766162+00:00",
+        "ended_at": "2026-12-15T13:04:24.607072+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2947,
+        "output_tokens": 70,
+        "estimated_input_tokens": 2935,
+        "status": "completed",
+        "started_at": "2026-12-15T13:04:24.608653+00:00",
+        "ended_at": "2026-12-15T13:04:27.354536+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 3288,
+        "output_tokens": 75,
+        "estimated_input_tokens": 3338,
+        "status": "completed",
+        "started_at": "2026-12-15T13:04:27.355583+00:00",
+        "ended_at": "2026-12-15T13:04:29.902168+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 3198,
+        "output_tokens": 85,
+        "estimated_input_tokens": 3485,
+        "status": "completed",
+        "started_at": "2026-12-15T13:04:29.903513+00:00",
+        "ended_at": "2026-12-15T13:04:32.983755+00:00"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "tool": "search_papers",
+      "cache_hit": false,
+      "new_chunks": 5,
+      "suppressed": 0,
+      "ms": 7237,
+      "status": "ok",
+      "ids": [
+        "selfrag:0016:6f140ed27a9d",
+        "selfrag:0027:fef9ca7b5f7f",
+        "selfrag:0014:9e4625710596",
+        "selfrag:0015:d2112b71ebaa",
+        "selfrag:0017:f43d23580e1b"
+      ]
+    },
+    {
+      "tool": "retrieve_chunk",
+      "cache_hit": false,
+      "new_chunks": 0,
+      "suppressed": 0,
+      "ms": 1,
+      "status": "ok",
+      "ids": [
+        "selfrag:0015:d2112b71ebaa"
+      ]
+    },
+    {
+      "tool": "retrieve_chunk",
+      "cache_hit": false,
+      "new_chunks": 0,
+      "suppressed": 0,
+      "ms": 0,
+      "status": "ok",
+      "ids": [
+        "selfrag:0027:fef9ca7b5f7f"
+      ]
+    },
+    {
+      "tool": "retrieve_chunk",
+      "cache_hit": false,
+      "new_chunks": 0,
+      "suppressed": 0,
+      "ms": 1,
+      "status": "ok",
+      "ids": [
+        "selfrag:0017:f43d23580e1b"
+      ]
+    }
+  ],
+  "answer": "本轮论文取证未完成，请查看回答过程或 /trace。",
+  "citations": [],
+  "gold": [
+    "selfrag:0015:d2112b71ebaa"
+  ],
+  "reflect": [
+    {
+      "harness": false,
+      "suppressed": 0,
+      "prefetch": false,
+      "stop_reason": "refuse"
+    }
+  ],
+  "issues": [
+    [
+      "Reflect",
+      "error"
+    ]
+  ],
+  "decision": [],
+  "cited_text": {},
+  "reference": "对于每个输入及此前生成的文本，模型会解码一个检索标记来评估检索的效用；若不需要检索，模型就像标准语言模型一样预测下一段输出。",
+  "quote": "For every x and preceding generation y<t, the model decodes a retrieval token to evaluate the utility of retrieval. If retrieval is not required, the model predicts the next output segment, as it does in a standard LM."
+}

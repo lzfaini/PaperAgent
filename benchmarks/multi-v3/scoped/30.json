@@ -1,0 +1,147 @@
+{
+  "question": "比较 webarena 和 agentboard 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "webarena",
+      "cid": "webarena:0001:20ce943e80ca",
+      "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+    },
+    {
+      "pid": "agentboard",
+      "cid": "agentboard:0001:24b8f190aea8",
+      "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "webarena",
+        "cid": "webarena:0001:20ce943e80ca",
+        "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web",
+        "finding": "本文构建了一个高度真实且可复现的语言引导智能体环境，专注于让智能体在网络上执行任务。",
+        "ms": 2064
+      },
+      {
+        "pid": "agentboard",
+        "cid": "agentboard:0001:24b8f190aea8",
+        "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents",
+        "finding": "AGENTBOARD 是一个专为分析评估大语言模型智能体而设计的开创性综合基准和开源评估框架。",
+        "ms": 842
+      }
+    ],
+    "seconds": 2.0658,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 319,
+      "output_tokens": 91,
+      "total_tokens": 410,
+      "peak_input_tokens": 164,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 155,
+          "output_tokens": 45,
+          "estimated_input_tokens": 79
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 164,
+          "output_tokens": 46,
+          "estimated_input_tokens": 81
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "WebArena 构建了高度真实且可复现的网络任务环境，而 AgentBoard 提供了专为分析评估大语言模型智能体设计的综合基准与开源框架。",
+    "seconds": 0.7725,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 283,
+      "output_tokens": 45,
+      "total_tokens": 328,
+      "peak_input_tokens": 283,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 283,
+          "output_tokens": 45,
+          "estimated_input_tokens": 227
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "WebArena 构建了高度真实且可复现的网络任务环境，而 AgentBoard 提供了专为分析评估大语言模型智能体设计的综合基准与开源框架。",
+          "quotes": [
+            {
+              "citation": "[webarena/webarena:0001:20ce943e80ca]",
+              "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+            },
+            {
+              "citation": "[agentboard/agentboard:0001:24b8f190aea8]",
+              "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "WebArena 的“高度真实且可复现”及 AgentBoard 的“专为分析评估大语言模型智能体设计”均有对应引文支持。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.933549702167511,
+              "neutral": 0.01964476890861988,
+              "contradiction": 0.04680553078651428
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 35
+      }
+    },
+    "seconds": 1.2565,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 247,
+      "output_tokens": 51,
+      "total_tokens": 298,
+      "peak_input_tokens": 247,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 247,
+          "output_tokens": 51,
+          "estimated_input_tokens": 179
+        }
+      ]
+    }
+  }
+}

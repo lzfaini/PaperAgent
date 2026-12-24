@@ -1,0 +1,147 @@
+{
+  "question": "比较 lats 和 selfrefine 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "lats",
+      "cid": "lats:0001:2b643613bc7e",
+      "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning"
+    },
+    {
+      "pid": "selfrefine",
+      "cid": "selfrefine:0001:e2f98a8ad482",
+      "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider."
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "lats",
+        "cid": "lats:0001:2b643613bc7e",
+        "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning",
+        "finding": "LATS 提出了首个通用框架，通过协同大语言模型在推理、行动和规划方面的能力来整合其功能。",
+        "ms": 1404
+      },
+      {
+        "pid": "selfrefine",
+        "cid": "selfrefine:0001:e2f98a8ad482",
+        "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider.",
+        "finding": "SELF-REFINE 的核心方法是不依赖任何监督训练数据、额外训练或强化学习，而是仅使用一个大型语言模型（LLM）同时承担生成者、优化者和反馈提供者的角色。",
+        "ms": 2949
+      }
+    ],
+    "seconds": 2.9504,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 331,
+      "output_tokens": 113,
+      "total_tokens": 444,
+      "peak_input_tokens": 170,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 161,
+          "output_tokens": 48,
+          "estimated_input_tokens": 75
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 170,
+          "output_tokens": 65,
+          "estimated_input_tokens": 86
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "LATS 提出首个协同大模型推理、行动与规划的通用框架；SELF-REFINE 则无需额外训练或强化学习，仅用单一大模型兼任生成、优化与反馈角色。",
+    "seconds": 1.1734,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 318,
+      "output_tokens": 53,
+      "total_tokens": 371,
+      "peak_input_tokens": 318,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 318,
+          "output_tokens": 53,
+          "estimated_input_tokens": 255
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "LATS 提出首个协同大模型推理、行动与规划的通用框架；SELF-REFINE 则无需额外训练或强化学习，仅用单一大模型兼任生成、优化与反馈角色。",
+          "quotes": [
+            {
+              "citation": "[lats/lats:0001:2b643613bc7e]",
+              "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning"
+            },
+            {
+              "citation": "[selfrefine/selfrefine:0001:e2f98a8ad482]",
+              "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "LATS 首个协同框架及 SELF-REFINE 无需额外训练且单一大模型兼任三角色的描述均有原文直接支持。",
+          "nli": {
+            "status": "ok",
+            "label": "contradiction",
+            "scores": {
+              "entailment": 0.4110179841518402,
+              "neutral": 0.03667189180850983,
+              "contradiction": 0.5523101091384888
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 28
+      }
+    },
+    "seconds": 1.0224,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 266,
+      "output_tokens": 45,
+      "total_tokens": 311,
+      "peak_input_tokens": 266,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 266,
+          "output_tokens": 45,
+          "estimated_input_tokens": 185
+        }
+      ]
+    }
+  }
+}

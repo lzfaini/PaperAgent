@@ -1,0 +1,158 @@
+{
+  "arm": "A",
+  "question": "比较 AnyTool 和 ToolLLM 在工具使用方面的核心贡献。两者侧重点有何不同？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "status": "degraded",
+  "answer": "本轮论文取证未完成，请查看回答过程或 /trace。",
+  "action": "refuse",
+  "references": [],
+  "citations": [],
+  "stages": [
+    [
+      "Guardrails",
+      "ok",
+      3342
+    ],
+    [
+      "NLU",
+      "ok",
+      5027
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      7196
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      7428
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      6442
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      1989
+    ],
+    [
+      "Reflect",
+      "error",
+      18824
+    ],
+    [
+      "Generate",
+      "ok",
+      0
+    ],
+    [
+      "Memory",
+      "ok",
+      0
+    ],
+    [
+      "Harness",
+      "ok",
+      0
+    ]
+  ],
+  "seconds": 50.249,
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 23139,
+    "output_tokens": 999,
+    "total_tokens": 24138,
+    "peak_input_tokens": 6711,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 597,
+        "output_tokens": 95,
+        "estimated_input_tokens": 776,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:54.695704+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:58.037644+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1557,
+        "output_tokens": 231,
+        "estimated_input_tokens": 2033,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:58.038550+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1152,
+        "ended_at": "2026-12-16T12:46:03.064397+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1129,
+        "output_tokens": 114,
+        "estimated_input_tokens": 1002,
+        "status": "completed",
+        "started_at": "2026-12-16T12:46:03.065153+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 576,
+        "ended_at": "2026-12-16T12:46:06.273762+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2577,
+        "output_tokens": 134,
+        "estimated_input_tokens": 2514,
+        "status": "completed",
+        "started_at": "2026-12-16T12:46:13.470560+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 576,
+        "ended_at": "2026-12-16T12:46:17.118678+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 4452,
+        "output_tokens": 141,
+        "estimated_input_tokens": 3814,
+        "status": "completed",
+        "started_at": "2026-12-16T12:46:24.548057+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 2304,
+        "ended_at": "2026-12-16T12:46:28.539371+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 6116,
+        "output_tokens": 145,
+        "estimated_input_tokens": 4892,
+        "status": "completed",
+        "started_at": "2026-12-16T12:46:34.982664+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 4032,
+        "ended_at": "2026-12-16T12:46:38.922756+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 6711,
+        "output_tokens": 139,
+        "estimated_input_tokens": 5717,
+        "status": "completed",
+        "started_at": "2026-12-16T12:46:40.913177+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:46:44.943091+00:00"
+      }
+    ]
+  }
+}

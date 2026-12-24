@@ -1,0 +1,1 @@
+{"query": "AgentBoard 如何定义任务中的难易样本？", "text": "AgentBoard defines task difficulty via sample entropy and reward variance, classifying outliers as hard samples for targeted reinforcement learning optimization.", "ms": 369.9690999928862}

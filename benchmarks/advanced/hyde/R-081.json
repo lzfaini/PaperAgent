@@ -1,0 +1,1 @@
+{"query": "LongBench 的核心贡献是什么？", "text": "LongBench evaluates LLMs on long-context tasks, revealing performance degradation and highlighting the need for specialized architectures to handle extended sequences effectively.", "ms": 412.115500002983}

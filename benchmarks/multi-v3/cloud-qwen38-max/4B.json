@@ -1,0 +1,330 @@
+{
+  "arm": "B",
+  "question": "比较 AnyTool 和 ToolLLM 在工具使用方面的核心贡献。两者侧重点有何不同？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "status": "ok",
+  "answer": "## 研究摘要\n\nToolLLM侧重构建涵盖数据、训练与评估的通用工具使用框架及指令微调数据集；AnyTool则利用分层分治在大规模API池中搜索并具备自我反思能力。 [1] [2]\n\n## 跨论文比较\n\nToolLLM侧重于构建涵盖数据构建、模型训练和评估的通用工具使用框架及指令微调数据集，而AnyTool则侧重于利用分层结构和分治原则在大规模API池中直接搜索并具备自我反思能力来解决用户查询。 [1] [2]\n\n## 论文发现\n\n**ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs**\n\nToolLLM提出了一个涵盖数据构建、模型训练和评估的通用工具使用框架，并构建了用于工具使用的指令微调数据集ToolBench。 [1]\n\n**AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls**\n\nAnyTool的核心贡献在于利用分层结构和分治原则直接搜索包含超过1.6万个API的整个API池，并具备结合失败原因和历史上下文进行自我反思以解决用户查询的能力。 [2]\n\n## 原文摘录\n\n[1] toolllm:0001:77cd40274a88 · Abstract\n\n> ABSTRACT Despite the advancements of open-source large language models (LLMs), e.g., LLaMA, they remain significantly limited in tool-use capabilities, i.e., using external tools (APIs) to fulfill human instructions. The reason is that current instruction tuning largely focuses on basic language tasks but ignores the tool-use domain. This is in contrast to the excellent tool-use capabilities of state-of-the-art (SOTA) closed-source LLMs, e.g., ChatGPT. To bridge this gap, we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use, which is constructed automatically using ChatGPT.\n\n[2] anytool:0022:de7139124e64 · Preliminaries\n\n> ng feature of GPT-4. Secondly, it can directly search the entire API pool, which contains over 16K APIs, using a hierarchical structure and a divideand-conquer principle. Lastly, it is capable of self-reflection, enabling it to review and analyze unsolved user queries by taking into account reasons for failure and relevant historical contexts. AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls Overview. The overview of AnyTool is depicted in Figure 2. It primarily follows a three-step process to efficiently resolve the user query Q. The first step (Section 4.1) involves the creation of an API candidate pool. For efficiency, AnyTool is designed with a hierarchical architecture, taking advantage of the structured API organization available in Rapid API.\n\n引用审核通过 4/4 条。范围仅限本地论文库。",
+  "action": "answer",
+  "references": [
+    {
+      "number": 1,
+      "paper_id": "toolllm",
+      "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+      "chunk_ids": [
+        "toolllm:0001:77cd40274a88"
+      ],
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/28e50ee5b72e90b50e7196fde8ea260e-Paper-Conference.pdf"
+    },
+    {
+      "number": 2,
+      "paper_id": "anytool",
+      "title": "AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls",
+      "chunk_ids": [
+        "anytool:0022:de7139124e64"
+      ],
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/du24h/du24h.pdf"
+    }
+  ],
+  "citations": [
+    "[toolllm/toolllm:0001:77cd40274a88]",
+    "[anytool/anytool:0022:de7139124e64]"
+  ],
+  "stages": [
+    [
+      "Supervisor",
+      "ok",
+      0
+    ],
+    [
+      "Planner",
+      "ok",
+      2997
+    ],
+    [
+      "Search",
+      "ok",
+      398
+    ],
+    [
+      "Reading",
+      "ok",
+      2633
+    ],
+    [
+      "Comparison",
+      "ok",
+      3010
+    ],
+    [
+      "Writer",
+      "ok",
+      2224
+    ],
+    [
+      "Reviewer",
+      "ok",
+      6245
+    ],
+    [
+      "Writer",
+      "ok",
+      2124
+    ],
+    [
+      "Reviewer",
+      "ok",
+      2095
+    ]
+  ],
+  "audits": [
+    {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "ToolLLM提出了一个涵盖数据构建、模型训练和评估的通用工具使用框架，并构建了用于工具使用的指令微调数据集ToolBench。",
+          "quotes": [
+            {
+              "citation": "[toolllm/toolllm:0001:77cd40274a88]",
+              "quote": "ABSTRACT Despite the advancements of open-source large language models (LLMs), e.g., LLaMA, they remain significantly limited in tool-use capabilities, i.e., using external tools (APIs) to fulfill human instructions. The reason is that current instruction tuning largely focuses on basic language tasks but ignores the tool-use domain. This is in contrast to the excellent tool-use capabilities of state-of-the-art (SOTA) closed-source LLMs, e.g., ChatGPT. To bridge this gap, we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use, which is constructed automatically using ChatGPT."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文明确ToolLLM为涵盖数据构建、模型训练和评估的通用工具使用框架，并构建了指令微调数据集ToolBench。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.29796698689460754,
+              "neutral": 0.44523265957832336,
+              "contradiction": 0.2568003535270691
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "AnyTool的核心贡献在于利用分层结构和分治原则直接搜索包含超过1.6万个API的整个API池，并具备结合失败原因和历史上下文进行自我反思以解决用户查询的能力。",
+          "quotes": [
+            {
+              "citation": "[anytool/anytool:0022:de7139124e64]",
+              "quote": "ng feature of GPT-4. Secondly, it can directly search the entire API pool, which contains over 16K APIs, using a hierarchical structure and a divideand-conquer principle. Lastly, it is capable of self-reflection, enabling it to review and analyze unsolved user queries by taking into account reasons for failure and relevant historical contexts. AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls Overview. The overview of AnyTool is depicted in Figure 2. It primarily follows a three-step process to efficiently resolve the user query Q. The first step (Section 4.1) involves the creation of an API candidate pool. For efficiency, AnyTool is designed with a hierarchical architecture, taking advantage of the structured API organization available in Rapid API."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文明确AnyTool利用分层结构和分治原则直接搜索超1.6万API池，并结合失败原因和历史上下文自我反思解决查询。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.43926554918289185,
+              "neutral": 0.4681936502456665,
+              "contradiction": 0.09254076331853867
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "ToolLLM侧重于构建涵盖数据构建、模型训练和评估的通用工具使用框架及指令微调数据集，而AnyTool则侧重于利用分层结构和分治原则在大规模API池中直接搜索并具备自我反思能力来解决用户查询。",
+          "quotes": [
+            {
+              "citation": "[toolllm/toolllm:0001:77cd40274a88]",
+              "quote": "ABSTRACT Despite the advancements of open-source large language models (LLMs), e.g., LLaMA, they remain significantly limited in tool-use capabilities, i.e., using external tools (APIs) to fulfill human instructions. The reason is that current instruction tuning largely focuses on basic language tasks but ignores the tool-use domain. This is in contrast to the excellent tool-use capabilities of state-of-the-art (SOTA) closed-source LLMs, e.g., ChatGPT. To bridge this gap, we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use, which is constructed automatically using ChatGPT."
+            },
+            {
+              "citation": "[anytool/anytool:0022:de7139124e64]",
+              "quote": "ng feature of GPT-4. Secondly, it can directly search the entire API pool, which contains over 16K APIs, using a hierarchical structure and a divideand-conquer principle. Lastly, it is capable of self-reflection, enabling it to review and analyze unsolved user queries by taking into account reasons for failure and relevant historical contexts. AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls Overview. The overview of AnyTool is depicted in Figure 2. It primarily follows a three-step process to efficiently resolve the user query Q. The first step (Section 4.1) involves the creation of an API candidate pool. For efficiency, AnyTool is designed with a hierarchical architecture, taking advantage of the structured API organization available in Rapid API."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "两段引文分别支持对ToolLLM和AnyTool侧重点的描述，比较关系由各自原文依据支撑。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.3562623858451843,
+              "neutral": 0.38423535227775574,
+              "contradiction": 0.25950223207473755
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "ToolLLM学习通过指令微调使用外部API完成任务的决策，AnyTool学习在大规模API池中分层搜索与自我反思的决策。",
+          "quotes": [
+            {
+              "citation": "[toolllm/toolllm:0001:77cd40274a88]",
+              "quote": "ABSTRACT Despite the advancements of open-source large language models (LLMs), e.g., LLaMA, they remain significantly limited in tool-use capabilities, i.e., using external tools (APIs) to fulfill human instructions. The reason is that current instruction tuning largely focuses on basic language tasks but ignores the tool-use domain. This is in contrast to the excellent tool-use capabilities of state-of-the-art (SOTA) closed-source LLMs, e.g., ChatGPT. To bridge this gap, we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use, which is constructed automatically using ChatGPT."
+            },
+            {
+              "citation": "[anytool/anytool:0022:de7139124e64]",
+              "quote": "ng feature of GPT-4. Secondly, it can directly search the entire API pool, which contains over 16K APIs, using a hierarchical structure and a divideand-conquer principle. Lastly, it is capable of self-reflection, enabling it to review and analyze unsolved user queries by taking into account reasons for failure and relevant historical contexts. AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls Overview. The overview of AnyTool is depicted in Figure 2. It primarily follows a three-step process to efficiently resolve the user query Q. The first step (Section 4.1) involves the creation of an API candidate pool. For efficiency, AnyTool is designed with a hierarchical architecture, taking advantage of the structured API organization available in Rapid API."
+            }
+          ],
+          "errors": [],
+          "supported": false,
+          "reason": "材料未提及ToolLLM或AnyTool学习决策的过程，属无依据推断。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 3,
+        "blocked": 0,
+        "advisory": 0,
+        "multi_quote_guard": false,
+        "ms": 876
+      }
+    },
+    {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "ToolLLM侧重构建涵盖数据、训练与评估的通用工具使用框架及指令微调数据集；AnyTool则利用分层分治在大规模API池中搜索并具备自我反思能力。",
+          "quotes": [
+            {
+              "citation": "[toolllm/toolllm:0001:77cd40274a88]",
+              "quote": "ABSTRACT Despite the advancements of open-source large language models (LLMs), e.g., LLaMA, they remain significantly limited in tool-use capabilities, i.e., using external tools (APIs) to fulfill human instructions. The reason is that current instruction tuning largely focuses on basic language tasks but ignores the tool-use domain. This is in contrast to the excellent tool-use capabilities of state-of-the-art (SOTA) closed-source LLMs, e.g., ChatGPT. To bridge this gap, we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use, which is constructed automatically using ChatGPT."
+            },
+            {
+              "citation": "[anytool/anytool:0022:de7139124e64]",
+              "quote": "ng feature of GPT-4. Secondly, it can directly search the entire API pool, which contains over 16K APIs, using a hierarchical structure and a divideand-conquer principle. Lastly, it is capable of self-reflection, enabling it to review and analyze unsolved user queries by taking into account reasons for failure and relevant historical contexts. AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls Overview. The overview of AnyTool is depicted in Figure 2. It primarily follows a three-step process to efficiently resolve the user query Q. The first step (Section 4.1) involves the creation of an API candidate pool. For efficiency, AnyTool is designed with a hierarchical architecture, taking advantage of the structured API organization available in Rapid API."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文明确支持ToolLLM框架与数据集描述，以及AnyTool分层分治搜索和自我反思能力。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.33035412430763245,
+              "neutral": 0.40578514337539673,
+              "contradiction": 0.26386070251464844
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "advisory": 0,
+        "multi_quote_guard": false,
+        "ms": 23
+      }
+    }
+  ],
+  "seconds": 21.73,
+  "usage": {
+    "call_count": 8,
+    "reported_calls": 8,
+    "failed_calls": 0,
+    "input_tokens": 7024,
+    "output_tokens": 435,
+    "total_tokens": 7459,
+    "peak_input_tokens": 1687,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Planner",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 779,
+        "output_tokens": 40,
+        "estimated_input_tokens": 850,
+        "status": "completed",
+        "started_at": "2026-12-17T08:32:07.697219+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:32:12.177157+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1174,
+        "output_tokens": 39,
+        "estimated_input_tokens": 1286,
+        "status": "completed",
+        "started_at": "2026-12-17T08:32:12.577280+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:32:14.819710+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1003,
+        "output_tokens": 49,
+        "estimated_input_tokens": 1157,
+        "status": "completed",
+        "started_at": "2026-12-17T08:32:12.579371+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:32:15.208226+00:00"
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 663,
+        "output_tokens": 53,
+        "estimated_input_tokens": 798,
+        "status": "completed",
+        "started_at": "2026-12-17T08:32:15.208776+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:32:18.218915+00:00"
+      },
+      {
+        "stage": "Writer",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 734,
+        "output_tokens": 33,
+        "estimated_input_tokens": 907,
+        "status": "completed",
+        "started_at": "2026-12-17T08:32:18.219225+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:32:20.443419+00:00"
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1687,
+        "output_tokens": 144,
+        "estimated_input_tokens": 1940,
+        "status": "completed",
+        "started_at": "2026-12-17T08:32:20.445175+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:32:25.811792+00:00"
+      },
+      {
+        "stage": "Writer",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 352,
+        "output_tokens": 43,
+        "estimated_input_tokens": 496,
+        "status": "completed",
+        "started_at": "2026-12-17T08:32:26.688634+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:32:28.812998+00:00"
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 632,
+        "output_tokens": 34,
+        "estimated_input_tokens": 732,
+        "status": "completed",
+        "started_at": "2026-12-17T08:32:28.813433+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:32:30.885561+00:00"
+      }
+    ]
+  }
+}

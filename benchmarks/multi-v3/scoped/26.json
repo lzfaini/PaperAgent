@@ -1,0 +1,147 @@
+{
+  "question": "比较 agentboard 和 promptbench 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "agentboard",
+      "cid": "agentboard:0001:24b8f190aea8",
+      "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+    },
+    {
+      "pid": "promptbench",
+      "cid": "promptbench:0001:90ca663e5f74",
+      "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "agentboard",
+        "cid": "agentboard:0001:24b8f190aea8",
+        "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents",
+        "finding": "AGENTBOARD 是一个专为分析评估大语言模型智能体而设计的开创性综合基准和开源评估框架。",
+        "ms": 898
+      },
+      {
+        "pid": "promptbench",
+        "cid": "promptbench:0001:90ca663e5f74",
+        "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers",
+        "finding": "PromptBench 是一个由研究人员易于使用和扩展的统一库，用于评估大语言模型。",
+        "ms": 1663
+      }
+    ],
+    "seconds": 1.6648,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 316,
+      "output_tokens": 86,
+      "total_tokens": 402,
+      "peak_input_tokens": 161,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 155,
+          "output_tokens": 45,
+          "estimated_input_tokens": 79
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 161,
+          "output_tokens": 41,
+          "estimated_input_tokens": 78
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "AgentBoard 提供针对智能体分析的综合性基准与开源框架，而 PromptBench 则是供研究者轻松使用与扩展的统一评估库。",
+    "seconds": 0.7408,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 276,
+      "output_tokens": 41,
+      "total_tokens": 317,
+      "peak_input_tokens": 276,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 276,
+          "output_tokens": 41,
+          "estimated_input_tokens": 216
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "AgentBoard 提供针对智能体分析的综合性基准与开源框架，而 PromptBench 则是供研究者轻松使用与扩展的统一评估库。",
+          "quotes": [
+            {
+              "citation": "[agentboard/agentboard:0001:24b8f190aea8]",
+              "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+            },
+            {
+              "citation": "[promptbench/promptbench:0001:90ca663e5f74]",
+              "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "AgentBoard 的“综合性基准与开源框架”及 PromptBench 的“统一评估库、易用且可扩展”均有原文直接对应。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.2103414386510849,
+              "neutral": 0.5938294529914856,
+              "contradiction": 0.19582916796207428
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 25
+      }
+    },
+    "seconds": 1.0863,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 242,
+      "output_tokens": 48,
+      "total_tokens": 290,
+      "peak_input_tokens": 242,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 242,
+          "output_tokens": 48,
+          "estimated_input_tokens": 168
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "model": "qwen/qwen3.7-plus",
+  "temperature": 0,
+  "thinking": false,
+  "harness": true,
+  "ids": [
+    "R-012",
+    "R-009",
+    "R-022",
+    "R-083"
+  ],
+  "retrieval": {
+    "corpus_dir": "/home/paperagent/PaperAgent/corpus",
+    "source_dir": "/home/paperagent/PaperAgent/corpus/papers",
+    "chunk_strategy": "sliding",
+    "chunk_size": 1000,
+    "overlap": 200,
+    "min_chunk_chars": 40,
+    "dense_model": "BAAI/bge-m3",
+    "reranker_model": "BAAI/bge-reranker-base",
+    "batch_size": 16,
+    "device": "cpu",
+    "cache_dir": "/home/paperagent/PaperAgent/.cache/models",
+    "random_seed": 42,
+    "dense_top_k": 20,
+    "sparse_top_k": 20,
+    "rrf_k": 5,
+    "rerank_top_n": 40,
+    "result_top_k": 5,
+    "max_second_retrievals": 1,
+    "index_version": 2
+  },
+  "hashes": {
+    "/home/paperagent/PaperAgent/corpus/chunks.jsonl": "0b5037ca72c06d166584c17967e22aedf830137ca0713652d86d7bb16235c719",
+    "eval/data/R.jsonl": "6e33016d5c7a42b7ee1dbb2740f651f7c2a4cec823ac02788277c4f12b41b9a2",
+    "pipeline/stages.py": "730959db78edcf3ffb3bb8b32a72b75cc72eeef6a68cc547bf2914caaf69f59e",
+    "pipeline/trusted.py": "52bfe3e11f477f831b8f127b22148ed6ef3f331ebc3912ac6b8af40f6a127ede"
+  }
+}

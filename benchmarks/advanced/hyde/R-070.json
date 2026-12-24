@@ -1,0 +1,1 @@
+{"query": "Self-Refine 与强化学习类方法在是否更新模型参数上有何不同？", "text": "Unlike reinforcement learning which updates model parameters via policy gradients, Self-Refine optimizes without altering weights, relying solely on iterative reasoning refinement.", "ms": 407.2340999991866}

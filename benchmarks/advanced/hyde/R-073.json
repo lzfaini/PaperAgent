@@ -1,0 +1,1 @@
+{"query": "Toolformer 在下游任务上采用什么样的评估设置？", "text": "Toolformer employs standard downstream benchmarks like MMLU and GSM8K, utilizing zero-shot prompting for evaluation without task-specific fine-tuning.", "ms": 428.07760000869166}

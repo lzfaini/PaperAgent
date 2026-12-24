@@ -1,0 +1,1 @@
+{"query": "SWE-bench 中 SWE-Llama 的训练数据是如何避免数据污染的？", "text": "SWE-Llama avoids contamination via strict data partitioning, ensuring test problems remain unseen during training to guarantee unbiased evaluation integrity.", "ms": 500.21230000129435}

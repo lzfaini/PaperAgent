@@ -1,0 +1,1 @@
+{"query": "Self-Refine 在 Vicuna-13B 上的表现如何？", "text": "Self-Refine enhances Vicuna-13B's reasoning accuracy by iterative self-correction, significantly reducing hallucinations without increasing computational overhead per inference step.", "ms": 440.1823000080185}

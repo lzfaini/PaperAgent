@@ -1,0 +1,250 @@
+{
+  "question": "比较 swebench 和 sweagent 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "swebench",
+      "cid": "swebench:0001:731f6599ee54",
+      "quote": "we introduce SWE-bench, an evaluation framework consisting of 2,294 software engineering problems drawn from real GitHub issues and corresponding pull requests across 12 popular Python repositories"
+    },
+    {
+      "pid": "sweagent",
+      "cid": "sweagent:0001:5308922d1c1b",
+      "quote": "we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent’s custom agent-computer interface (ACI) significantly enhances an agent’s ability"
+    }
+  ],
+  "direct": {
+    "result": "SWE-bench 提出了一套包含 2294 个真实 GitHub 问题的评估框架，而 SWE-agent 则构建了一个让大模型自主使用计算机解决任务的系统。",
+    "seconds": 0.8575,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 259,
+      "output_tokens": 51,
+      "total_tokens": 310,
+      "peak_input_tokens": 259,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 259,
+          "output_tokens": 51,
+          "estimated_input_tokens": 164
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      null,
+      {
+        "pid": "sweagent",
+        "cid": "sweagent:0001:5308922d1c1b",
+        "quote": "we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent’s custom agent-computer interface (ACI) significantly enhances an agent’s ability",
+        "finding": "SWE-agent 通过引入自定义的代理 - 计算机接口（ACI）来增强语言模型代理自主使用计算机解决软件工程任务的能力。",
+        "ms": 1982
+      }
+    ],
+    "seconds": 1.9837,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 341,
+      "output_tokens": 115,
+      "total_tokens": 456,
+      "peak_input_tokens": 173,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 168,
+          "output_tokens": 63,
+          "estimated_input_tokens": 82
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 173,
+          "output_tokens": 52,
+          "estimated_input_tokens": 89
+        }
+      ]
+    }
+  },
+  "serial": {
+    "result": [
+      null,
+      {
+        "pid": "sweagent",
+        "cid": "sweagent:0001:5308922d1c1b",
+        "quote": "we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent’s custom agent-computer interface (ACI) significantly enhances an agent’s ability",
+        "finding": "SWE-agent 通过引入自定义的代理 - 计算机接口（ACI）来增强语言模型代理自主使用计算机解决软件工程任务的能力。",
+        "ms": 937
+      }
+    ],
+    "seconds": 1.8649,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 341,
+      "output_tokens": 115,
+      "total_tokens": 456,
+      "peak_input_tokens": 173,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 168,
+          "output_tokens": 63,
+          "estimated_input_tokens": 82
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 173,
+          "output_tokens": 52,
+          "estimated_input_tokens": 89
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "",
+    "seconds": 0.0,
+    "usage": {
+      "call_count": 0,
+      "reported_calls": 0,
+      "failed_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "peak_input_tokens": 0,
+      "peak_input_estimated": false,
+      "calls": []
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "",
+          "quotes": [
+            {
+              "citation": "[swebench/swebench:0001:731f6599ee54]",
+              "quote": "we introduce SWE-bench, an evaluation framework consisting of 2,294 software engineering problems drawn from real GitHub issues and corresponding pull requests across 12 popular Python repositories"
+            },
+            {
+              "citation": "[sweagent/sweagent:0001:5308922d1c1b]",
+              "quote": "we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent’s custom agent-computer interface (ACI) significantly enhances an agent’s ability"
+            }
+          ],
+          "errors": [
+            "invalid_text"
+          ],
+          "supported": false,
+          "reason": "引文仅提及框架与系统名称，未包含具体子句、限定条件、归属或比较关系。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 0.9219,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 240,
+      "output_tokens": 47,
+      "total_tokens": 287,
+      "peak_input_tokens": 240,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 240,
+          "output_tokens": 47,
+          "estimated_input_tokens": 146
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 1181,
+    "output_tokens": 328,
+    "total_tokens": 1509,
+    "peak_input_tokens": 259,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 259,
+        "output_tokens": 51,
+        "estimated_input_tokens": 164
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 168,
+        "output_tokens": 63,
+        "estimated_input_tokens": 82
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 173,
+        "output_tokens": 52,
+        "estimated_input_tokens": 89
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 168,
+        "output_tokens": 63,
+        "estimated_input_tokens": 82
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 173,
+        "output_tokens": 52,
+        "estimated_input_tokens": 89
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 240,
+        "output_tokens": 47,
+        "estimated_input_tokens": 146
+      }
+    ]
+  }
+}

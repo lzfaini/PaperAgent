@@ -1,0 +1,940 @@
+{
+  "model": "qwen3.5:4b",
+  "model_digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "nli_revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "corpus_papers": 80,
+  "corpus_chunks": 6095,
+  "source_hashes": {
+    "pipeline/research.py": "0cf4eca0b6334e35ec8996db050a65c94660519dca95eddc956f9624ba4e193f",
+    "pipeline/atomic.py": "406c34178acff0f6f787e14667f4d16ac02cc5cdea2280ada1b8fcde11c5bf9b",
+    "pipeline/nli.py": "63637093105b5a5100d92dc3a2f187f7bd36a5fa2ec3781ab53eed9adf8c8767",
+    "eval/multi_passage_ab.py": "ff36bec1f79578273539127541931027d00b3066c6813590e72b72aa30f80f85"
+  },
+  "summary": {
+    "single_passage": {
+      "cases": 8,
+      "read_ok": 8,
+      "selected_two_passages": 0,
+      "covers_both_passages": 0,
+      "covers_both_and_supported": 0,
+      "supported": 1,
+      "nli_blocked": 0,
+      "avg_total_tokens": 1555.8,
+      "avg_read_seconds": 3.07,
+      "avg_total_seconds": 4.37
+    },
+    "multi_passage": {
+      "cases": 8,
+      "read_ok": 8,
+      "selected_two_passages": 4,
+      "covers_both_passages": 2,
+      "covers_both_and_supported": 2,
+      "supported": 2,
+      "nli_blocked": 0,
+      "avg_total_tokens": 1808.8,
+      "avg_read_seconds": 1.6,
+      "avg_total_seconds": 2.6
+    },
+    "strictly_split_cases": 7
+  },
+  "cases": [
+    {
+      "id": "mp01_selfrag",
+      "pid": "selfrag",
+      "question": "说明 Self-RAG 奖励/评论模型与 GPT-4 反馈的预测一致率（超过 80%），以及消融实验中去掉 Retriever 或 Critic 后的结果变化。",
+      "retrieved_cids": [
+        "selfrag:0056:f56b8e1bd94f",
+        "selfrag:0055:791383142e38",
+        "selfrag:0042:96a3c5595e7c",
+        "selfrag:0057:47e5a9a96b2f",
+        "selfrag:0054:2b3ff1f70e33"
+      ],
+      "pool_covers_both": true,
+      "single_chunk_can_cover": false,
+      "single_passage": {
+        "multi_passage": false,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "selfrag:0054:2b3ff1f70e33"
+        ],
+        "finding": "Critic LM 对 GPT-4 判断的预测准确率达到 93.8%，表明两者高度一致。",
+        "covers_dim1": false,
+        "covers_dim2": false,
+        "covers_both": false,
+        "supported": false,
+        "errors": [
+          "unsupported_percentage"
+        ],
+        "reason": "规则校验未通过：unsupported_percentage",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.335,
+        "review_seconds": 0.003,
+        "total_seconds": 1.338,
+        "usage": {
+          "call_count": 1,
+          "reported_calls": 1,
+          "failed_calls": 0,
+          "input_tokens": 1295,
+          "output_tokens": 43,
+          "total_tokens": 1338,
+          "peak_input_tokens": 1295,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1295,
+              "output_tokens": 43,
+              "estimated_input_tokens": 1061
+            }
+          ]
+        }
+      },
+      "multi_passage": {
+        "multi_passage": true,
+        "read_ok": true,
+        "passage_count": 2,
+        "cids": [
+          "selfrag:0054:2b3ff1f70e33",
+          "selfrag:0042:96a3c5595e7c"
+        ],
+        "finding": "在针对 GPT-4 预测的验证集上，Critic LM 对反思标记（ISREL 和 ISSUP）的预测准确率超过 80%，且与人类评估结果一致；消融实验显示，移除检索器（Retriever）或评论器（Critic）后，模型在 PopQA、PubHealth 和 ASQA 数据集上的性能均出现下降。",
+        "covers_dim1": false,
+        "covers_dim2": true,
+        "covers_both": false,
+        "supported": false,
+        "errors": [
+          "unsupported_percentage"
+        ],
+        "reason": "规则校验未通过：unsupported_percentage",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.847,
+        "review_seconds": 0.001,
+        "total_seconds": 1.848,
+        "usage": {
+          "call_count": 1,
+          "reported_calls": 1,
+          "failed_calls": 0,
+          "input_tokens": 1473,
+          "output_tokens": 115,
+          "total_tokens": 1588,
+          "peak_input_tokens": 1473,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1473,
+              "output_tokens": 115,
+              "estimated_input_tokens": 1102
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mp02_toolformer",
+      "pid": "toolformer",
+      "question": "说明 Toolformer 用自监督损失筛选 API 调用的方法，以及微调阶段使用的 batch size 128 与 10% 线性 warmup 超参数。",
+      "retrieved_cids": [
+        "toolformer:0024:6aba5a917b16",
+        "toolformer:0038:846e3df5c958",
+        "toolformer:0048:509fbadbafdd",
+        "toolformer:0046:213b67422696",
+        "toolformer:0008:59239e576457"
+      ],
+      "pool_covers_both": true,
+      "single_chunk_can_cover": false,
+      "single_passage": {
+        "multi_passage": false,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "toolformer:0024:6aba5a917b16"
+        ],
+        "finding": "Toolformer 通过自监督损失筛选 API 调用，并在微调阶段使用 batch size 128 和 10% 线性 warmup。",
+        "covers_dim1": false,
+        "covers_dim2": true,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "自监督损失筛选依据缺失；batch size 128 与 warmup 比例有依据。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.461,
+        "review_seconds": 1.221,
+        "total_seconds": 2.682,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1320,
+          "output_tokens": 93,
+          "total_tokens": 1413,
+          "peak_input_tokens": 982,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 982,
+              "output_tokens": 55,
+              "estimated_input_tokens": 934
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 338,
+              "output_tokens": 38,
+              "estimated_input_tokens": 236
+            }
+          ]
+        }
+      },
+      "multi_passage": {
+        "multi_passage": true,
+        "read_ok": true,
+        "passage_count": 2,
+        "cids": [
+          "toolformer:0008:59239e576457",
+          "toolformer:0024:6aba5a917b16"
+        ],
+        "finding": "Toolformer 通过自监督损失筛选 API 调用，仅保留那些能降低未来 token 困惑度的调用，并据此微调模型；微调阶段使用的 batch size 为 128，学习率为 1·10⁻⁵，且采用前 10% 训练步数的线性 warmup。",
+        "covers_dim1": true,
+        "covers_dim2": true,
+        "covers_both": true,
+        "supported": true,
+        "errors": [],
+        "reason": "依据充分，自监督筛选、batch size 128、学习率及 warmup 比例均有原文对应。",
+        "nli_status": "ok",
+        "nli_label": "entailment",
+        "nli_contra": 0.412,
+        "nli_blocked": false,
+        "read_seconds": 1.56,
+        "review_seconds": 1.353,
+        "total_seconds": 2.913,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1723,
+          "output_tokens": 145,
+          "total_tokens": 1868,
+          "peak_input_tokens": 1164,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1164,
+              "output_tokens": 104,
+              "estimated_input_tokens": 979
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 559,
+              "output_tokens": 41,
+              "estimated_input_tokens": 481
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mp03_reflexion",
+      "pid": "reflexion",
+      "question": "说明 Reflexion 在评估中采用的 6-shot / 2-shot 提示设置，以及它在决策、推理或编程任务上的具体定量提升百分比。",
+      "retrieved_cids": [
+        "reflexion:0009:7cdcb7619ce7",
+        "reflexion:0030:4bd4b21a8319",
+        "reflexion:0023:0aff8df33722",
+        "reflexion:0031:d91e780ebfed",
+        "reflexion:0028:40f5eb4bc99c"
+      ],
+      "pool_covers_both": true,
+      "single_chunk_can_cover": false,
+      "single_passage": {
+        "multi_passage": false,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "reflexion:0009:7cdcb7619ce7"
+        ],
+        "finding": "Reflexion 在决策、推理和编程任务上分别实现了 22%、20% 和 11% 的绝对性能提升，但未明确说明具体的 6-shot/2-shot 提示设置。",
+        "covers_dim1": false,
+        "covers_dim2": true,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "原文仅提及 12 步迭代学习，未明确说明具体的 6-shot/2-shot 提示设置细节。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 13.21,
+        "review_seconds": 1.447,
+        "total_seconds": 14.657,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1489,
+          "output_tokens": 116,
+          "total_tokens": 1605,
+          "peak_input_tokens": 1158,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1158,
+              "output_tokens": 65,
+              "estimated_input_tokens": 979
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 331,
+              "output_tokens": 51,
+              "estimated_input_tokens": 250
+            }
+          ]
+        }
+      },
+      "multi_passage": {
+        "multi_passage": true,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "reflexion:0009:7cdcb7619ce7"
+        ],
+        "finding": "Reflexion 在决策、推理和编程任务上分别比强基线提升了 22%、20% 和 11%，但未提及具体的 6-shot/2-shot 提示设置。",
+        "covers_dim1": false,
+        "covers_dim2": true,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "原文仅提及 12 步迭代学习，未明确说明是 6-shot 还是 2-shot 提示设置。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.364,
+        "review_seconds": 1.375,
+        "total_seconds": 2.739,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1664,
+          "output_tokens": 128,
+          "total_tokens": 1792,
+          "peak_input_tokens": 1336,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1336,
+              "output_tokens": 76,
+              "estimated_input_tokens": 1021
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 328,
+              "output_tokens": 52,
+              "estimated_input_tokens": 245
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mp04_flashattention2",
+      "pid": "flashattention2",
+      "question": "说明 FlashAttention-2 在 GPU 线程块与 warp 划分上的并行改进，以及 Table 1 相对无 FlashAttention 和第一代的具体加速比。",
+      "retrieved_cids": [
+        "flashattention2:0002:04547272ceb5",
+        "flashattention2:0016:6feec02d2cb3",
+        "flashattention2:0000:c861de803d9a",
+        "flashattention2:0007:48be794c9d85",
+        "flashattention2:0038:265a3657a287"
+      ],
+      "pool_covers_both": true,
+      "single_chunk_can_cover": false,
+      "single_passage": {
+        "multi_passage": false,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "flashattention2:0038:265a3657a287"
+        ],
+        "finding": "FlashAttention-2 相比无 FlashAttention 的基线实现了 2.8 倍的加速比，相比第一代 FlashAttention 实现了 1.3 倍的加速比。",
+        "covers_dim1": false,
+        "covers_dim2": true,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "原文将 FlashAttention-2 与第一代 FlashAttention 的加速比写反了。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.168,
+        "review_seconds": 1.328,
+        "total_seconds": 2.496,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1332,
+          "output_tokens": 104,
+          "total_tokens": 1436,
+          "peak_input_tokens": 988,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 988,
+              "output_tokens": 60,
+              "estimated_input_tokens": 911
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 344,
+              "output_tokens": 44,
+              "estimated_input_tokens": 249
+            }
+          ]
+        }
+      },
+      "multi_passage": {
+        "multi_passage": true,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "flashattention2:0002:04547272ceb5"
+        ],
+        "finding": "FlashAttention-2 通过在不同线程块间并行计算以及在线程块内分配 warp 工作来优化 GPU 线程块与 warp 划分，相比无 FlashAttention 的基线实现了 2.8 倍的加速比。",
+        "covers_dim1": true,
+        "covers_dim2": false,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "加速比依据不足，原文仅提及相比 FlashAttention 提升 2 倍及理论上限比例，未明确对比无 FlashAttention 基线的 2.8 倍数据。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.391,
+        "review_seconds": 1.278,
+        "total_seconds": 2.669,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1525,
+          "output_tokens": 148,
+          "total_tokens": 1673,
+          "peak_input_tokens": 1163,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1163,
+              "output_tokens": 85,
+              "estimated_input_tokens": 954
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 362,
+              "output_tokens": 63,
+              "estimated_input_tokens": 282
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mp05_qlora",
+      "pid": "qlora",
+      "question": "说明 QLoRA 的双重量化与 4-bit 量化机制，以及单卡 48GB GPU 微调 65B 模型的效果。",
+      "retrieved_cids": [
+        "qlora:0016:39015a0405bf",
+        "qlora:0007:caf98cc53a70",
+        "qlora:0030:1288cfb99a73",
+        "qlora:0001:3d3a2a6d24d4",
+        "qlora:0033:cbab65679bbe"
+      ],
+      "pool_covers_both": true,
+      "single_chunk_can_cover": true,
+      "single_passage": {
+        "multi_passage": false,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "qlora:0016:39015a0405bf"
+        ],
+        "finding": "QLORA 通过提出 4-bit NormalFloat (NF4) 量化和双重量化两种技术来实现高保真度的 4-bit 微调，其中双重量化通过对量化常数进行量化来节省约 0.37 bits/参数的内存，从而将模型适配到特定 GPU（如 24GB 或 48GB）的内存限制中。",
+        "covers_dim1": true,
+        "covers_dim2": false,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "双重量化节省内存的具体数值（0.37 bits/参数）及适配特定 GPU 内存限制的因果关系在引文中无明文依据。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.527,
+        "review_seconds": 1.105,
+        "total_seconds": 2.632,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1461,
+          "output_tokens": 152,
+          "total_tokens": 1613,
+          "peak_input_tokens": 1103,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1103,
+              "output_tokens": 97,
+              "estimated_input_tokens": 976
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 358,
+              "output_tokens": 55,
+              "estimated_input_tokens": 300
+            }
+          ]
+        }
+      },
+      "multi_passage": {
+        "multi_passage": true,
+        "read_ok": true,
+        "passage_count": 2,
+        "cids": [
+          "qlora:0016:39015a0405bf",
+          "qlora:0033:cbab65679bbe"
+        ],
+        "finding": "QLORA 采用双重量化机制，即使用 4-bit NormalFloat (NF4) 进行权重量化并额外对量化常数进行二次量化以节省约 0.37 bits/参数内存，配合 Paged Optimizers 防止梯度检查点时的内存峰值；在单卡 48GB GPU 上微调 65B 模型时，QLORA 的双重量化（NF4 + Double Quantization）能够完全恢复 16-bit LoRA 在 MMLU 基准上的性能表现。",
+        "covers_dim1": true,
+        "covers_dim2": false,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "双重量化机制、二次量化节省内存及 Paged Optimizers 防峰值均有依据；单卡 48GB GPU 微调 65B 模型无明文依据。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 2.041,
+        "review_seconds": 1.425,
+        "total_seconds": 3.466,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1902,
+          "output_tokens": 207,
+          "total_tokens": 2109,
+          "peak_input_tokens": 1280,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1280,
+              "output_tokens": 144,
+              "estimated_input_tokens": 1020
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 622,
+              "output_tokens": 63,
+              "estimated_input_tokens": 528
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mp06_react",
+      "pid": "react",
+      "question": "说明 ReAct 为 HotpotQA 和 FEVER 构造少样本提示所选用的示例数量（6 和 3 个），以及误差分析中无信息检索导致的错误占比（23%）。",
+      "retrieved_cids": [
+        "react:0029:0bd015b97e57",
+        "react:0030:7f81df359a36",
+        "react:0023:cb52363f375b",
+        "react:0024:5b9cc9b6e1c0",
+        "react:0032:c54d19266a6c"
+      ],
+      "pool_covers_both": true,
+      "single_chunk_can_cover": false,
+      "single_passage": {
+        "multi_passage": false,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "react:0023:cb52363f375b"
+        ],
+        "finding": "论文在 HotpotQA 和 FEVER 任务中分别随机选取了 6 个和 3 个训练集案例，手动构建了 ReAct 格式的轨迹作为少样本提示中的示例。",
+        "covers_dim1": true,
+        "covers_dim2": false,
+        "covers_both": false,
+        "supported": true,
+        "errors": [],
+        "reason": "论文在 HotpotQA 和 FEVER 任务中分别随机选取了 6 个和 3 个训练集案例，手动构建了 ReAct 格式的轨迹作为少样本提示中的示例。",
+        "nli_status": "ok",
+        "nli_label": "entailment",
+        "nli_contra": 0.1431,
+        "nli_blocked": false,
+        "read_seconds": 2.279,
+        "review_seconds": 2.378,
+        "total_seconds": 4.657,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1484,
+          "output_tokens": 129,
+          "total_tokens": 1613,
+          "peak_input_tokens": 1146,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1146,
+              "output_tokens": 61,
+              "estimated_input_tokens": 951
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 338,
+              "output_tokens": 68,
+              "estimated_input_tokens": 271
+            }
+          ]
+        }
+      },
+      "multi_passage": {
+        "multi_passage": true,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "react:0029:0bd015b97e57"
+        ],
+        "finding": "论文在 HotpotQA 和 FEVER 任务中分别随机选取了 6 个和 3 个训练集案例作为少样本提示示例，其中非信息性搜索导致的错误占 23%。",
+        "covers_dim1": false,
+        "covers_dim2": false,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "材料仅提及 HotpotQA 和 FEVER 任务中随机选取案例及错误类型占比，未明确说明训练集案例的具体数量（6 个和 3 个）。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.397,
+        "review_seconds": 1.233,
+        "total_seconds": 2.63,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1683,
+          "output_tokens": 145,
+          "total_tokens": 1828,
+          "peak_input_tokens": 1323,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1323,
+              "output_tokens": 78,
+              "estimated_input_tokens": 990
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 360,
+              "output_tokens": 67,
+              "estimated_input_tokens": 265
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mp07_dinov2",
+      "pid": "dinov2",
+      "question": "说明 DINOv2 在八类视觉任务上的参数缩放验证目标，以及其在 ImageNet-1k 线性评估（Table 4）中的冻结特征评测结果。",
+      "retrieved_cids": [
+        "dinov2:0054:bd540720ec2e",
+        "dinov2:0010:b7592ccf0700",
+        "dinov2:0011:35b77dc0fe32",
+        "dinov2:0055:9e4a88a61410",
+        "dinov2:0053:6aeec90b2878"
+      ],
+      "pool_covers_both": true,
+      "single_chunk_can_cover": false,
+      "single_passage": {
+        "multi_passage": false,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "dinov2:0054:bd540720ec2e"
+        ],
+        "finding": "DINOv2 在八类视觉任务上的参数缩放验证目标是通过展示其在冻结特征设置下的强性能，证明微调是可选的；在 ImageNet-1k 线性评估（Table 4）中，其冻结预训练特征取得了与弱监督方法相当甚至更优的结果。",
+        "covers_dim1": false,
+        "covers_dim2": true,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "材料仅展示冻结特征的高精度数据，未提及八类任务验证目标及微调可选的论证逻辑。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 2.004,
+        "review_seconds": 1.557,
+        "total_seconds": 3.561,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1814,
+          "output_tokens": 120,
+          "total_tokens": 1934,
+          "peak_input_tokens": 1431,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1431,
+              "output_tokens": 81,
+              "estimated_input_tokens": 965
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 383,
+              "output_tokens": 39,
+              "estimated_input_tokens": 299
+            }
+          ]
+        }
+      },
+      "multi_passage": {
+        "multi_passage": true,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "dinov2:0054:bd540720ec2e"
+        ],
+        "finding": "DINOv2 在八类视觉任务上的参数缩放验证目标是学习具有与最佳弱监督模型相当竞争力的可迁移冻结特征，并在 ImageNet-1k 线性评估中展示了其冻结预训练特征的 Top-1 准确率（如 ViT-L/14 达到 89.6%）。",
+        "covers_dim1": false,
+        "covers_dim2": true,
+        "covers_both": false,
+        "supported": false,
+        "errors": [
+          "unsupported_percentage"
+        ],
+        "reason": "规则校验未通过：unsupported_percentage",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.589,
+        "review_seconds": 0.0,
+        "total_seconds": 1.589,
+        "usage": {
+          "call_count": 1,
+          "reported_calls": 1,
+          "failed_calls": 0,
+          "input_tokens": 1609,
+          "output_tokens": 98,
+          "total_tokens": 1707,
+          "peak_input_tokens": 1609,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1609,
+              "output_tokens": 98,
+              "estimated_input_tokens": 1006
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "mp08_deepseekr1",
+      "pid": "deepseekr1",
+      "question": "说明 DeepSeek-R1 中 GRPO 计算组内优势函数的方式，以及 DeepSeek-R1-Zero 与 Dev1 在 IF-Eval 和 ArenaHard 指令遵循上的对比表现。",
+      "retrieved_cids": [
+        "deepseekr1:0032:98f51fac9f9e",
+        "deepseekr1:0037:badcafdb31c7",
+        "deepseekr1:0008:c1d1cd67d092",
+        "deepseekr1:0010:2714d52d66ae",
+        "deepseekr1:0031:654fa4555f2e"
+      ],
+      "pool_covers_both": true,
+      "single_chunk_can_cover": false,
+      "single_passage": {
+        "multi_passage": false,
+        "read_ok": true,
+        "passage_count": 1,
+        "cids": [
+          "deepseekr1:0010:2714d52d66ae"
+        ],
+        "finding": "DeepSeek-R1 使用组内相对策略优化（GRPO）计算优势函数，其公式为 Ai=ri−mean({r1,r2,...,rG})/std({r1,r2,...,rG})。",
+        "covers_dim1": true,
+        "covers_dim2": false,
+        "covers_both": false,
+        "supported": false,
+        "errors": [],
+        "reason": "公式中缺少标准差符号，且未提及组内相对策略优化（GRPO）名称。",
+        "nli_status": "skipped",
+        "nli_label": null,
+        "nli_contra": null,
+        "nli_blocked": false,
+        "read_seconds": 1.561,
+        "review_seconds": 1.34,
+        "total_seconds": 2.901,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1382,
+          "output_tokens": 112,
+          "total_tokens": 1494,
+          "peak_input_tokens": 973,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 973,
+              "output_tokens": 67,
+              "estimated_input_tokens": 913
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 409,
+              "output_tokens": 45,
+              "estimated_input_tokens": 255
+            }
+          ]
+        }
+      },
+      "multi_passage": {
+        "multi_passage": true,
+        "read_ok": true,
+        "passage_count": 2,
+        "cids": [
+          "deepseekr1:0010:2714d52d66ae",
+          "deepseekr1:0032:98f51fac9f9e"
+        ],
+        "finding": "DeepSeek-R1-Zero 采用组内相对策略优化（GRPO）计算优势函数，其公式为当前样本奖励减去组内平均奖励再除以组内标准差；在指令遵循能力上 DeepSeek-R1 Dev1 优于 DeepSeek-R1-Zero，但在数学推理方面（如 AIME 基准）Dev1 表现有所退化。",
+        "covers_dim1": true,
+        "covers_dim2": true,
+        "covers_both": true,
+        "supported": true,
+        "errors": [],
+        "reason": "公式定义、指令遵循提升及数学推理退化均有原文直接依据。",
+        "nli_status": "ok",
+        "nli_label": "neutral",
+        "nli_contra": 0.299,
+        "nli_blocked": false,
+        "read_seconds": 1.624,
+        "review_seconds": 1.303,
+        "total_seconds": 2.927,
+        "usage": {
+          "call_count": 2,
+          "reported_calls": 2,
+          "failed_calls": 0,
+          "input_tokens": 1756,
+          "output_tokens": 149,
+          "total_tokens": 1905,
+          "peak_input_tokens": 1151,
+          "peak_input_estimated": false,
+          "calls": [
+            {
+              "stage": "Reading",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 1151,
+              "output_tokens": 109,
+              "estimated_input_tokens": 958
+            },
+            {
+              "stage": "Reviewer",
+              "model": "qwen3.5:4b",
+              "status": "ok",
+              "input_tokens": 605,
+              "output_tokens": 40,
+              "estimated_input_tokens": 473
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

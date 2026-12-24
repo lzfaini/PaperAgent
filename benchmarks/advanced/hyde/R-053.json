@@ -1,0 +1,1 @@
+{"query": "OSWorld 基准中的任务是如何分布和统计的？", "text": "OSWorld benchmarks distribute tasks across OS families, statistically aggregating success rates per task type to evaluate agent generalization capabilities effectively.", "ms": 367.3629999975674}

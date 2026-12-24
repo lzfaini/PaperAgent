@@ -1,0 +1,1 @@
+{"query": "Self-RAG 在训练数据规模方面有什么限制？", "text": "Self-RAG lacks scalability when training data exceeds memory limits, causing retrieval degradation and hallucination risks in large-scale contexts.", "ms": 510.60100000177044}

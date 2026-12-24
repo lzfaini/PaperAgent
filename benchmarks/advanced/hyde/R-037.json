@@ -1,0 +1,1 @@
+{"query": "WorkArena 中的任务如何验证智能体是否完成了目标？", "text": "WorkArena validates agent goals via task-specific reward functions and success metrics, ensuring precise completion without external references.", "ms": 324.1580000030808}

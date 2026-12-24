@@ -1,0 +1,114 @@
+{
+  "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "correct": 7,
+  "rows": [
+    {
+      "premise": "Accuracy increased from 70% to 80%.",
+      "text": "准确率从70%提升至80%。",
+      "expected": "entailment",
+      "status": "ok",
+      "label": "entailment",
+      "scores": {
+        "entailment": 0.979454755783081,
+        "neutral": 0.007540339604020119,
+        "contradiction": 0.013004866428673267
+      }
+    },
+    {
+      "premise": "Accuracy increased from 70% to 80%.",
+      "text": "准确率从80%下降至70%。",
+      "expected": "contradiction",
+      "status": "ok",
+      "label": "contradiction",
+      "scores": {
+        "entailment": 0.1355874389410019,
+        "neutral": 0.004537178669124842,
+        "contradiction": 0.8598753809928894
+      }
+    },
+    {
+      "premise": "Accuracy increased from 70% to 80%.",
+      "text": "模型推理速度提高了。",
+      "expected": "neutral",
+      "status": "ok",
+      "label": "entailment",
+      "scores": {
+        "entailment": 0.7192000150680542,
+        "neutral": 0.26901975274086,
+        "contradiction": 0.011780202388763428
+      }
+    },
+    {
+      "premise": "RESULTS The main results are shown on the top of Table 2. GPT-4 (OpenAI, 2023) with CoT prompting achieves a modest end-to-end task success rate of 11.70%, which is significantly lower than the human performance of 78.24%. ",
+      "text": "GPT-4 使用 CoT 的端到端任务成功率为11.70%。",
+      "expected": "entailment",
+      "status": "ok",
+      "label": "entailment",
+      "scores": {
+        "entailment": 0.9572402238845825,
+        "neutral": 0.018811456859111786,
+        "contradiction": 0.0239483043551445
+      }
+    },
+    {
+      "premise": "RESULTS The main results are shown on the top of Table 2. GPT-4 (OpenAI, 2023) with CoT prompting achieves a modest end-to-end task success rate of 11.70%, which is significantly lower than the human performance of 78.24%. ",
+      "text": "GPT-4 使用 CoT 的成功率高于人类。",
+      "expected": "contradiction",
+      "status": "ok",
+      "label": "contradiction",
+      "scores": {
+        "entailment": 0.2520729601383209,
+        "neutral": 0.11505965143442154,
+        "contradiction": 0.6328673958778381
+      }
+    },
+    {
+      "premise": "RESULTS The main results are shown on the top of Table 2. GPT-4 (OpenAI, 2023) with CoT prompting achieves a modest end-to-end task success rate of 11.70%, which is significantly lower than the human performance of 78.24%. ",
+      "text": "GPT-4 使用 CoT 的成本比人类低。",
+      "expected": "neutral",
+      "status": "ok",
+      "label": "entailment",
+      "scores": {
+        "entailment": 0.6929295063018799,
+        "neutral": 0.19560354948043823,
+        "contradiction": 0.11146694421768188
+      }
+    },
+    {
+      "premise": "The model does not retrieve any external documents.",
+      "text": "该模型不检索外部文档。",
+      "expected": "entailment",
+      "status": "ok",
+      "label": "entailment",
+      "scores": {
+        "entailment": 0.9818015694618225,
+        "neutral": 0.012457013130187988,
+        "contradiction": 0.005741376429796219
+      }
+    },
+    {
+      "premise": "The model does not retrieve any external documents.",
+      "text": "该模型会检索外部文档。",
+      "expected": "contradiction",
+      "status": "ok",
+      "label": "contradiction",
+      "scores": {
+        "entailment": 0.03990095481276512,
+        "neutral": 0.019778097048401833,
+        "contradiction": 0.9403209686279297
+      }
+    },
+    {
+      "premise": "The model does not retrieve any external documents.",
+      "text": "该模型使用了十亿个参数。",
+      "expected": "neutral",
+      "status": "ok",
+      "label": "neutral",
+      "scores": {
+        "entailment": 0.0009776786901056767,
+        "neutral": 0.8598356246948242,
+        "contradiction": 0.13918671011924744
+      }
+    }
+  ]
+}

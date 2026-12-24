@@ -1,0 +1,147 @@
+{
+  "question": "比较 longbench 和 longmemeval 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "longbench",
+      "cid": "longbench:0001:dae072cd1ce8",
+      "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding"
+    },
+    {
+      "pid": "longmemeval",
+      "cid": "longmemeval:0001:6c6523429f53",
+      "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention."
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "longbench",
+        "cid": "longbench:0001:dae072cd1ce8",
+        "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding",
+        "finding": "LongBench 是首个用于长上下文理解的英双语多任务基准测试，旨在更严谨地评估长上下文理解能力。",
+        "ms": 1573
+      },
+      {
+        "pid": "longmemeval",
+        "cid": "longmemeval:0001:6c6523429f53",
+        "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention.",
+        "finding": "LONGMEMEVAL 通过构建一个综合基准来评估聊天助手在信息提取、多会话推理、时间推理、知识更新和克制这五项核心长期记忆能力上的表现。",
+        "ms": 3017
+      }
+    ],
+    "seconds": 3.0196,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 333,
+      "output_tokens": 109,
+      "total_tokens": 442,
+      "peak_input_tokens": 175,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 158,
+          "output_tokens": 49,
+          "estimated_input_tokens": 80
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 175,
+          "output_tokens": 60,
+          "estimated_input_tokens": 98
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "LongBench 首创英双语长上下文理解多任务基准，而 LONGMEMEVAL 则构建综合基准以评估聊天助手的五项核心长期记忆能力。",
+    "seconds": 1.0241,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 316,
+      "output_tokens": 46,
+      "total_tokens": 362,
+      "peak_input_tokens": 316,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 316,
+          "output_tokens": 46,
+          "estimated_input_tokens": 267
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "LongBench 首创英双语长上下文理解多任务基准，而 LONGMEMEVAL 则构建综合基准以评估聊天助手的五项核心长期记忆能力。",
+          "quotes": [
+            {
+              "citation": "[longbench/longbench:0001:dae072cd1ce8]",
+              "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding"
+            },
+            {
+              "citation": "[longmemeval/longmemeval:0001:6c6523429f53]",
+              "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "LongBench 首创英双语长上下文理解多任务基准有依据，LONGMEMEVAL 构建综合基准评估五项核心长期记忆能力也有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.4599674344062805,
+              "neutral": 0.3725101351737976,
+              "contradiction": 0.16752247512340546
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 50
+      }
+    },
+    "seconds": 1.3589,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 262,
+      "output_tokens": 50,
+      "total_tokens": 312,
+      "peak_input_tokens": 262,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 262,
+          "output_tokens": 50,
+          "estimated_input_tokens": 191
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "question": "比较 longmemeval 和 memorysurvey 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "longmemeval",
+      "cid": "longmemeval:0001:6c6523429f53",
+      "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention."
+    },
+    {
+      "pid": "memorysurvey",
+      "cid": "memorysurvey:0016:95a4664744cf",
+      "quote": "we discuss three key problems including: (1) what is the memory of LLM-based agents? (2) why do we need the memory in LLM-based agents? and (3) how to implement and evaluate the memory in LLM-based agents?"
+    }
+  ],
+  "serial": {
+    "result": [
+      null,
+      null
+    ],
+    "seconds": 1.9315,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 356,
+      "output_tokens": 83,
+      "total_tokens": 439,
+      "peak_input_tokens": 183,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 173,
+          "output_tokens": 43,
+          "estimated_input_tokens": 94
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 183,
+          "output_tokens": 40,
+          "estimated_input_tokens": 87
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      null,
+      null
+    ],
+    "seconds": 1.6917,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 356,
+      "output_tokens": 83,
+      "total_tokens": 439,
+      "peak_input_tokens": 183,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 183,
+          "output_tokens": 40,
+          "estimated_input_tokens": 87
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 173,
+          "output_tokens": 43,
+          "estimated_input_tokens": 94
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "",
+    "seconds": 0.0,
+    "usage": {
+      "call_count": 0,
+      "reported_calls": 0,
+      "failed_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "peak_input_tokens": 0,
+      "peak_input_estimated": false,
+      "calls": []
+    }
+  },
+  "direct": {
+    "result": "LONGMEMEVAL 提出用于评估长程记忆能力的综合基准，涵盖信息提取等五项核心能力；MemorySurvey 则聚焦于探讨大语言模型智能体的记忆定义、必要性及实现评估问题。",
+    "seconds": 0.9099,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 273,
+      "output_tokens": 55,
+      "total_tokens": 328,
+      "peak_input_tokens": 273,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 273,
+          "output_tokens": 55,
+          "estimated_input_tokens": 174
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "",
+          "quotes": [
+            {
+              "citation": "[longmemeval/longmemeval:0001:6c6523429f53]",
+              "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention."
+            },
+            {
+              "citation": "[memorysurvey/memorysurvey:0016:95a4664744cf]",
+              "quote": "we discuss three key problems including: (1) what is the memory of LLM-based agents? (2) why do we need the memory in LLM-based agents? and (3) how to implement and evaluate the memory in LLM-based agents?"
+            }
+          ],
+          "errors": [
+            "invalid_text"
+          ],
+          "supported": false,
+          "reason": "引文仅提及评估五个核心能力，未说明具体归属或比较关系。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 0.9546,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 253,
+      "output_tokens": 41,
+      "total_tokens": 294,
+      "peak_input_tokens": 253,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 253,
+          "output_tokens": 41,
+          "estimated_input_tokens": 154
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 1238,
+    "output_tokens": 262,
+    "total_tokens": 1500,
+    "peak_input_tokens": 273,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 173,
+        "output_tokens": 43,
+        "estimated_input_tokens": 94
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 183,
+        "output_tokens": 40,
+        "estimated_input_tokens": 87
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 183,
+        "output_tokens": 40,
+        "estimated_input_tokens": 87
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 173,
+        "output_tokens": 43,
+        "estimated_input_tokens": 94
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 273,
+        "output_tokens": 55,
+        "estimated_input_tokens": 174
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 253,
+        "output_tokens": 41,
+        "estimated_input_tokens": 154
+      }
+    ]
+  }
+}

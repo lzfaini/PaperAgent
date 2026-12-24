@@ -1,0 +1,1 @@
+{"query": "LATS 在方法上如何把蒙特卡洛树搜索适配到语言智能体？", "text": "LATS adapts MCTS to language agents via Monte Carlo sampling over action sequences, integrating semantic reasoning into value estimation for optimal dialogue generation.", "ms": 565.5540000007022}

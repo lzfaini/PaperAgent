@@ -1,0 +1,1 @@
+{"query": "RAP 是如何把推理过程形式化为马尔可夫决策过程的？", "text": "Rational Action Planning formalizes reasoning as a Markov Decision Process by modeling states, actions, and rewards to optimize expected utility over time steps.", "ms": 418.8753999915207}

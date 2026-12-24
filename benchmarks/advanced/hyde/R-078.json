@@ -1,0 +1,1 @@
+{"query": "RAP 在实验中主要使用哪个基础模型以及什么采样温度？", "text": "The RAP study employs LLaMA-2 as the base model with a sampling temperature of 0.7 for inference stability.", "ms": 391.131199998199}

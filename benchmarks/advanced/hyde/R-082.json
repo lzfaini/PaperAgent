@@ -1,0 +1,1 @@
+{"query": "LongBench 在评估时如何处理超过模型最大上下文长度的输入？", "text": "LongBench truncates inputs exceeding model context limits via sliding window, preserving semantic integrity for evaluation consistency.", "ms": 328.56120000360534}

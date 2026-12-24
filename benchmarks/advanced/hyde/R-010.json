@@ -1,0 +1,1 @@
+{"query": "WebArena 如何评估信息检索类任务？", "text": "WebArena evaluates information retrieval tasks via multi-step agent interactions, measuring success rates against ground truth answers in simulated browser environments.", "ms": 512.4581999989459}

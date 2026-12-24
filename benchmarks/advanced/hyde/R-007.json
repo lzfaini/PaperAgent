@@ -1,0 +1,1 @@
+{"query": "WebArena 如何保证环境的可复现性？", "text": "WebArena ensures reproducibility via deterministic environment initialization, fixed seed policies, and standardized benchmark protocols as defined in its official documentation.", "ms": 472.6552000065567}

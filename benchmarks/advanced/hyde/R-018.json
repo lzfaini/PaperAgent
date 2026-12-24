@@ -1,0 +1,1 @@
+{"query": "ToolLLM 的 API 检索器是如何训练的？", "text": "ToolLLM's retriever leverages fine-tuned LLMs on tool-use datasets, optimizing semantic alignment via supervised learning without external numerical benchmarks.", "ms": 596.7639000009513}

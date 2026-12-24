@@ -1,0 +1,147 @@
+{
+  "question": "比较 reflexion 和 selfrefine 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "reflexion",
+      "cid": "reflexion:0001:ec12c97af578",
+      "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback."
+    },
+    {
+      "pid": "selfrefine",
+      "cid": "selfrefine:0001:e2f98a8ad482",
+      "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider."
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "reflexion",
+        "cid": "reflexion:0001:ec12c97af578",
+        "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback.",
+        "finding": "Reflexion 框架通过语言反馈而非更新权重来强化语言智能体。",
+        "ms": 1121
+      },
+      {
+        "pid": "selfrefine",
+        "cid": "selfrefine:0001:e2f98a8ad482",
+        "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider.",
+        "finding": "SELF-REFINE 的核心方法是不依赖任何监督训练数据、额外训练或强化学习，而是仅使用一个大型语言模型（LLM）同时承担生成者、优化者和反馈提供者的角色。",
+        "ms": 2449
+      }
+    ],
+    "seconds": 2.4508,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 325,
+      "output_tokens": 104,
+      "total_tokens": 429,
+      "peak_input_tokens": 170,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 155,
+          "output_tokens": 39,
+          "estimated_input_tokens": 72
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 170,
+          "output_tokens": 65,
+          "estimated_input_tokens": 86
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "Reflexion 通过语言反馈强化智能体而非更新权重；SelfRefine 则利用单一 LLM 兼任生成、优化与反馈角色，无需额外训练数据或强化学习。",
+    "seconds": 1.4291,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 303,
+      "output_tokens": 51,
+      "total_tokens": 354,
+      "peak_input_tokens": 303,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 303,
+          "output_tokens": 51,
+          "estimated_input_tokens": 238
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "Reflexion 通过语言反馈强化智能体而非更新权重；SelfRefine 则利用单一 LLM 兼任生成、优化与反馈角色，无需额外训练数据或强化学习。",
+          "quotes": [
+            {
+              "citation": "[reflexion/reflexion:0001:ec12c97af578]",
+              "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback."
+            },
+            {
+              "citation": "[selfrefine/selfrefine:0001:e2f98a8ad482]",
+              "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "Reflexion 原文明确提及通过语言反馈强化而非更新权重；SelfRefine 原文确认无需训练数据、额外训练或强化学习，且由单一 LLM 兼任生成、优化与反馈角色。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.6139589548110962,
+              "neutral": 0.041095416992902756,
+              "contradiction": 0.3449456989765167
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 30
+      }
+    },
+    "seconds": 1.5573,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 258,
+      "output_tokens": 70,
+      "total_tokens": 328,
+      "peak_input_tokens": 258,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 258,
+          "output_tokens": 70,
+          "estimated_input_tokens": 179
+        }
+      ]
+    }
+  }
+}

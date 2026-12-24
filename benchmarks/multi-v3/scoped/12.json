@@ -1,0 +1,147 @@
+{
+  "question": "比较 agentbench 和 webarena 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "agentbench",
+      "cid": "agentbench:0014:c532eac8626b",
+      "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types"
+    },
+    {
+      "pid": "webarena",
+      "cid": "webarena:0001:20ce943e80ca",
+      "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "agentbench",
+        "cid": "agentbench:0014:c532eac8626b",
+        "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types",
+        "finding": "AgentBench 通过引入将大语言模型评估为智能体的概念，提出了一套标准化的综合基准测试，该基准测试定义了包含三种类型的八个不同环境。",
+        "ms": 901
+      },
+      {
+        "pid": "webarena",
+        "cid": "webarena:0001:20ce943e80ca",
+        "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web",
+        "finding": "本文构建了一个高度真实且可复现的语言引导智能体环境，专注于让智能体在网络上执行任务。",
+        "ms": 1863
+      }
+    ],
+    "seconds": 1.8643,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 331,
+      "output_tokens": 97,
+      "total_tokens": 428,
+      "peak_input_tokens": 167,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 167,
+          "output_tokens": 51,
+          "estimated_input_tokens": 85
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 164,
+          "output_tokens": 46,
+          "estimated_input_tokens": 81
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "AgentBench 提出将大语言模型评估为智能体的概念并建立标准化基准，定义了八种不同环境；WebArena 则构建了高度真实且可复现的语言引导智能体环境，专注于网络任务执行。",
+    "seconds": 1.0564,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 306,
+      "output_tokens": 58,
+      "total_tokens": 364,
+      "peak_input_tokens": 306,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 306,
+          "output_tokens": 58,
+          "estimated_input_tokens": 256
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "AgentBench 提出将大语言模型评估为智能体的概念并建立标准化基准，定义了八种不同环境；WebArena 则构建了高度真实且可复现的语言引导智能体环境，专注于网络任务执行。",
+          "quotes": [
+            {
+              "citation": "[agentbench/agentbench:0014:c532eac8626b]",
+              "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types"
+            },
+            {
+              "citation": "[webarena/webarena:0001:20ce943e80ca]",
+              "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "AgentBench 定义八种环境有依据，WebArena 专注网络任务执行有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.8196325302124023,
+              "neutral": 0.10339774936437607,
+              "contradiction": 0.07696966826915741
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 30
+      }
+    },
+    "seconds": 0.9978,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 272,
+      "output_tokens": 38,
+      "total_tokens": 310,
+      "peak_input_tokens": 272,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 272,
+          "output_tokens": 38,
+          "estimated_input_tokens": 204
+        }
+      ]
+    }
+  }
+}

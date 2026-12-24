@@ -1,0 +1,47 @@
+{
+  "model": "qwen/qwen3.8-max",
+  "settings": {
+    "PAPERAGENT_TRACE": "0",
+    "PAPERAGENT_NLI": "guard",
+    "PAPERAGENT_CONTEXT_V1": "1",
+    "PAPERAGENT_HARNESS": "1",
+    "PAPERAGENT_TRUSTED_RAG": "1",
+    "PAPERAGENT_RETRIEVAL": "hybrid",
+    "PAPERAGENT_ATOMIC": "0"
+  },
+  "temperature": 0,
+  "thinking": false,
+  "cases": [
+    [
+      "比较 Self-RAG 和 Toolformer 的核心机制。它们如何利用外部信息？",
+      21,
+      71
+    ],
+    [
+      "比较 LATS 和 Reflexion 的核心机制。它们分别如何改进智能体决策？",
+      26,
+      61
+    ],
+    [
+      "比较 WebArena 和 OSWorld 的核心贡献。两者支持的交互环境有何差别？",
+      6,
+      51
+    ],
+    [
+      "比较 AnyTool 和 ToolLLM 在工具使用方面的核心贡献。两者侧重点有何不同？",
+      31,
+      16
+    ]
+  ],
+  "sha256": {
+    "chunks.jsonl": "0b5037ca72c06d166584c17967e22aedf830137ca0713652d86d7bb16235c719",
+    "R.jsonl": "6e33016d5c7a42b7ee1dbb2740f651f7c2a4cec823ac02788277c4f12b41b9a2",
+    "research_ab.py": "b403bd14800f54ee7e20e1772da633426531ff9a57ab5665a742f7cd3aab92dd",
+    "research.py": "baba0dfee4b53732a858c378d4bd67276f663f8500abf798c2ef247a29c4bebe",
+    "evidence_loop.py": "c59cd118e350f62457e35583f34fec0a38afc733d3e97bbf5ab66fa4f8b4109a",
+    "nli.py": "3db689a186c75ab370d1f138fc553a5f287261747c2bd9aa75e136fa939e0bdc",
+    "orchestrator.py": "63defa3f36d59bb460f8954bed22cd0b4e97b55feb631afd9a33134990ee08c4",
+    "stages.py": "57bc0c0011f5d27afa6d7dc63198a1e4fbdf9b19fd65c2e1311538cd69ace6bb",
+    "hybrid_search.py": "c313b347d9625882ed8e3f98e271fad1a98567cb879180e95fb6ea6d88ce4542"
+  }
+}

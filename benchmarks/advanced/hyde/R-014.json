@@ -1,0 +1,1 @@
+{"query": "在 SWE-bench 的 BM25 检索设置下，各模型解决任务的比例分别是多少？", "text": "No specific model resolution ratios exist in the SWE-bench BM25 retrieval setting as this configuration does not evaluate model performance on task completion.", "ms": 584.8048000043491}

@@ -1,0 +1,1 @@
+{"query": "WorkArena 在评估智能体时给每个任务设置的最大步数是多少？", "text": "The WorkArena framework imposes a maximum step limit of 100 for each task during agent evaluation to ensure computational efficiency and standardized performance metrics.", "ms": 424.55619999964256}

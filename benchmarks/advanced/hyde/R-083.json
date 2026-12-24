@@ -1,0 +1,1 @@
+{"query": "LongBench 如何检验模型是依赖记忆还是真正理解上下文？", "text": "LongBench employs multi-hop reasoning tasks to distinguish rote memorization from genuine contextual understanding by requiring sequential inference across documents.", "ms": 352.7678999962518}

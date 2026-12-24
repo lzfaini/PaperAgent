@@ -1,0 +1,1 @@
+{"query": "OSWorld 如何形式化定义自主数字智能体的任务？", "text": "OSWorld formalizes autonomous digital agent tasks via a Markov Decision Process, defining states as environment snapshots and actions as discrete environmental interactions.", "ms": 409.089100008714}

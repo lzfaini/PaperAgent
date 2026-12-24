@@ -1,0 +1,147 @@
+{
+  "question": "比较 lats 和 rap 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "lats",
+      "cid": "lats:0001:2b643613bc7e",
+      "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning"
+    },
+    {
+      "pid": "rap",
+      "cid": "rap:0001:fe32f4b74201",
+      "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "lats",
+        "cid": "lats:0001:2b643613bc7e",
+        "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning",
+        "finding": "LATS 提出了首个通用框架，通过协同大语言模型在推理、行动和规划方面的能力来整合其功能。",
+        "ms": 955
+      },
+      {
+        "pid": "rap",
+        "cid": "rap:0001:fe32f4b74201",
+        "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent",
+        "finding": "RAP 将大语言模型重新定位为既是世界模型又是推理代理，以构建新的推理框架。",
+        "ms": 1966
+      }
+    ],
+    "seconds": 1.9679,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 322,
+      "output_tokens": 91,
+      "total_tokens": 413,
+      "peak_input_tokens": 161,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 161,
+          "output_tokens": 48,
+          "estimated_input_tokens": 75
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 161,
+          "output_tokens": 43,
+          "estimated_input_tokens": 70
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "LATS 提出首个协同大模型推理、行动与规划的通用框架；RAP 则将大模型重塑为兼具世界模型与推理代理角色的新框架。",
+    "seconds": 0.9151,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 287,
+      "output_tokens": 44,
+      "total_tokens": 331,
+      "peak_input_tokens": 287,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 287,
+          "output_tokens": 44,
+          "estimated_input_tokens": 205
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "LATS 提出首个协同大模型推理、行动与规划的通用框架；RAP 则将大模型重塑为兼具世界模型与推理代理角色的新框架。",
+          "quotes": [
+            {
+              "citation": "[lats/lats:0001:2b643613bc7e]",
+              "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning"
+            },
+            {
+              "citation": "[rap/rap:0001:fe32f4b74201]",
+              "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "LATS 的“首个通用框架”及 RAP 的“重塑为兼具世界模型与推理代理角色”均有原文直接支持。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.6731094121932983,
+              "neutral": 0.09361293911933899,
+              "contradiction": 0.23327761888504028
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 34
+      }
+    },
+    "seconds": 1.3841,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 251,
+      "output_tokens": 54,
+      "total_tokens": 305,
+      "peak_input_tokens": 251,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 251,
+          "output_tokens": 54,
+          "estimated_input_tokens": 160
+        }
+      ]
+    }
+  }
+}

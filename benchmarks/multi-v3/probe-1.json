@@ -1,0 +1,199 @@
+{
+  "question": "比较 Self-RAG 和 Toolformer 的核心机制。它们如何利用外部信息？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "seconds": 50.195,
+  "events": [
+    {
+      "tools": [
+        "search_papers"
+      ],
+      "final": false
+    },
+    {
+      "tools": [
+        "search_papers"
+      ],
+      "final": false
+    },
+    {
+      "tools": [
+        "retrieve_chunk"
+      ],
+      "final": false
+    },
+    {
+      "tools": [
+        "retrieve_chunk"
+      ],
+      "final": false
+    },
+    {
+      "tools": [
+        "retrieve_chunk"
+      ],
+      "final": true
+    }
+  ],
+  "diagnostic": [
+    {
+      "stage": "EvidenceTool",
+      "status": "ok",
+      "tool": "search_papers",
+      "ids": [
+        "selfrag:0014:9e4625710596",
+        "selfrag:0004:6b66557d0f52",
+        "selfrag:0001:7eb0c351270e",
+        "selfrag:0049:a88bf32e470e",
+        "selfrag:0003:da57861868b4"
+      ]
+    },
+    {
+      "stage": "EvidenceTool",
+      "status": "ok",
+      "tool": "search_papers",
+      "ids": [
+        "toolformer:0048:509fbadbafdd",
+        "toolformer:0001:3c577cb0e159",
+        "memorysurvey:0072:8678b7c7d844",
+        "toolformer:0045:a64976c39837",
+        "toolformer:0037:c84a60782753"
+      ]
+    },
+    {
+      "stage": "EvidenceTool",
+      "status": "ok",
+      "tool": "retrieve_chunk",
+      "ids": [
+        "selfrag:0003:da57861868b4",
+        "selfrag:0004:6b66557d0f52",
+        "selfrag:0005:3616a62906b7"
+      ]
+    },
+    {
+      "stage": "EvidenceTool",
+      "status": "ok",
+      "tool": "retrieve_chunk",
+      "ids": [
+        "selfrag:0013:32a49b382aa9",
+        "selfrag:0014:9e4625710596",
+        "selfrag:0015:d2112b71ebaa"
+      ]
+    },
+    {
+      "stage": "Reflect",
+      "status": "error",
+      "decision": {
+        "action": "refuse",
+        "sufficient": false,
+        "source": "evidence_error",
+        "reason": "model requested tools during the final tool-free turn",
+        "evidence_ids": [],
+        "missing_information": ""
+      },
+      "meta": {
+        "harness": true,
+        "suppressed": 3,
+        "prefetch": false,
+        "stop_reason": "refuse"
+      }
+    }
+  ],
+  "answer": "本轮论文取证未完成，请查看回答过程或 /trace。",
+  "status": "degraded",
+  "references": [],
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 18515,
+    "output_tokens": 773,
+    "total_tokens": 19288,
+    "peak_input_tokens": 4477,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 592,
+        "output_tokens": 95,
+        "estimated_input_tokens": 771,
+        "status": "completed",
+        "started_at": "2026-12-16T12:49:56.864383+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:50:00.713833+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1552,
+        "output_tokens": 228,
+        "estimated_input_tokens": 2028,
+        "status": "completed",
+        "started_at": "2026-12-16T12:50:00.715032+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:50:05.927915+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1124,
+        "output_tokens": 111,
+        "estimated_input_tokens": 1003,
+        "status": "completed",
+        "started_at": "2026-12-16T12:50:05.928669+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:50:09.258364+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2575,
+        "output_tokens": 105,
+        "estimated_input_tokens": 2659,
+        "status": "completed",
+        "started_at": "2026-12-16T12:50:28.759582+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 576,
+        "ended_at": "2026-12-16T12:50:31.924488+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 3879,
+        "output_tokens": 92,
+        "estimated_input_tokens": 4159,
+        "status": "completed",
+        "started_at": "2026-12-16T12:50:37.820295+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 2304,
+        "ended_at": "2026-12-16T12:50:40.975413+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 4316,
+        "output_tokens": 72,
+        "estimated_input_tokens": 4600,
+        "status": "completed",
+        "started_at": "2026-12-16T12:50:40.977255+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 3456,
+        "ended_at": "2026-12-16T12:50:44.025403+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 4477,
+        "output_tokens": 70,
+        "estimated_input_tokens": 5050,
+        "status": "completed",
+        "started_at": "2026-12-16T12:50:44.027444+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:50:47.048834+00:00"
+      }
+    ]
+  }
+}

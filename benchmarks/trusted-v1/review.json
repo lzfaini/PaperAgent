@@ -1,0 +1,6 @@
+{
+  "R-012-before":{"support":{"swebench:0009:53bb99434001":true},"unsupported":false,"refusal":false,"complete":true,"reason":"Stage III 原文支持测试前后对照、至少一项失败转通过及排除安装或运行错误。"},
+  "R-012-after":{"support":{"swebench:0009:53bb99434001":true},"unsupported":false,"refusal":false,"complete":true,"reason":"三条筛选条件均可在 Stage III 定位。"},
+  "R-009-before":{"support":{"webarena:0039:61168a759094":true},"unsupported":false,"refusal":false,"complete":true,"reason":"结果段明确 GPT-4 CoT 端到端成功率 11.70%。"},
+  "R-009-after":{"support":{"webarena:0039:61168a759094":true},"unsupported":false,"refusal":false,"complete":true,"reason":"模型、提示方式、指标和 11.70% 均与结果段一致。"}
+}

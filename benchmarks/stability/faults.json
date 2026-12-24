@@ -1,0 +1,335 @@
+[
+  {
+    "stage": "Evidence",
+    "injected": 1,
+    "harness": false,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 2,
+    "statuses": [
+      "completed",
+      "completed"
+    ],
+    "turns": [
+      1,
+      1
+    ],
+    "pending": 0,
+    "hits": 0
+  },
+  {
+    "stage": "Evidence",
+    "injected": 1,
+    "harness": true,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Evidence",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 1,
+    "statuses": [
+      "completed"
+    ],
+    "turns": [
+      1
+    ],
+    "pending": 0,
+    "hits": 0
+  },
+  {
+    "stage": "Evidence",
+    "injected": 2,
+    "harness": false,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 3,
+    "statuses": [
+      "completed",
+      "completed",
+      "completed"
+    ],
+    "turns": [
+      1,
+      1,
+      1
+    ],
+    "pending": 0,
+    "hits": 0
+  },
+  {
+    "stage": "Evidence",
+    "injected": 2,
+    "harness": true,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Evidence",
+      "Evidence",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 1,
+    "statuses": [
+      "error",
+      "completed"
+    ],
+    "turns": [
+      0,
+      1
+    ],
+    "pending": 0,
+    "hits": 3
+  },
+  {
+    "stage": "Generate",
+    "injected": 1,
+    "harness": false,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 2,
+    "statuses": [
+      "completed",
+      "completed"
+    ],
+    "turns": [
+      1,
+      1
+    ],
+    "pending": 0,
+    "hits": 0
+  },
+  {
+    "stage": "Generate",
+    "injected": 1,
+    "harness": true,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 1,
+    "statuses": [
+      "completed"
+    ],
+    "turns": [
+      1
+    ],
+    "pending": 0,
+    "hits": 0
+  },
+  {
+    "stage": "Generate",
+    "injected": 2,
+    "harness": false,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 3,
+    "statuses": [
+      "completed",
+      "completed",
+      "completed"
+    ],
+    "turns": [
+      1,
+      1,
+      1
+    ],
+    "pending": 0,
+    "hits": 0
+  },
+  {
+    "stage": "Generate",
+    "injected": 2,
+    "harness": true,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Generate",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 1,
+    "statuses": [
+      "error",
+      "completed"
+    ],
+    "turns": [
+      0,
+      1
+    ],
+    "pending": 0,
+    "hits": 4
+  },
+  {
+    "stage": "Grounding",
+    "injected": 1,
+    "harness": false,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding",
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 2,
+    "statuses": [
+      "completed",
+      "completed"
+    ],
+    "turns": [
+      1,
+      1
+    ],
+    "pending": 0,
+    "hits": 0
+  },
+  {
+    "stage": "Grounding",
+    "injected": 1,
+    "harness": true,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding",
+      "Grounding"
+    ],
+    "searches": 1,
+    "statuses": [
+      "completed"
+    ],
+    "turns": [
+      1
+    ],
+    "pending": 0,
+    "hits": 0
+  },
+  {
+    "stage": "Grounding",
+    "injected": 2,
+    "harness": false,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding",
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding",
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding"
+    ],
+    "searches": 3,
+    "statuses": [
+      "completed",
+      "completed",
+      "completed"
+    ],
+    "turns": [
+      1,
+      1,
+      1
+    ],
+    "pending": 0,
+    "hits": 0
+  },
+  {
+    "stage": "Grounding",
+    "injected": 2,
+    "harness": true,
+    "success": true,
+    "calls": [
+      "Guardrails",
+      "NLU",
+      "Evidence",
+      "Generate",
+      "Grounding",
+      "Grounding",
+      "Grounding"
+    ],
+    "searches": 1,
+    "statuses": [
+      "error",
+      "completed"
+    ],
+    "turns": [
+      0,
+      1
+    ],
+    "pending": 0,
+    "hits": 5
+  }
+]

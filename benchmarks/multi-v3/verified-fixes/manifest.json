@@ -1,0 +1,22 @@
+{
+  "purpose": "Verify production Supervisor.read (scoped_reading=1), Reviewer short-circuit, and multi-quote NLI advisory on cases 19, 20, 27",
+  "model": "qwen3.5:4b",
+  "digest": "d8b0f5e9760cd1682034f292d7ef72ec46f432149be0df7574bf2d6e92e38c04",
+  "nli": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+  "cases": [
+    19,
+    20,
+    27
+  ],
+  "settings": {
+    "PAPERAGENT_NLI": "guard",
+    "PAPERAGENT_SCOPED_READING": "1",
+    "PAPERAGENT_NLI_MULTI_GUARD": "0"
+  },
+  "hashes": {
+    "research.py": "48c7ceb234b754fd6347935fca57fa3f9d8610a473b749c2b48ef55d86e25ba3",
+    "nli.py": "3db689a186c75ab370d1f138fc553a5f287261747c2bd9aa75e136fa939e0bdc",
+    "chunks.jsonl": "0b5037ca72c06d166584c17967e22aedf830137ca0713652d86d7bb16235c719",
+    "R.jsonl": "6e33016d5c7a42b7ee1dbb2740f651f7c2a4cec823ac02788277c4f12b41b9a2"
+  }
+}

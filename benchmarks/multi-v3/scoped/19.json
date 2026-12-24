@@ -1,0 +1,147 @@
+{
+  "question": "比较 selfrag 和 selfrefine 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "selfrag",
+      "cid": "selfrag:0001:7eb0c351270e",
+      "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection."
+    },
+    {
+      "pid": "selfrefine",
+      "cid": "selfrefine:0001:e2f98a8ad482",
+      "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider."
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "selfrag",
+        "cid": "selfrag:0001:7eb0c351270e",
+        "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection.",
+        "finding": "Self-RAG 通过引入检索和自反思机制来增强语言模型的质量和事实准确性。",
+        "ms": 1911
+      },
+      {
+        "pid": "selfrefine",
+        "cid": "selfrefine:0001:e2f98a8ad482",
+        "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider.",
+        "finding": "SELF-REFINE 的核心方法是不依赖任何监督训练数据、额外训练或强化学习，而是仅使用一个大型语言模型（LLM）同时承担生成者、优化者和反馈提供者的角色。",
+        "ms": 1111
+      }
+    ],
+    "seconds": 1.9116,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 337,
+      "output_tokens": 106,
+      "total_tokens": 443,
+      "peak_input_tokens": 170,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 170,
+          "output_tokens": 65,
+          "estimated_input_tokens": 86
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 167,
+          "output_tokens": 41,
+          "estimated_input_tokens": 83
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "Self-RAG 通过引入检索与自反思机制提升事实准确性；Self-Refine 则无需监督训练或强化学习，仅用单一 LLM 兼任生成、优化与反馈角色。",
+    "seconds": 1.1983,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 317,
+      "output_tokens": 53,
+      "total_tokens": 370,
+      "peak_input_tokens": 317,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 317,
+          "output_tokens": 53,
+          "estimated_input_tokens": 254
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "Self-RAG 通过引入检索与自反思机制提升事实准确性；Self-Refine 则无需监督训练或强化学习，仅用单一 LLM 兼任生成、优化与反馈角色。",
+          "quotes": [
+            {
+              "citation": "[selfrag/selfrag:0001:7eb0c351270e]",
+              "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection."
+            },
+            {
+              "citation": "[selfrefine/selfrefine:0001:e2f98a8ad482]",
+              "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider."
+            }
+          ],
+          "errors": [],
+          "supported": false,
+          "reason": "NLI contradiction: check the claim against its exact quote",
+          "nli": {
+            "status": "ok",
+            "label": "contradiction",
+            "scores": {
+              "entailment": 0.027118345722556114,
+              "neutral": 0.05014672502875328,
+              "contradiction": 0.9227349162101746
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 1,
+        "ms": 43
+      }
+    },
+    "seconds": 1.5368,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 272,
+      "output_tokens": 65,
+      "total_tokens": 337,
+      "peak_input_tokens": 272,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 272,
+          "output_tokens": 65,
+          "estimated_input_tokens": 189
+        }
+      ]
+    }
+  }
+}

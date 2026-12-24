@@ -1,0 +1,147 @@
+{
+  "question": "比较 longbench 和 promptbench 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "longbench",
+      "cid": "longbench:0001:dae072cd1ce8",
+      "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding"
+    },
+    {
+      "pid": "promptbench",
+      "cid": "promptbench:0001:90ca663e5f74",
+      "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "longbench",
+        "cid": "longbench:0001:dae072cd1ce8",
+        "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding",
+        "finding": "LongBench 是首个用于长上下文理解的英双语多任务基准测试，旨在更严谨地评估长上下文理解能力。",
+        "ms": 917
+      },
+      {
+        "pid": "promptbench",
+        "cid": "promptbench:0001:90ca663e5f74",
+        "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers",
+        "finding": "PromptBench 是一个由研究人员易于使用和扩展的统一库，用于评估大语言模型。",
+        "ms": 1665
+      }
+    ],
+    "seconds": 1.6676,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 319,
+      "output_tokens": 90,
+      "total_tokens": 409,
+      "peak_input_tokens": 161,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 158,
+          "output_tokens": 49,
+          "estimated_input_tokens": 80
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 161,
+          "output_tokens": 41,
+          "estimated_input_tokens": 78
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "LongBench 首创英双语多任务长上下文理解基准以进行严谨评估；PromptBench 则提供一套便于研究人员使用与扩展的统一大模型评估库。",
+    "seconds": 0.8195,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 281,
+      "output_tokens": 47,
+      "total_tokens": 328,
+      "peak_input_tokens": 281,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 281,
+          "output_tokens": 47,
+          "estimated_input_tokens": 220
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "LongBench 首创英双语多任务长上下文理解基准以进行严谨评估；PromptBench 则提供一套便于研究人员使用与扩展的统一大模型评估库。",
+          "quotes": [
+            {
+              "citation": "[longbench/longbench:0001:dae072cd1ce8]",
+              "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding"
+            },
+            {
+              "citation": "[promptbench/promptbench:0001:90ca663e5f74]",
+              "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "LongBench 首创英双语多任务长上下文理解基准以进行严谨评估；PromptBench 则提供一套便于研究人员使用与扩展的统一大模型评估库。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.1122467890381813,
+              "neutral": 0.45142242312431335,
+              "contradiction": 0.4363307058811188
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 66
+      }
+    },
+    "seconds": 1.2308,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 249,
+      "output_tokens": 53,
+      "total_tokens": 302,
+      "peak_input_tokens": 249,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 249,
+          "output_tokens": 53,
+          "estimated_input_tokens": 177
+        }
+      ]
+    }
+  }
+}

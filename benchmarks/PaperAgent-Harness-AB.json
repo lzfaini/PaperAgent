@@ -1,0 +1,74 @@
+{
+  "all": {
+    "before": {
+      "n": 4,
+      "answers": 2,
+      "tokens": 68351,
+      "input": 64321,
+      "output": 4030,
+      "calls": 31,
+      "seconds": 149.76,
+      "probes": 14,
+      "cache_hits": 0,
+      "suppressed": 0,
+      "gold_hits": 2,
+      "citations": 2,
+      "checked": 2,
+      "supported": 2,
+      "precision": 1.0
+    },
+    "after": {
+      "n": 4,
+      "answers": 4,
+      "tokens": 55321,
+      "input": 50498,
+      "output": 4823,
+      "calls": 26,
+      "seconds": 173.49,
+      "probes": 10,
+      "cache_hits": 0,
+      "suppressed": 9,
+      "gold_hits": 4,
+      "citations": 7,
+      "checked": 7,
+      "supported": 6,
+      "precision": 0.8571428571428571
+    }
+  },
+  "paired_answers": {
+    "before": {
+      "n": 2,
+      "answers": 2,
+      "tokens": 33598,
+      "input": 31478,
+      "output": 2120,
+      "calls": 17,
+      "seconds": 81.97,
+      "probes": 6,
+      "cache_hits": 0,
+      "suppressed": 0,
+      "gold_hits": 2,
+      "citations": 2,
+      "checked": 2,
+      "supported": 2,
+      "precision": 1.0
+    },
+    "after": {
+      "n": 2,
+      "answers": 2,
+      "tokens": 20902,
+      "input": 19218,
+      "output": 1684,
+      "calls": 12,
+      "seconds": 82.31,
+      "probes": 4,
+      "cache_hits": 0,
+      "suppressed": 2,
+      "gold_hits": 2,
+      "citations": 2,
+      "checked": 2,
+      "supported": 2,
+      "precision": 1.0
+    }
+  }
+}

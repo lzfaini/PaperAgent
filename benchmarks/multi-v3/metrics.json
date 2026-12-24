@@ -1,0 +1,109 @@
+{
+  "direct": {
+    "generated": 30,
+    "attempts": {
+      "n": 30,
+      "mean_seconds": 0.808,
+      "mean_tokens": 284.5,
+      "p50": 0.799,
+      "p95": 0.9399,
+      "total_tokens": 8535
+    }
+  },
+  "multi": {
+    "generated": 13,
+    "attempts": {
+      "n": 30,
+      "mean_seconds": 2.053,
+      "mean_tokens": 557.9,
+      "p50": 1.901,
+      "p95": 2.8839,
+      "total_tokens": 16737
+    },
+    "retained": 10,
+    "read_ok": 34,
+    "including_review": {
+      "n": 30,
+      "mean_seconds": 3.118,
+      "mean_tokens": 843.9,
+      "p50": 2.965,
+      "p95": 4.1546,
+      "total_tokens": 25318
+    },
+    "paired": {
+      "direct": {
+        "n": 13,
+        "mean_seconds": 0.802,
+        "mean_tokens": 281.9,
+        "p50": 0.8,
+        "p95": 0.9208,
+        "total_tokens": 3665
+      },
+      "multi": {
+        "n": 13,
+        "mean_seconds": 2.562,
+        "mean_tokens": 749.8,
+        "p50": 2.633,
+        "p95": 2.9017,
+        "total_tokens": 9748
+      }
+    }
+  },
+  "serial": {
+    "n": 30,
+    "mean_seconds": 1.728,
+    "mean_tokens": 411.6,
+    "p50": 1.728,
+    "p95": 1.9755,
+    "total_tokens": 12347
+  },
+  "parallel": {
+    "n": 30,
+    "mean_seconds": 1.693,
+    "mean_tokens": 411.6,
+    "p50": 1.69,
+    "p95": 2.0331,
+    "total_tokens": 12347
+  },
+  "parallel_faster": 17,
+  "matching_readers": 30,
+  "scoped": {
+    "generated": 29,
+    "attempts": {
+      "n": 30,
+      "mean_seconds": 3.049,
+      "mean_tokens": 761.3,
+      "p50": 2.998,
+      "p95": 4.0437,
+      "total_tokens": 22838
+    },
+    "retained": 27,
+    "read_ok": 59,
+    "including_review": {
+      "n": 30,
+      "mean_seconds": 4.278,
+      "mean_tokens": 1070.3,
+      "p50": 4.128,
+      "p95": 5.4026,
+      "total_tokens": 32108
+    },
+    "paired": {
+      "direct": {
+        "n": 29,
+        "mean_seconds": 0.804,
+        "mean_tokens": 283,
+        "p50": 0.799,
+        "p95": 0.9399,
+        "total_tokens": 8207
+      },
+      "multi": {
+        "n": 29,
+        "mean_seconds": 3.087,
+        "mean_tokens": 771.7,
+        "p50": 3.066,
+        "p95": 4.0437,
+        "total_tokens": 22379
+      }
+    }
+  }
+}

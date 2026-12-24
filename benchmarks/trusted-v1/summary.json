@@ -1,0 +1,165 @@
+{
+  "before": {
+    "seconds": 32.394999999999996,
+    "tokens": 10180,
+    "calls": 12,
+    "citation_support": {
+      "n": 2,
+      "total": 2,
+      "rate": 1
+    },
+    "unsupported_answers": {
+      "n": 0,
+      "total": 2,
+      "rate": 0
+    },
+    "refusals": {
+      "n": 0,
+      "total": 2,
+      "rate": 0
+    },
+    "completion": {
+      "n": 2,
+      "total": 2,
+      "rate": 1
+    },
+    "gold_hit": {
+      "n": 2,
+      "total": 2,
+      "rate": 1
+    },
+    "rows": [
+      {
+        "case": "R-012",
+        "seconds": 35.16,
+        "tokens": 10570,
+        "calls": 6,
+        "action": "answer",
+        "gold_hit": true,
+        "support": {
+          "swebench:0009:53bb99434001": true
+        },
+        "unsupported": false,
+        "refusal": false,
+        "complete": true,
+        "reason": "Stage III 原文支持测试前后对照、至少一项失败转通过及排除安装或运行错误。"
+      },
+      {
+        "case": "R-009",
+        "seconds": 29.63,
+        "tokens": 9790,
+        "calls": 6,
+        "action": "answer",
+        "gold_hit": true,
+        "support": {
+          "webarena:0039:61168a759094": true
+        },
+        "unsupported": false,
+        "refusal": false,
+        "complete": true,
+        "reason": "结果段明确 GPT-4 CoT 端到端成功率 11.70%。"
+      }
+    ],
+    "failures": [],
+    "unpaired": [
+      "R-022"
+    ],
+    "missing": [
+      "R-083"
+    ],
+    "observed_tokens": 30245,
+    "observed_seconds": 102.66
+  },
+  "after": {
+    "seconds": 29.674999999999997,
+    "tokens": 10439.5,
+    "calls": 12,
+    "citation_support": {
+      "n": 2,
+      "total": 2,
+      "rate": 1
+    },
+    "unsupported_answers": {
+      "n": 0,
+      "total": 2,
+      "rate": 0
+    },
+    "refusals": {
+      "n": 0,
+      "total": 2,
+      "rate": 0
+    },
+    "completion": {
+      "n": 2,
+      "total": 2,
+      "rate": 1
+    },
+    "gold_hit": {
+      "n": 2,
+      "total": 2,
+      "rate": 1
+    },
+    "rows": [
+      {
+        "case": "R-012",
+        "seconds": 31.02,
+        "tokens": 10891,
+        "calls": 6,
+        "action": "answer",
+        "gold_hit": true,
+        "support": {
+          "swebench:0009:53bb99434001": true
+        },
+        "unsupported": false,
+        "refusal": false,
+        "complete": true,
+        "reason": "三条筛选条件均可在 Stage III 定位。"
+      },
+      {
+        "case": "R-009",
+        "seconds": 28.33,
+        "tokens": 9988,
+        "calls": 6,
+        "action": "answer",
+        "gold_hit": true,
+        "support": {
+          "webarena:0039:61168a759094": true
+        },
+        "unsupported": false,
+        "refusal": false,
+        "complete": true,
+        "reason": "模型、提示方式、指标和 11.70% 均与结果段一致。"
+      }
+    ],
+    "failures": [
+      {
+        "file": "R-022-after-1.json",
+        "seconds": 19.27,
+        "version": "after",
+        "reported_tokens": 2349,
+        "missing_calls": 1
+      },
+      {
+        "file": "R-022-after-2.json",
+        "seconds": 71.79,
+        "version": "after",
+        "reported_tokens": 14327,
+        "missing_calls": 1
+      },
+      {
+        "file": "R-022-after-3.json",
+        "seconds": 34.71,
+        "version": "after",
+        "reported_tokens": 8585,
+        "missing_calls": 1
+      }
+    ],
+    "unpaired": [],
+    "missing": [
+      "R-022",
+      "R-083"
+    ],
+    "observed_tokens": 46140,
+    "observed_seconds": 185.12
+  }
+}

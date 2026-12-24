@@ -1,0 +1,147 @@
+{
+  "question": "比较 swebench 和 dsagent 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "swebench",
+      "cid": "swebench:0001:731f6599ee54",
+      "quote": "we introduce SWE-bench, an evaluation framework consisting of 2,294 software engineering problems drawn from real GitHub issues and corresponding pull requests across 12 popular Python repositories"
+    },
+    {
+      "pid": "dsagent",
+      "cid": "dsagent:0001:528a8b8a7dde",
+      "quote": "we present DS-Agent, a novel automatic framework that harnesses LLM agent and case-based reasoning (CBR)"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "swebench",
+        "cid": "swebench:0001:731f6599ee54",
+        "quote": "we introduce SWE-bench, an evaluation framework consisting of 2,294 software engineering problems drawn from real GitHub issues and corresponding pull requests across 12 popular Python repositories",
+        "finding": "SWE-bench 的核心贡献是提出了一个由来自真实 GitHub 问题及其对应拉取请求构成的、包含 2,294 个软件工程问题的评估框架，这些内容涵盖了 12 个流行的 Python 仓库。",
+        "ms": 1748
+      },
+      {
+        "pid": "dsagent",
+        "cid": "dsagent:0001:528a8b8a7dde",
+        "quote": "we present DS-Agent, a novel automatic framework that harnesses LLM agent and case-based reasoning (CBR)",
+        "finding": "DS-Agent 的核心方法是一个结合大语言模型代理与案例推理（CBR）的自动框架。",
+        "ms": 2432
+      }
+    ],
+    "seconds": 2.4331,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 324,
+      "output_tokens": 106,
+      "total_tokens": 430,
+      "peak_input_tokens": 170,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 170,
+          "output_tokens": 67,
+          "estimated_input_tokens": 88
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 154,
+          "output_tokens": 39,
+          "estimated_input_tokens": 64
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "SWE-bench 提出包含 2,294 个真实 GitHub 问题的评估框架，而 DS-Agent 则构建了结合大语言模型代理与案例推理的自动框架。",
+    "seconds": 0.8749,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 315,
+      "output_tokens": 51,
+      "total_tokens": 366,
+      "peak_input_tokens": 315,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 315,
+          "output_tokens": 51,
+          "estimated_input_tokens": 239
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "SWE-bench 提出包含 2,294 个真实 GitHub 问题的评估框架，而 DS-Agent 则构建了结合大语言模型代理与案例推理的自动框架。",
+          "quotes": [
+            {
+              "citation": "[swebench/swebench:0001:731f6599ee54]",
+              "quote": "we introduce SWE-bench, an evaluation framework consisting of 2,294 software engineering problems drawn from real GitHub issues and corresponding pull requests across 12 popular Python repositories"
+            },
+            {
+              "citation": "[dsagent/dsagent:0001:528a8b8a7dde]",
+              "quote": "we present DS-Agent, a novel automatic framework that harnesses LLM agent and case-based reasoning (CBR)"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "SWE-bench 的 2,294 个问题数量、来源及构成在引文中均有明确依据；DS-Agent 结合大语言模型代理与案例推理的自动框架描述亦完全匹配。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.9028618931770325,
+              "neutral": 0.05879296362400055,
+              "contradiction": 0.038345176726579666
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 15
+      }
+    },
+    "seconds": 1.6015,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 259,
+      "output_tokens": 70,
+      "total_tokens": 329,
+      "peak_input_tokens": 259,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 259,
+          "output_tokens": 70,
+          "estimated_input_tokens": 164
+        }
+      ]
+    }
+  }
+}

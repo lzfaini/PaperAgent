@@ -1,0 +1,902 @@
+{
+  "V5-001": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率达到78%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-002": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率达到78%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-003": [
+    {
+      "text": "GPT-4 在 House Holding 上未达到78%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-004": [
+    {
+      "text": "训练过程使用八张显卡",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-005": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率达到78%，并且训练过程使用八张显卡",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-006": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率为11.70%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-007": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率为11.70%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-008": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率超过人类",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-009": [
+    {
+      "text": "数据集每天更新",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-010": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率为11.70%，并且数据集每天更新",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-011": [
+    {
+      "text": "人类任务成功率为78.24%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-012": [
+    {
+      "text": "人类任务成功率为78.24%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-013": [
+    {
+      "text": "人类任务成功率低于 GPT-4",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-014": [
+    {
+      "text": "所有被试都接受过专业训练",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-015": [
+    {
+      "text": "人类任务成功率为78.24%，并且所有被试都接受过专业训练",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-016": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为100%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-017": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为100%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-018": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 未能完成全部12项任务",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-019": [
+    {
+      "text": "每项任务只运行一次",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-020": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为100%，并且每项任务只运行一次",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-021": [
+    {
+      "text": "DS-Agent 部署阶段成本降幅超过90%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-022": [
+    {
+      "text": "DS-Agent 部署阶段成本降幅超过90%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-023": [
+    {
+      "text": "DS-Agent 部署阶段成本大幅上升",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-024": [
+    {
+      "text": "系统采用量化部署",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-025": [
+    {
+      "text": "DS-Agent 部署阶段成本降幅超过90%，并且系统采用量化部署",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-026": [
+    {
+      "text": "OSWorld 中单应用任务占72.6%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-027": [
+    {
+      "text": "OSWorld 中单应用任务占72.6%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-028": [
+    {
+      "text": "OSWorld 的单应用任务占少数",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-029": [
+    {
+      "text": "所有任务均提供中文版本",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-030": [
+    {
+      "text": "OSWorld 中单应用任务占72.6%，并且所有任务均提供中文版本",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-031": [
+    {
+      "text": "人类在这八类任务中的表现约为70%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-032": [
+    {
+      "text": "人类在这八类任务中的表现约为70%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-033": [
+    {
+      "text": "人类在这八类任务中表现差异巨大",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-034": [
+    {
+      "text": "测试持续一个月",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-035": [
+    {
+      "text": "人类在这八类任务中的表现约为70%，并且测试持续一个月",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-036": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现下降37%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-037": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现下降37%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-038": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现提升37%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-039": [
+    {
+      "text": "模型使用稀疏注意力",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-040": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现下降37%，并且模型使用稀疏注意力",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-041": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降64%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-042": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降64%",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-043": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现提升64%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-044": [
+    {
+      "text": "实验支持语音输入",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-045": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降64%，并且实验支持语音输入",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-046": [
+    {
+      "text": "以轮次为值时召回率平均提高11.3%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-047": [
+    {
+      "text": "以轮次为值时召回率平均提高11.3%",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-048": [
+    {
+      "text": "以轮次为值时召回率平均下降11.3%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-049": [
+    {
+      "text": "检索系统采用向量数据库",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-050": [
+    {
+      "text": "以轮次为值时召回率平均提高11.3%，并且检索系统采用向量数据库",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-051": [
+    {
+      "text": "以会话为值时召回率平均提高6.8%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-052": [
+    {
+      "text": "以会话为值时召回率平均提高6.8%",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-053": [
+    {
+      "text": "以会话为值时召回率平均下降6.8%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-054": [
+    {
+      "text": "索引每小时更新",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-055": [
+    {
+      "text": "以会话为值时召回率平均提高6.8%，并且索引每小时更新",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-056": [
+    {
+      "text": "AgentBench 定义了八个环境",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-057": [
+    {
+      "text": "AgentBench 定义了八个环境",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-058": [
+    {
+      "text": "AgentBench 仅定义了两个环境",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-059": [
+    {
+      "text": "环境支持移动端",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-060": [
+    {
+      "text": "AgentBench 定义了八个环境，并且环境支持移动端",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-061": [
+    {
+      "text": "研究者将复杂任务环境封装为 Docker 镜像",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-062": [
+    {
+      "text": "研究者将复杂任务环境封装为 Docker 镜像",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-063": [
+    {
+      "text": "研究者没有使用 Docker 镜像",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-064": [
+    {
+      "text": "镜像采用 Ubuntu 系统",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-065": [
+    {
+      "text": "研究者将复杂任务环境封装为 Docker 镜像，并且镜像采用 Ubuntu 系统",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-066": [
+    {
+      "text": "安装错误的任务实例会被过滤",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-067": [
+    {
+      "text": "安装错误的任务实例会被过滤",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-068": [
+    {
+      "text": "安装错误的任务实例不会被过滤",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-069": [
+    {
+      "text": "评估代码使用 Rust 编写",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-070": [
+    {
+      "text": "安装错误的任务实例会被过滤，并且评估代码使用 Rust 编写",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-071": [
+    {
+      "text": "模型解码检索令牌以评估检索效用",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-072": [
+    {
+      "text": "模型解码检索令牌以评估检索效用",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-073": [
+    {
+      "text": "模型从不使用检索令牌",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-074": [
+    {
+      "text": "模型采用监督微调",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-075": [
+    {
+      "text": "模型解码检索令牌以评估检索效用，并且模型采用监督微调",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-076": [
+    {
+      "text": "AgentBench 使用基础 CoT 评估大模型",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-077": [
+    {
+      "text": "不同任务由独立工作进程隔离",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-078": [
+    {
+      "text": "必须至少有一项测试由失败变为通过",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-079": [
+    {
+      "text": "实验旨在衡量任务对记忆与长上下文理解的依赖",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-080": [
+    {
+      "text": "部署阶段 GPT-4 单次运行成本为 $0.1350",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-081": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率达到87%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-082": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率为17.10%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-083": [
+    {
+      "text": "人类任务成功率为72.84%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-084": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为90%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-085": [
+    {
+      "text": "DS-Agent 部署阶段成本降幅仅为50%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-086": [
+    {
+      "text": "OSWorld 中单应用任务占76.2%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-087": [
+    {
+      "text": "人类在这八类任务中的表现约为90%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-088": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现下降73%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-089": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降46%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-090": [
+    {
+      "text": "以轮次为值时召回率平均提高13.1%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-091": [
+    {
+      "text": "以会话为值时召回率平均提高8.6%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-092": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率为7.8%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-093": [
+    {
+      "text": "人类任务成功率为87.24%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-094": [
+    {
+      "text": "以轮次为值时召回率平均提高1.13%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-095": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降6.4%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-096": [
+    {
+      "text": "Retrieve=Yes 概率在所有输出令牌中归一化",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-097": [
+    {
+      "text": "DS-Agent 在所有阶段的所有任务上成功率均为100%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-098": [
+    {
+      "text": "GPT-4 在 AgentBench 每个数据集上都表现最佳",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-099": [
+    {
+      "text": "人类在所有可能任务中的表现均约为70%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ],
+  "V5-100": [
+    {
+      "text": "无论采用何种取值方式召回率都平均提高11.3%",
+      "keep": true,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "pass"
+    }
+  ]
+}

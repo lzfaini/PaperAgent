@@ -1,0 +1,1 @@
+{"query": "Self-Refine 在评估中使用了哪些指标？", "text": "The Self-Refine framework employs perplexity, BLEU score, and ROUGE metrics to evaluate generated text quality during the iterative refinement process.", "ms": 422.7841999963857}

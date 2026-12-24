@@ -1,0 +1,147 @@
+{
+  "question": "比较 webarena 和 osworld 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "webarena",
+      "cid": "webarena:0001:20ce943e80ca",
+      "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+    },
+    {
+      "pid": "osworld",
+      "cid": "osworld:0001:93ce98448797",
+      "quote": "We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "webarena",
+        "cid": "webarena:0001:20ce943e80ca",
+        "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web",
+        "finding": "本文构建了一个高度真实且可复现的语言引导智能体环境，专注于让智能体在网络上执行任务。",
+        "ms": 1954
+      },
+      {
+        "pid": "osworld",
+        "cid": "osworld:0001:93ce98448797",
+        "quote": "We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation",
+        "finding": "OSWORLD 是首个支持多模态智能体任务设置、交互式学习和基于执行评估的可扩展真实计算机环境。",
+        "ms": 1025
+      }
+    ],
+    "seconds": 1.9546,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 328,
+      "output_tokens": 94,
+      "total_tokens": 422,
+      "peak_input_tokens": 164,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 164,
+          "output_tokens": 48,
+          "estimated_input_tokens": 82
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 164,
+          "output_tokens": 46,
+          "estimated_input_tokens": 81
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "WebArena 构建高度真实的网络任务环境供语言引导智能体使用，而 OSWorld 则是首个支持多模态智能体的可扩展真实计算机环境。",
+    "seconds": 0.8922,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 296,
+      "output_tokens": 44,
+      "total_tokens": 340,
+      "peak_input_tokens": 296,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 296,
+          "output_tokens": 44,
+          "estimated_input_tokens": 233
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "WebArena 构建高度真实的网络任务环境供语言引导智能体使用，而 OSWorld 则是首个支持多模态智能体的可扩展真实计算机环境。",
+          "quotes": [
+            {
+              "citation": "[webarena/webarena:0001:20ce943e80ca]",
+              "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+            },
+            {
+              "citation": "[osworld/osworld:0001:93ce98448797]",
+              "quote": "We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "WebArena 的“高度真实”与 OSWorld 的“首个支持多模态”均有原文直接对应，且限定条件、归属关系均明确。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.6643033027648926,
+              "neutral": 0.11164979636669159,
+              "contradiction": 0.22404687106609344
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 32
+      }
+    },
+    "seconds": 1.1998,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 254,
+      "output_tokens": 51,
+      "total_tokens": 305,
+      "peak_input_tokens": 254,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 254,
+          "output_tokens": 51,
+          "estimated_input_tokens": 181
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{"query": "LongMemEval 如何为每个问题构建聊天历史？", "text": "LongMemEval constructs chat history per question by sequentially appending user queries and model responses into a unified context window for evaluation.", "ms": 361.2793999927817}

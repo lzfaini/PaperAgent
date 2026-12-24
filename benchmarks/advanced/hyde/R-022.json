@@ -1,0 +1,1 @@
+{"query": "Self-RAG 在推理时如何决定是否需要检索？", "text": "Self-RAG dynamically assesses retrieval necessity by analyzing query complexity and context sufficiency, ensuring optimal information synthesis during inference.", "ms": 502.5910999975167}

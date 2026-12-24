@@ -1,0 +1,238 @@
+{
+  "question": "比较 longbench 和 longmemeval 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "longbench",
+      "cid": "longbench:0001:dae072cd1ce8",
+      "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding"
+    },
+    {
+      "pid": "longmemeval",
+      "cid": "longmemeval:0001:6c6523429f53",
+      "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention."
+    }
+  ],
+  "serial": {
+    "result": [
+      null,
+      null
+    ],
+    "seconds": 1.8707,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 331,
+      "output_tokens": 95,
+      "total_tokens": 426,
+      "peak_input_tokens": 173,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 158,
+          "output_tokens": 48,
+          "estimated_input_tokens": 75
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 173,
+          "output_tokens": 47,
+          "estimated_input_tokens": 93
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      null,
+      null
+    ],
+    "seconds": 1.7029,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 331,
+      "output_tokens": 95,
+      "total_tokens": 426,
+      "peak_input_tokens": 173,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 158,
+          "output_tokens": 48,
+          "estimated_input_tokens": 75
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 173,
+          "output_tokens": 47,
+          "estimated_input_tokens": 93
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "",
+    "seconds": 0.0,
+    "usage": {
+      "call_count": 0,
+      "reported_calls": 0,
+      "failed_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "peak_input_tokens": 0,
+      "peak_input_estimated": false,
+      "calls": []
+    }
+  },
+  "direct": {
+    "result": "LongBench 首创双语多任务长上下文理解基准以进行严谨评估，而 LONGMEMEVAL 则设计了涵盖信息提取、多会话推理等五项核心能力的综合基准。",
+    "seconds": 0.7892,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 245,
+      "output_tokens": 50,
+      "total_tokens": 295,
+      "peak_input_tokens": 245,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 245,
+          "output_tokens": 50,
+          "estimated_input_tokens": 161
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "",
+          "quotes": [
+            {
+              "citation": "[longbench/longbench:0001:dae072cd1ce8]",
+              "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding"
+            },
+            {
+              "citation": "[longmemeval/longmemeval:0001:6c6523429f53]",
+              "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention."
+            }
+          ],
+          "errors": [
+            "invalid_text"
+          ],
+          "supported": false,
+          "reason": "引文仅介绍 LongBench 和 LONGMEMEVAL 两个基准，未提及任何具体子句、限定条件、归属或比较关系。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 1.1261,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 226,
+      "output_tokens": 56,
+      "total_tokens": 282,
+      "peak_input_tokens": 226,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 226,
+          "output_tokens": 56,
+          "estimated_input_tokens": 142
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 1133,
+    "output_tokens": 296,
+    "total_tokens": 1429,
+    "peak_input_tokens": 245,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 158,
+        "output_tokens": 48,
+        "estimated_input_tokens": 75
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 173,
+        "output_tokens": 47,
+        "estimated_input_tokens": 93
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 158,
+        "output_tokens": 48,
+        "estimated_input_tokens": 75
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 173,
+        "output_tokens": 47,
+        "estimated_input_tokens": 93
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 245,
+        "output_tokens": 50,
+        "estimated_input_tokens": 161
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 226,
+        "output_tokens": 56,
+        "estimated_input_tokens": 142
+      }
+    ]
+  }
+}

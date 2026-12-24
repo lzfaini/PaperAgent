@@ -1,0 +1,263 @@
+{
+  "arm": "B",
+  "question": "比较 AnyTool 和 ToolLLM 在工具使用方面的核心贡献。两者侧重点有何不同？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "status": "ok",
+  "answer": "## 研究摘要\n\nToolLLM学习构建通用工具使用框架，包括数据集、DFSDT推理及检索器；AnyTool学习采用分层结构缩小搜索范围，并结合自反思机制解决上下文限制问题。 [1] [2]\n\n## 跨论文比较\n\nToolLLM侧重于构建包含大规模API的数据集、提出DFSDT推理方法及神经检索器以增强通用工具使用能力，而AnyTool则侧重于通过分层代理结构缩小搜索范围并结合自反思机制来解决大规模API调用中的上下文限制问题。 [1] [2]\n\n## 论文发现\n\n**ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs**\n\nToolLLM提出了涵盖数据构建、模型训练和评估的通用工具使用框架，包括自动构建的ToolBench数据集、增强规划推理能力的DFSDT方法、自动评估器ToolEval以及用于推荐相关API的神经检索器。 [1]\n\n**AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls**\n\nAnyTool通过分层结构减少搜索范围以克服上下文长度限制，并采用先尝试后由GPT-4评估可行性的自反思机制来解决用户查询。 [2]\n\n## 原文摘录\n\n[1] toolllm:0051:842a4874ca75 · Conclusion\n\n> CONCLUSION To elicit the tool-use capabilities within LLMs, we present ToolBench, covering 16k+ real-world APIs and various practical use-case scenarios including both single-tool and multi-tool tasks. Moreover, we propose DFSDT to reinforce the planning and reasoning ability of LLMs, enabling them to navigate through reasoning paths strategically. For efficient evaluation of tool learning, we devise an automatic evaluator ToolEval. By fine-tuning LLaMA on ToolBench, the obtained model ToolLLaMA matches the performance of ChatGPT and exhibits remarkable generalization ability to unseen APIs. Besides, we develop a neural API retriever to recommend relevant APIs for each instruction. The retriever can be integrated with ToolLLaMA as a more automated tool-use pipeline.\n\n[2] anytool:0009:755da8f13941 · Introduction\n\n> Rapid API into our hierarchical structure. Consequently, this significantly reduces the search scope for each agent and overcomes constraints related to the maximum context length in LLMs. Self-Reflection Mechanism. Our AnyTool is designed to address user queries through a process of initial attempt AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls followed by reflection. Upon receiving a query, AnyTool suggests a solution, which is then evaluated for feasibility by GPT-4. In cases where the proposed solution is deemed impractical, AnyTool is re-activated, with the consideration of reasons for failure and relevant historical contexts.\n\n引用审核通过 4/4 条。范围仅限本地论文库。",
+  "action": "answer",
+  "references": [
+    {
+      "number": 1,
+      "paper_id": "toolllm",
+      "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+      "chunk_ids": [
+        "toolllm:0051:842a4874ca75"
+      ],
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/28e50ee5b72e90b50e7196fde8ea260e-Paper-Conference.pdf"
+    },
+    {
+      "number": 2,
+      "paper_id": "anytool",
+      "title": "AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls",
+      "chunk_ids": [
+        "anytool:0009:755da8f13941"
+      ],
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/du24h/du24h.pdf"
+    }
+  ],
+  "citations": [
+    "[toolllm/toolllm:0051:842a4874ca75]",
+    "[anytool/anytool:0009:755da8f13941]"
+  ],
+  "stages": [
+    [
+      "Supervisor",
+      "ok",
+      0
+    ],
+    [
+      "Planner",
+      "ok",
+      2714
+    ],
+    [
+      "Search",
+      "ok",
+      453
+    ],
+    [
+      "Reading",
+      "ok",
+      3416
+    ],
+    [
+      "Comparison",
+      "ok",
+      2400
+    ],
+    [
+      "Writer",
+      "ok",
+      2767
+    ],
+    [
+      "Reviewer",
+      "ok",
+      5672
+    ]
+  ],
+  "audits": [
+    {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "ToolLLM提出了涵盖数据构建、模型训练和评估的通用工具使用框架，包括自动构建的ToolBench数据集、增强规划推理能力的DFSDT方法、自动评估器ToolEval以及用于推荐相关API的神经检索器。",
+          "quotes": [
+            {
+              "citation": "[toolllm/toolllm:0051:842a4874ca75]",
+              "quote": "CONCLUSION To elicit the tool-use capabilities within LLMs, we present ToolBench, covering 16k+ real-world APIs and various practical use-case scenarios including both single-tool and multi-tool tasks. Moreover, we propose DFSDT to reinforce the planning and reasoning ability of LLMs, enabling them to navigate through reasoning paths strategically. For efficient evaluation of tool learning, we devise an automatic evaluator ToolEval. By fine-tuning LLaMA on ToolBench, the obtained model ToolLLaMA matches the performance of ChatGPT and exhibits remarkable generalization ability to unseen APIs. Besides, we develop a neural API retriever to recommend relevant APIs for each instruction. The retriever can be integrated with ToolLLaMA as a more automated tool-use pipeline."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文明确提及ToolBench数据集、DFSDT方法、ToolEval评估器及神经检索器，涵盖数据、推理、评估和检索组件，依据充分。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.2967904508113861,
+              "neutral": 0.5650984048843384,
+              "contradiction": 0.13811112940311432
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "AnyTool通过分层结构减少搜索范围以克服上下文长度限制，并采用先尝试后由GPT-4评估可行性的自反思机制来解决用户查询。",
+          "quotes": [
+            {
+              "citation": "[anytool/anytool:0009:755da8f13941]",
+              "quote": "Rapid API into our hierarchical structure. Consequently, this significantly reduces the search scope for each agent and overcomes constraints related to the maximum context length in LLMs. Self-Reflection Mechanism. Our AnyTool is designed to address user queries through a process of initial attempt AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls followed by reflection. Upon receiving a query, AnyTool suggests a solution, which is then evaluated for feasibility by GPT-4. In cases where the proposed solution is deemed impractical, AnyTool is re-activated, with the consideration of reasons for failure and relevant historical contexts."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文指出分层结构减少搜索范围以克服上下文限制，并描述先尝试后由GPT-4评估可行性的自反思机制，依据充分。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.39607134461402893,
+              "neutral": 0.3573385775089264,
+              "contradiction": 0.24659010767936707
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "ToolLLM侧重于构建包含大规模API的数据集、提出DFSDT推理方法及神经检索器以增强通用工具使用能力，而AnyTool则侧重于通过分层代理结构缩小搜索范围并结合自反思机制来解决大规模API调用中的上下文限制问题。",
+          "quotes": [
+            {
+              "citation": "[toolllm/toolllm:0051:842a4874ca75]",
+              "quote": "CONCLUSION To elicit the tool-use capabilities within LLMs, we present ToolBench, covering 16k+ real-world APIs and various practical use-case scenarios including both single-tool and multi-tool tasks. Moreover, we propose DFSDT to reinforce the planning and reasoning ability of LLMs, enabling them to navigate through reasoning paths strategically. For efficient evaluation of tool learning, we devise an automatic evaluator ToolEval. By fine-tuning LLaMA on ToolBench, the obtained model ToolLLaMA matches the performance of ChatGPT and exhibits remarkable generalization ability to unseen APIs. Besides, we develop a neural API retriever to recommend relevant APIs for each instruction. The retriever can be integrated with ToolLLaMA as a more automated tool-use pipeline."
+            },
+            {
+              "citation": "[anytool/anytool:0009:755da8f13941]",
+              "quote": "Rapid API into our hierarchical structure. Consequently, this significantly reduces the search scope for each agent and overcomes constraints related to the maximum context length in LLMs. Self-Reflection Mechanism. Our AnyTool is designed to address user queries through a process of initial attempt AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls followed by reflection. Upon receiving a query, AnyTool suggests a solution, which is then evaluated for feasibility by GPT-4. In cases where the proposed solution is deemed impractical, AnyTool is re-activated, with the consideration of reasons for failure and relevant historical contexts."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文分别支持ToolLLM的大规模API数据集、DFSDT及检索器，以及AnyTool的分层结构和自反思机制解决上下文限制，对比依据充分。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.3555275797843933,
+              "neutral": 0.37965652346611023,
+              "contradiction": 0.26481595635414124
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "ToolLLM学习构建通用工具使用框架，包括数据集、DFSDT推理及检索器；AnyTool学习采用分层结构缩小搜索范围，并结合自反思机制解决上下文限制问题。",
+          "quotes": [
+            {
+              "citation": "[toolllm/toolllm:0051:842a4874ca75]",
+              "quote": "CONCLUSION To elicit the tool-use capabilities within LLMs, we present ToolBench, covering 16k+ real-world APIs and various practical use-case scenarios including both single-tool and multi-tool tasks. Moreover, we propose DFSDT to reinforce the planning and reasoning ability of LLMs, enabling them to navigate through reasoning paths strategically. For efficient evaluation of tool learning, we devise an automatic evaluator ToolEval. By fine-tuning LLaMA on ToolBench, the obtained model ToolLLaMA matches the performance of ChatGPT and exhibits remarkable generalization ability to unseen APIs. Besides, we develop a neural API retriever to recommend relevant APIs for each instruction. The retriever can be integrated with ToolLLaMA as a more automated tool-use pipeline."
+            },
+            {
+              "citation": "[anytool/anytool:0009:755da8f13941]",
+              "quote": "Rapid API into our hierarchical structure. Consequently, this significantly reduces the search scope for each agent and overcomes constraints related to the maximum context length in LLMs. Self-Reflection Mechanism. Our AnyTool is designed to address user queries through a process of initial attempt AnyTool: Self-Reflective, Hierarchical Agents for Large-Scale API Calls followed by reflection. Upon receiving a query, AnyTool suggests a solution, which is then evaluated for feasibility by GPT-4. In cases where the proposed solution is deemed impractical, AnyTool is re-activated, with the consideration of reasons for failure and relevant historical contexts."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文支持ToolLLM包含数据集、DFSDT及检索器，AnyTool采用分层结构缩小搜索范围并结合自反思解决上下文限制，依据充分。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.33286747336387634,
+              "neutral": 0.3994938135147095,
+              "contradiction": 0.2676386833190918
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 4,
+        "blocked": 0,
+        "ms": 132
+      }
+    }
+  ],
+  "seconds": 17.425,
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 5923,
+    "output_tokens": 530,
+    "total_tokens": 6453,
+    "peak_input_tokens": 1645,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Planner",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 779,
+        "output_tokens": 71,
+        "estimated_input_tokens": 850,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:37.260579+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:39.974658+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 957,
+        "output_tokens": 50,
+        "estimated_input_tokens": 1080,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:40.432311+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:42.742600+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1162,
+        "output_tokens": 67,
+        "estimated_input_tokens": 1224,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:40.429658+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:43.843383+00:00"
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 653,
+        "output_tokens": 60,
+        "estimated_input_tokens": 795,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:43.844085+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:46.244240+00:00"
+      },
+      {
+        "stage": "Writer",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 727,
+        "output_tokens": 48,
+        "estimated_input_tokens": 909,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:46.244566+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:49.011417+00:00"
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1645,
+        "output_tokens": 234,
+        "estimated_input_tokens": 1932,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:49.013176+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:54.551781+00:00"
+      }
+    ]
+  }
+}

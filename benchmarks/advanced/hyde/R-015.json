@@ -1,0 +1,1 @@
+{"query": "SWE-bench 的定性分析如何说明模型补丁与参考补丁在复杂度上的差异？", "text": "SWE-bench qualitative analysis reveals model patches exhibit higher structural complexity than reference patches due to divergent optimization strategies.", "ms": 526.5300000028219}

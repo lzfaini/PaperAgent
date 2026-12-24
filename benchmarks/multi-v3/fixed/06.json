@@ -1,0 +1,286 @@
+{
+  "question": "比较 lats 和 rap 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "lats",
+      "cid": "lats:0001:2b643613bc7e",
+      "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning"
+    },
+    {
+      "pid": "rap",
+      "cid": "rap:0001:fe32f4b74201",
+      "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent"
+    }
+  ],
+  "serial": {
+    "result": [
+      {
+        "pid": "lats",
+        "cid": "lats:0001:2b643613bc7e",
+        "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning",
+        "finding": "LATS 是首个将大语言模型在推理、行动和规划方面的能力进行协同的通用框架。",
+        "ms": 915
+      },
+      {
+        "pid": "rap",
+        "cid": "rap:0001:fe32f4b74201",
+        "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent",
+        "finding": "RAP 将大语言模型重新定位为既是世界模型又是推理代理，以构建新的推理框架。",
+        "ms": 836
+      }
+    ],
+    "seconds": 1.7508,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 317,
+      "output_tokens": 88,
+      "total_tokens": 405,
+      "peak_input_tokens": 159,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 158,
+          "output_tokens": 45,
+          "estimated_input_tokens": 68
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 159,
+          "output_tokens": 43,
+          "estimated_input_tokens": 64
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "lats",
+        "cid": "lats:0001:2b643613bc7e",
+        "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning",
+        "finding": "LATS 是首个将大语言模型在推理、行动和规划方面的能力进行协同的通用框架。",
+        "ms": 1574
+      },
+      {
+        "pid": "rap",
+        "cid": "rap:0001:fe32f4b74201",
+        "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent",
+        "finding": "RAP 将大语言模型重新定位为既是世界模型又是推理代理，以构建新的推理框架。",
+        "ms": 797
+      }
+    ],
+    "seconds": 1.5747,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 317,
+      "output_tokens": 88,
+      "total_tokens": 405,
+      "peak_input_tokens": 159,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 159,
+          "output_tokens": 43,
+          "estimated_input_tokens": 64
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 158,
+          "output_tokens": 45,
+          "estimated_input_tokens": 68
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "LATS 提出首个协同大模型推理、行动与规划的通用框架；RAP 则将大模型重塑为兼具世界模型与推理代理角色的新框架。",
+    "seconds": 0.7998,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 284,
+      "output_tokens": 44,
+      "total_tokens": 328,
+      "peak_input_tokens": 284,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 284,
+          "output_tokens": 44,
+          "estimated_input_tokens": 198
+        }
+      ]
+    }
+  },
+  "direct": {
+    "result": "LATS 提出首个融合语言模型推理、行动与规划能力的通用框架，而 RAP 则将大语言模型重新定义为世界模型与推理代理。",
+    "seconds": 0.7362,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 233,
+      "output_tokens": 43,
+      "total_tokens": 276,
+      "peak_input_tokens": 233,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 233,
+          "output_tokens": 43,
+          "estimated_input_tokens": 125
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "LATS 提出首个协同大模型推理、行动与规划的通用框架；RAP 则将大模型重塑为兼具世界模型与推理代理角色的新框架。",
+          "quotes": [
+            {
+              "citation": "[lats/lats:0001:2b643613bc7e]",
+              "quote": "we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning"
+            },
+            {
+              "citation": "[rap/rap:0001:fe32f4b74201]",
+              "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "LATS 的“首个通用框架”及 RAP 的“重塑为兼具世界模型与推理代理角色”均有原文直接支持。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.6731094121932983,
+              "neutral": 0.09361293911933899,
+              "contradiction": 0.23327761888504028
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 30
+      }
+    },
+    "seconds": 1.1169,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 251,
+      "output_tokens": 54,
+      "total_tokens": 305,
+      "peak_input_tokens": 251,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 251,
+          "output_tokens": 54,
+          "estimated_input_tokens": 160
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 1402,
+    "output_tokens": 317,
+    "total_tokens": 1719,
+    "peak_input_tokens": 284,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 158,
+        "output_tokens": 45,
+        "estimated_input_tokens": 68
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 159,
+        "output_tokens": 43,
+        "estimated_input_tokens": 64
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 159,
+        "output_tokens": 43,
+        "estimated_input_tokens": 64
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 158,
+        "output_tokens": 45,
+        "estimated_input_tokens": 68
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 284,
+        "output_tokens": 44,
+        "estimated_input_tokens": 198
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 233,
+        "output_tokens": 43,
+        "estimated_input_tokens": 125
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 251,
+        "output_tokens": 54,
+        "estimated_input_tokens": 160
+      }
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "R-012-before": {
+    "swebench:0009:53bb99434001": {
+      "supported": true,
+      "reason": "Stage III 描述 PR 测试前后对照，至少一次失败转通过，以及排除安装和运行错误。"
+    }
+  },
+  "R-012-after": {
+    "swebench:0009:53bb99434001": {
+      "supported": true,
+      "reason": "Stage III 同时列出测试前后对照、失败转通过与错误过滤三项。"
+    }
+  },
+  "R-009-after": {
+    "webarena:0039:61168a759094": {
+      "supported": true,
+      "reason": "结果段明确给出 GPT-4 使用 CoT 的端到端成功率为 11.70%。"
+    }
+  },
+  "R-009-before": {
+    "webarena:0039:61168a759094": {
+      "supported": true,
+      "reason": "结果段明确给出 GPT-4 使用 CoT 的端到端成功率为 11.70%。"
+    }
+  },
+  "R-022-after": {
+    "selfrag:0015:d2112b71ebaa": {
+      "supported": true,
+      "reason": "推理概述说明按输入及前文预测检索令牌，无需检索时继续生成。"
+    },
+    "selfrag:0017:f43d23580e1b": {
+      "supported": true,
+      "reason": "算法 1 给出 Yes 和 No 分支及生成、批判性评估步骤。"
+    },
+    "selfrag:0027:fef9ca7b5f7f": {
+      "supported": false,
+      "reason": "部分支持，严格计为未通过。原文限定在 Retrieve 类别的输出令牌内归一化，回答说成所有输出令牌，范围扩大。"
+    }
+  },
+  "R-083-after": {
+    "longbench:0043:0703d4d8ab8b": {
+      "supported": true,
+      "reason": "第 4.3 节引出移除上下文的对照实验，表中列出有无上下文的分数。"
+    },
+    "longbench:0044:b20f0f62097a": {
+      "supported": true,
+      "reason": "表 6 及其后文支持仅提问、得分差值和三个数据集的记忆表现。"
+    }
+  }
+}

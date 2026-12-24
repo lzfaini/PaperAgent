@@ -1,0 +1,209 @@
+{
+  "id": "C2_followup_handoff_retest",
+  "model": "qwen/qwen3.8-max",
+  "question": "刚才报告里第一篇 Self-RAG 的核心机制在原文哪一段有直接依据？请简要说明。",
+  "route": {
+    "route": "single_agent",
+    "reason": "follow_up_provenance",
+    "topic": "刚才报告里第一篇 Self-RAG 的核心机制在原文哪一段有直接依据？请简要说明。",
+    "named": [
+      "selfrag"
+    ]
+  },
+  "status": "degraded",
+  "action": "refuse",
+  "total_seconds": 42.679,
+  "direct_retrieve_hit": true,
+  "tools": [
+    {
+      "tool": "retrieve_chunk",
+      "status": "ok",
+      "chunk_id": "selfrag:0004:6b66557d0f52",
+      "returned_ids": [
+        "selfrag:0004:6b66557d0f52"
+      ]
+    }
+  ],
+  "references": [],
+  "citations": [],
+  "grounding_valid": false,
+  "grounding_failure_type": "evidence",
+  "grounding_error": null,
+  "grounding_units": 6,
+  "nli": {
+    "mode": "guard",
+    "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+    "threshold": 0.85,
+    "checked": 3,
+    "blocked": 0,
+    "advisory": 0,
+    "atomic_multi": true,
+    "multi_quote_guard": false,
+    "ms": 25
+  },
+  "stages": [
+    [
+      "Guardrails",
+      "ok",
+      2930.2
+    ],
+    [
+      "NLU",
+      "ok",
+      8314.9
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      0.8
+    ],
+    [
+      "Reflect",
+      "ok",
+      4119.2
+    ],
+    [
+      "Generate",
+      "degraded",
+      27306.8
+    ],
+    [
+      "Memory",
+      "ok",
+      0.6
+    ],
+    [
+      "Harness",
+      "ok",
+      0
+    ]
+  ],
+  "usage": {
+    "call_count": 9,
+    "reported_calls": 8,
+    "failed_calls": 1,
+    "input_tokens": 13736,
+    "output_tokens": 1651,
+    "total_tokens": 15387,
+    "peak_input_tokens": 2815,
+    "peak_input_estimated": true,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1151,
+        "output_tokens": 70,
+        "estimated_input_tokens": 1527,
+        "status": "completed",
+        "started_at": "2026-12-19T02:21:51.431937+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1088,
+        "ended_at": "2026-12-19T02:21:54.361687+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_input_tokens": 2815,
+        "status": "error",
+        "started_at": "2026-12-19T02:21:54.362557+00:00",
+        "attempt": 1,
+        "error_type": "APIConnectionError",
+        "http_status": null,
+        "cause": "RemoteProtocolError",
+        "ended_at": "2026-12-19T02:21:56.382419+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 2187,
+        "output_tokens": 227,
+        "estimated_input_tokens": 2815,
+        "status": "completed",
+        "started_at": "2026-12-19T02:21:57.294196+00:00",
+        "attempt": 2,
+        "cached_input_tokens": 2176,
+        "ended_at": "2026-12-19T02:22:02.676562+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1706,
+        "output_tokens": 57,
+        "estimated_input_tokens": 1740,
+        "status": "completed",
+        "started_at": "2026-12-19T02:22:02.681403+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1152,
+        "ended_at": "2026-12-19T02:22:04.276572+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 2039,
+        "output_tokens": 139,
+        "estimated_input_tokens": 2120,
+        "status": "completed",
+        "started_at": "2026-12-19T02:22:04.277963+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1152,
+        "ended_at": "2026-12-19T02:22:06.798704+00:00"
+      },
+      {
+        "stage": "Generate",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1494,
+        "output_tokens": 237,
+        "estimated_input_tokens": 2050,
+        "status": "completed",
+        "started_at": "2026-12-19T02:22:06.802197+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1088,
+        "ended_at": "2026-12-19T02:22:12.881943+00:00"
+      },
+      {
+        "stage": "Grounding",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1620,
+        "output_tokens": 311,
+        "estimated_input_tokens": 2041,
+        "status": "completed",
+        "started_at": "2026-12-19T02:22:12.883024+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-19T02:22:21.990563+00:00"
+      },
+      {
+        "stage": "Generate",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1871,
+        "output_tokens": 260,
+        "estimated_input_tokens": 2475,
+        "status": "completed",
+        "started_at": "2026-12-19T02:22:22.159363+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-19T02:22:27.365994+00:00"
+      },
+      {
+        "stage": "Grounding",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1668,
+        "output_tokens": 350,
+        "estimated_input_tokens": 2059,
+        "status": "completed",
+        "started_at": "2026-12-19T02:22:27.366612+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1024,
+        "ended_at": "2026-12-19T02:22:34.868606+00:00"
+      }
+    ]
+  },
+  "answer": "回答中的论断未全部通过证据审查，本轮未输出答案。输入 /trace 查看具体原因。",
+  "source_hashes": {
+    "pipeline/stages.py": "d0ed4d4ff7e1248eabd1d79b5d19075d8165e9951dfc0b6caa9d95367499200e",
+    "pipeline/research.py": "d3cb18a89acdb3514bb0befe242dfd7811055725d0921cbb9a3a1d82f0651e29",
+    "pipeline/evidence_loop.py": "7eb823ead090b6690526d2bd37cd9cb0063cfa351cb46665d07640cf72c97311"
+  }
+}

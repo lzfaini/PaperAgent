@@ -1,0 +1,147 @@
+{
+  "question": "比较 workarena 和 agentboard 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "workarena",
+      "cid": "workarena:0007:163e97accf6b",
+      "quote": "WorkArena: A realistic benchmark of enterprise-related tasks for web agents comprising 19,912 unique task instances"
+    },
+    {
+      "pid": "agentboard",
+      "cid": "agentboard:0001:24b8f190aea8",
+      "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "workarena",
+        "cid": "workarena:0007:163e97accf6b",
+        "quote": "WorkArena: A realistic benchmark of enterprise-related tasks for web agents comprising 19,912 unique task instances",
+        "finding": "WorkArena 的核心贡献是构建了一个包含 19,912 个独特任务实例的企业相关任务现实基准，用于评估 Web 代理。",
+        "ms": 1574
+      },
+      {
+        "pid": "agentboard",
+        "cid": "agentboard:0001:24b8f190aea8",
+        "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents",
+        "finding": "AGENTBOARD 是一个专为分析评估大语言模型智能体而设计的开创性综合基准和开源评估框架。",
+        "ms": 2490
+      }
+    ],
+    "seconds": 2.4912,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 310,
+      "output_tokens": 100,
+      "total_tokens": 410,
+      "peak_input_tokens": 155,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 155,
+          "output_tokens": 55,
+          "estimated_input_tokens": 68
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 155,
+          "output_tokens": 45,
+          "estimated_input_tokens": 79
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "WorkArena 构建了含 19,912 个独特实例的企业任务基准，而 AgentBoard 提供了专为分析评估 LLM 智能体设计的综合基准及开源框架。",
+    "seconds": 0.8574,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 283,
+      "output_tokens": 51,
+      "total_tokens": 334,
+      "peak_input_tokens": 283,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 283,
+          "output_tokens": 51,
+          "estimated_input_tokens": 217
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "WorkArena 构建了含 19,912 个独特实例的企业任务基准，而 AgentBoard 提供了专为分析评估 LLM 智能体设计的综合基准及开源框架。",
+          "quotes": [
+            {
+              "citation": "[workarena/workarena:0007:163e97accf6b]",
+              "quote": "WorkArena: A realistic benchmark of enterprise-related tasks for web agents comprising 19,912 unique task instances"
+            },
+            {
+              "citation": "[agentboard/agentboard:0001:24b8f190aea8]",
+              "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "WorkArena 实例数与 AgentBoard 框架属性均有引文直接支持。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.8665204048156738,
+              "neutral": 0.12230753153562546,
+              "contradiction": 0.01117214746773243
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 19
+      }
+    },
+    "seconds": 0.7777,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 244,
+      "output_tokens": 33,
+      "total_tokens": 277,
+      "peak_input_tokens": 244,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 244,
+          "output_tokens": 33,
+          "estimated_input_tokens": 162
+        }
+      ]
+    }
+  }
+}

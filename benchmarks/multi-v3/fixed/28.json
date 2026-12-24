@@ -1,0 +1,277 @@
+{
+  "question": "比较 rap 和 selfrefine 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "rap",
+      "cid": "rap:0001:fe32f4b74201",
+      "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent"
+    },
+    {
+      "pid": "selfrefine",
+      "cid": "selfrefine:0001:e2f98a8ad482",
+      "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider."
+    }
+  ],
+  "serial": {
+    "result": [
+      {
+        "pid": "rap",
+        "cid": "rap:0001:fe32f4b74201",
+        "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent",
+        "finding": "RAP 将大语言模型重新定位为既是世界模型又是推理代理，以构建新的推理框架。",
+        "ms": 840
+      },
+      {
+        "pid": "selfrefine",
+        "cid": "selfrefine:0001:e2f98a8ad482",
+        "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider.",
+        "finding": "SELF-REFINE 的核心方法是不依赖任何监督训练数据、额外训练或强化学习，而是仅使用单个大语言模型同时作为生成器、优化器和反馈提供者。",
+        "ms": 1027
+      }
+    ],
+    "seconds": 1.867,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 327,
+      "output_tokens": 102,
+      "total_tokens": 429,
+      "peak_input_tokens": 167,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 160,
+          "output_tokens": 43,
+          "estimated_input_tokens": 65
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 167,
+          "output_tokens": 59,
+          "estimated_input_tokens": 79
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "rap",
+        "cid": "rap:0001:fe32f4b74201",
+        "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent",
+        "finding": "RAP 将大语言模型重新定位为既是世界模型又是推理代理，以构建新的推理框架。",
+        "ms": 890
+      },
+      {
+        "pid": "selfrefine",
+        "cid": "selfrefine:0001:e2f98a8ad482",
+        "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider.",
+        "finding": "SELF-REFINE 的核心方法是不依赖任何监督训练数据、额外训练或强化学习，而是仅使用单个大语言模型同时作为生成器、优化器和反馈提供者。",
+        "ms": 1814
+      }
+    ],
+    "seconds": 1.8153,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 327,
+      "output_tokens": 102,
+      "total_tokens": 429,
+      "peak_input_tokens": 167,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 160,
+          "output_tokens": 43,
+          "estimated_input_tokens": 65
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 167,
+          "output_tokens": 59,
+          "estimated_input_tokens": 79
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "RAP 将大语言模型重构为兼具世界模型与推理代理角色的新框架；而 SELF-REFINE 则无需任何监督训练或强化学习，仅利用单一大模型同时承担生成、优化与反馈功能。",
+    "seconds": 0.9659,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 306,
+      "output_tokens": 58,
+      "total_tokens": 364,
+      "peak_input_tokens": 306,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 306,
+          "output_tokens": 58,
+          "estimated_input_tokens": 238
+        }
+      ]
+    }
+  },
+  "direct": {
+    "result": "RAP 将大语言模型重塑为世界模型与推理代理，而 SelfRefine 利用单一模型同时担任生成、优化和反馈提供者。",
+    "seconds": 0.7603,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 242,
+      "output_tokens": 42,
+      "total_tokens": 284,
+      "peak_input_tokens": 242,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 242,
+          "output_tokens": 42,
+          "estimated_input_tokens": 138
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "RAP 将大语言模型重构为兼具世界模型与推理代理角色的新框架；而 SELF-REFINE 则无需任何监督训练或强化学习，仅利用单一大模型同时承担生成、优化与反馈功能。",
+          "quotes": [
+            {
+              "citation": "[rap/rap:0001:fe32f4b74201]",
+              "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent"
+            },
+            {
+              "citation": "[selfrefine/selfrefine:0001:e2f98a8ad482]",
+              "quote": "SELF-REFINE does not require any supervised training data, additional training, or reinforcement learning, and instead uses a single LLM as the generator, refiner, and feedback provider."
+            }
+          ],
+          "errors": [],
+          "supported": false,
+          "reason": "RAP 框架描述匹配，但 SELF-REFINE 无需监督训练与强化学习的限定条件在引文中未明确提及。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 0.9196,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 272,
+      "output_tokens": 44,
+      "total_tokens": 316,
+      "peak_input_tokens": 272,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 272,
+          "output_tokens": 44,
+          "estimated_input_tokens": 190
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 1474,
+    "output_tokens": 348,
+    "total_tokens": 1822,
+    "peak_input_tokens": 306,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 160,
+        "output_tokens": 43,
+        "estimated_input_tokens": 65
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 167,
+        "output_tokens": 59,
+        "estimated_input_tokens": 79
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 160,
+        "output_tokens": 43,
+        "estimated_input_tokens": 65
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 167,
+        "output_tokens": 59,
+        "estimated_input_tokens": 79
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 306,
+        "output_tokens": 58,
+        "estimated_input_tokens": 238
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 242,
+        "output_tokens": 42,
+        "estimated_input_tokens": 138
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 272,
+        "output_tokens": 44,
+        "estimated_input_tokens": 190
+      }
+    ]
+  }
+}

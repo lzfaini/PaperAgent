@@ -1,0 +1,1 @@
+{"query": "ToolLLM 在分布外泛化实验中的结果如何？", "text": "ToolLLM demonstrates robust out-of-distribution generalization by dynamically composing tools, effectively mitigating hallucination and enhancing reasoning accuracy in complex tasks.", "ms": 596.6744000033941}

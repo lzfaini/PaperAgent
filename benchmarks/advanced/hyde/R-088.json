@@ -1,0 +1,1 @@
+{"query": "LongMemEval 实验中主要使用了哪些模型和检索器？", "text": "LongMemEval employs LLaMA, Mistral, and Qwen models paired with sparse retrieval via SQuAD and dense retrieval via BERT for evaluation.", "ms": 441.0828000109177}

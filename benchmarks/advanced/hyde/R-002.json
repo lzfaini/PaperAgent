@@ -1,0 +1,1 @@
+{"query": "AgentBench 在评估时使用了什么样的推理策略？", "text": "AgentBench employs a multi-step reasoning strategy involving task decomposition, tool invocation, and iterative verification to evaluate agent capabilities.", "ms": 364.91010000463575}

@@ -1,0 +1,147 @@
+{
+  "question": "比较 anytool 和 toolformer 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "anytool",
+      "cid": "anytool:0001:bb3f34880ca8",
+      "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism"
+    },
+    {
+      "pid": "toolformer",
+      "cid": "toolformer:0001:3c577cb0e159",
+      "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction."
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "anytool",
+        "cid": "anytool:0001:bb3f34880ca8",
+        "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism",
+        "finding": "AnyTool 的核心方法包含三个要素：具有层级结构的 API 检索器、用于解决用户查询的求解器以及自我反思机制。",
+        "ms": 2329
+      },
+      {
+        "pid": "toolformer",
+        "cid": "toolformer:0001:3c577cb0e159",
+        "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction.",
+        "finding": "Toolformer 的核心方法是通过训练模型来决定调用哪些 API、何时调用、传递什么参数，以及如何将结果整合到未来的令牌预测中。",
+        "ms": 1009
+      }
+    ],
+    "seconds": 2.3299,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 336,
+      "output_tokens": 103,
+      "total_tokens": 439,
+      "peak_input_tokens": 168,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 168,
+          "output_tokens": 52,
+          "estimated_input_tokens": 85
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 168,
+          "output_tokens": 51,
+          "estimated_input_tokens": 90
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "AnyTool 采用层级结构 API 检索器与求解器配合自我反思机制；Toolformer 则通过训练模型直接决策调用时机、参数及结果整合方式。",
+    "seconds": 1.2725,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 312,
+      "output_tokens": 47,
+      "total_tokens": 359,
+      "peak_input_tokens": 312,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 312,
+          "output_tokens": 47,
+          "estimated_input_tokens": 263
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "AnyTool 采用层级结构 API 检索器与求解器配合自我反思机制；Toolformer 则通过训练模型直接决策调用时机、参数及结果整合方式。",
+          "quotes": [
+            {
+              "citation": "[anytool/anytool:0001:bb3f34880ca8]",
+              "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism"
+            },
+            {
+              "citation": "[toolformer/toolformer:0001:3c577cb0e159]",
+              "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "子句、限定条件、归属和比较关系均有明文依据，通过。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.6954004168510437,
+              "neutral": 0.06080656871199608,
+              "contradiction": 0.2437930852174759
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 31
+      }
+    },
+    "seconds": 1.1827,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 266,
+      "output_tokens": 45,
+      "total_tokens": 311,
+      "peak_input_tokens": 266,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 266,
+          "output_tokens": 45,
+          "estimated_input_tokens": 193
+        }
+      ]
+    }
+  }
+}

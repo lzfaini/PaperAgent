@@ -1,0 +1,147 @@
+{
+  "question": "比较 selfrag 和 reflexion 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "selfrag",
+      "cid": "selfrag:0001:7eb0c351270e",
+      "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection."
+    },
+    {
+      "pid": "reflexion",
+      "cid": "reflexion:0001:ec12c97af578",
+      "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback."
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "selfrag",
+        "cid": "selfrag:0001:7eb0c351270e",
+        "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection.",
+        "finding": "Self-RAG 通过引入检索和自反思机制来增强语言模型的质量和事实准确性。",
+        "ms": 892
+      },
+      {
+        "pid": "reflexion",
+        "cid": "reflexion:0001:ec12c97af578",
+        "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback.",
+        "finding": "Reflexion 框架通过语言反馈而非更新权重来强化语言智能体。",
+        "ms": 1750
+      }
+    ],
+    "seconds": 1.7516,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 322,
+      "output_tokens": 80,
+      "total_tokens": 402,
+      "peak_input_tokens": 167,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 167,
+          "output_tokens": 41,
+          "estimated_input_tokens": 83
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 155,
+          "output_tokens": 39,
+          "estimated_input_tokens": 72
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "Self-RAG 利用检索与自反思提升模型质量，而 Reflexion 则通过语言反馈强化智能体，两者均避免直接更新权重。",
+    "seconds": 1.1785,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 276,
+      "output_tokens": 43,
+      "total_tokens": 319,
+      "peak_input_tokens": 276,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 276,
+          "output_tokens": 43,
+          "estimated_input_tokens": 198
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "Self-RAG 利用检索与自反思提升模型质量，而 Reflexion 则通过语言反馈强化智能体，两者均避免直接更新权重。",
+          "quotes": [
+            {
+              "citation": "[selfrag/selfrag:0001:7eb0c351270e]",
+              "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection."
+            },
+            {
+              "citation": "[reflexion/reflexion:0001:ec12c97af578]",
+              "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "Self-RAG 的检索与自反思机制有依据，Reflexion 的语言反馈及避免更新权重亦有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.021932503208518028,
+              "neutral": 0.6853126883506775,
+              "contradiction": 0.2927548587322235
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 18
+      }
+    },
+    "seconds": 1.1999,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 248,
+      "output_tokens": 54,
+      "total_tokens": 302,
+      "peak_input_tokens": 248,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 248,
+          "output_tokens": 54,
+          "estimated_input_tokens": 165
+        }
+      ]
+    }
+  }
+}

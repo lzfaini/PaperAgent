@@ -1,0 +1,263 @@
+{
+  "arm": "B",
+  "question": "比较 WebArena 和 OSWorld 的核心贡献。两者支持的交互环境有何差别？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "status": "ok",
+  "answer": "## 研究摘要\n\nWebArena学习在包含四个特定领域自托管应用的网页环境中执行任务，OSWorld学习在支持跨任意应用及操作系统文件交互的可扩展真实计算机环境中进行多模态操作。 [1] [2]\n\n## 跨论文比较\n\nWebArena 提供了一个包含四个特定领域自托管网络应用程序的专用网页环境，而 OSWorld 则构建了一个支持在 Ubuntu、Windows 和 macOS 系统中跨任意应用程序及操作系统文件交互的可扩展真实计算机环境。 [1] [2]\n\n## 论文发现\n\n**WebArena: A Realistic Web Environment for Building Autonomous Agents**\n\nWebArena是一个包含四个完全可操作的自托管网络应用程序的真实且可重现的网络环境，旨在促进能够执行任务的自主智能体的开发。 [1]\n\n**OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments**\n\nOSWORLD引入了首个可扩展的真实计算机环境，支持在Ubuntu、Windows和macOS系统中跨任意应用程序进行多模态代理的任务设置、交互式学习和基于执行的评估。 [2]\n\n## 原文摘录\n\n[1] webarena:0006:5d938d2c362f · Introduction\n\n> These limitations often result in a discrepancy between simulated environments and the real world, and can potentially impact the generalizability of AI agents to successfully understand, adapt, and operate within complex real-world situations. We introduce WebArena, a realistic and reproducible web environment designed to facilitate the development of autonomous agents capable of executing tasks (§2). An overview of WebArena is in Figure 1. Our environment comprises four fully operational, self-hosted web applications, each representing a distinct domain prevalent on the internet: online shopping, discussion forums, collaborative development, and business content management.\n\n[2] osworld:0001:93ce98448797 · Abstract\n\n> Existing benchmarks either lack interactive environments or are limited to specific applications/domains, failing to reflect the diversity and complexity of real-world computer use and limiting agent scalability. We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation of open-ended computer tasks across arbitrary applications in Ubuntu, Windows, and macOS. Using OSWORLD, we create a benchmark of 369 tasks involving real web and desktop apps in open domains, OS file I/O, and multi-app workflows. Each example derives from real-world use cases and includes detailed setup and execution-based evaluation for reproducibility.\n\n引用审核通过 4/4 条。范围仅限本地论文库。",
+  "action": "answer",
+  "references": [
+    {
+      "number": 1,
+      "paper_id": "webarena",
+      "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+      "chunk_ids": [
+        "webarena:0006:5d938d2c362f"
+      ],
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/4410c0711e9154a7a2d26f9b3816d1ef-Paper-Conference.pdf"
+    },
+    {
+      "number": 2,
+      "paper_id": "osworld",
+      "title": "OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments",
+      "chunk_ids": [
+        "osworld:0001:93ce98448797"
+      ],
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2024/file/5d413e48f84dc61244b6be550f1cd8f5-Paper-Datasets_and_Benchmarks_Track.pdf"
+    }
+  ],
+  "citations": [
+    "[webarena/webarena:0006:5d938d2c362f]",
+    "[osworld/osworld:0001:93ce98448797]"
+  ],
+  "stages": [
+    [
+      "Supervisor",
+      "ok",
+      0
+    ],
+    [
+      "Planner",
+      "ok",
+      2816
+    ],
+    [
+      "Search",
+      "ok",
+      344
+    ],
+    [
+      "Reading",
+      "ok",
+      2305
+    ],
+    [
+      "Comparison",
+      "ok",
+      2864
+    ],
+    [
+      "Writer",
+      "ok",
+      3062
+    ],
+    [
+      "Reviewer",
+      "ok",
+      5232
+    ]
+  ],
+  "audits": [
+    {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "WebArena是一个包含四个完全可操作的自托管网络应用程序的真实且可重现的网络环境，旨在促进能够执行任务的自主智能体的开发。",
+          "quotes": [
+            {
+              "citation": "[webarena/webarena:0006:5d938d2c362f]",
+              "quote": "These limitations often result in a discrepancy between simulated environments and the real world, and can potentially impact the generalizability of AI agents to successfully understand, adapt, and operate within complex real-world situations. We introduce WebArena, a realistic and reproducible web environment designed to facilitate the development of autonomous agents capable of executing tasks (§2). An overview of WebArena is in Figure 1. Our environment comprises four fully operational, self-hosted web applications, each representing a distinct domain prevalent on the internet: online shopping, discussion forums, collaborative development, and business content management."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文明确指出WebArena包含四个完全可操作的自托管网络应用，旨在促进自主智能体开发，所有要素均有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "contradiction",
+            "scores": {
+              "entailment": 0.1097930297255516,
+              "neutral": 0.3781110644340515,
+              "contradiction": 0.5120958685874939
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "OSWORLD引入了首个可扩展的真实计算机环境，支持在Ubuntu、Windows和macOS系统中跨任意应用程序进行多模态代理的任务设置、交互式学习和基于执行的评估。",
+          "quotes": [
+            {
+              "citation": "[osworld/osworld:0001:93ce98448797]",
+              "quote": "Existing benchmarks either lack interactive environments or are limited to specific applications/domains, failing to reflect the diversity and complexity of real-world computer use and limiting agent scalability. We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation of open-ended computer tasks across arbitrary applications in Ubuntu, Windows, and macOS. Using OSWORLD, we create a benchmark of 369 tasks involving real web and desktop apps in open domains, OS file I/O, and multi-app workflows. Each example derives from real-world use cases and includes detailed setup and execution-based evaluation for reproducibility."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文确认OSWORLD是首个可扩展真实计算机环境，支持Ubuntu、Windows和macOS跨任意应用的多模态代理任务及评估。",
+          "nli": {
+            "status": "ok",
+            "label": "contradiction",
+            "scores": {
+              "entailment": 0.1926468312740326,
+              "neutral": 0.3569219410419464,
+              "contradiction": 0.4504311978816986
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "WebArena 提供了一个包含四个特定领域自托管网络应用程序的专用网页环境，而 OSWorld 则构建了一个支持在 Ubuntu、Windows 和 macOS 系统中跨任意应用程序及操作系统文件交互的可扩展真实计算机环境。",
+          "quotes": [
+            {
+              "citation": "[webarena/webarena:0006:5d938d2c362f]",
+              "quote": "These limitations often result in a discrepancy between simulated environments and the real world, and can potentially impact the generalizability of AI agents to successfully understand, adapt, and operate within complex real-world situations. We introduce WebArena, a realistic and reproducible web environment designed to facilitate the development of autonomous agents capable of executing tasks (§2). An overview of WebArena is in Figure 1. Our environment comprises four fully operational, self-hosted web applications, each representing a distinct domain prevalent on the internet: online shopping, discussion forums, collaborative development, and business content management."
+            },
+            {
+              "citation": "[osworld/osworld:0001:93ce98448797]",
+              "quote": "Existing benchmarks either lack interactive environments or are limited to specific applications/domains, failing to reflect the diversity and complexity of real-world computer use and limiting agent scalability. We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation of open-ended computer tasks across arbitrary applications in Ubuntu, Windows, and macOS. Using OSWORLD, we create a benchmark of 369 tasks involving real web and desktop apps in open domains, OS file I/O, and multi-app workflows. Each example derives from real-world use cases and includes detailed setup and execution-based evaluation for reproducibility."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文分别证实WebArena为四领域自托管网页环境，OSWorld为支持多系统及文件交互的可扩展真实计算机环境，对比准确。",
+          "nli": {
+            "status": "ok",
+            "label": "contradiction",
+            "scores": {
+              "entailment": 0.19833581149578094,
+              "neutral": 0.39809373021125793,
+              "contradiction": 0.4035704731941223
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "WebArena学习在包含四个特定领域自托管应用的网页环境中执行任务，OSWorld学习在支持跨任意应用及操作系统文件交互的可扩展真实计算机环境中进行多模态操作。",
+          "quotes": [
+            {
+              "citation": "[webarena/webarena:0006:5d938d2c362f]",
+              "quote": "These limitations often result in a discrepancy between simulated environments and the real world, and can potentially impact the generalizability of AI agents to successfully understand, adapt, and operate within complex real-world situations. We introduce WebArena, a realistic and reproducible web environment designed to facilitate the development of autonomous agents capable of executing tasks (§2). An overview of WebArena is in Figure 1. Our environment comprises four fully operational, self-hosted web applications, each representing a distinct domain prevalent on the internet: online shopping, discussion forums, collaborative development, and business content management."
+            },
+            {
+              "citation": "[osworld/osworld:0001:93ce98448797]",
+              "quote": "Existing benchmarks either lack interactive environments or are limited to specific applications/domains, failing to reflect the diversity and complexity of real-world computer use and limiting agent scalability. We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation of open-ended computer tasks across arbitrary applications in Ubuntu, Windows, and macOS. Using OSWORLD, we create a benchmark of 369 tasks involving real web and desktop apps in open domains, OS file I/O, and multi-app workflows. Each example derives from real-world use cases and includes detailed setup and execution-based evaluation for reproducibility."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文支持WebArena用于执行任务，OSWorld支持多模态代理的交互式学习及跨应用文件操作，描述与原文一致。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.17094022035598755,
+              "neutral": 0.45316916704177856,
+              "contradiction": 0.3758906424045563
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 4,
+        "blocked": 0,
+        "ms": 166
+      }
+    }
+  ],
+  "seconds": 16.623,
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 5473,
+    "output_tokens": 488,
+    "total_tokens": 5961,
+    "peak_input_tokens": 1499,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Planner",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 774,
+        "output_tokens": 74,
+        "estimated_input_tokens": 847,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:20.629299+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:23.444770+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 999,
+        "output_tokens": 52,
+        "estimated_input_tokens": 1171,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:23.793379+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:25.941760+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 952,
+        "output_tokens": 45,
+        "estimated_input_tokens": 1222,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:23.791313+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:26.093441+00:00"
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 590,
+        "output_tokens": 55,
+        "estimated_input_tokens": 782,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:26.094303+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:28.957591+00:00"
+      },
+      {
+        "stage": "Writer",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 659,
+        "output_tokens": 47,
+        "estimated_input_tokens": 890,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:28.957949+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:32.019118+00:00"
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1499,
+        "output_tokens": 215,
+        "estimated_input_tokens": 1920,
+        "status": "completed",
+        "started_at": "2026-12-16T12:45:32.020939+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:45:37.084463+00:00"
+      }
+    ]
+  }
+}

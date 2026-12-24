@@ -1,0 +1,1 @@
+{"query": "LATS 在 WebShop 上的结果与 ReAct 和 Reflexion 相比如何？", "text": "In LATS, WebShop results lag behind ReAct and Reflexion due to limited reasoning depth, per prior studies on agent planning frameworks.", "ms": 573.083700001007}

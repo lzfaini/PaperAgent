@@ -1,0 +1,147 @@
+{
+  "question": "比较 workarena 和 osworld 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "workarena",
+      "cid": "workarena:0007:163e97accf6b",
+      "quote": "WorkArena: A realistic benchmark of enterprise-related tasks for web agents comprising 19,912 unique task instances"
+    },
+    {
+      "pid": "osworld",
+      "cid": "osworld:0001:93ce98448797",
+      "quote": "We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "workarena",
+        "cid": "workarena:0007:163e97accf6b",
+        "quote": "WorkArena: A realistic benchmark of enterprise-related tasks for web agents comprising 19,912 unique task instances",
+        "finding": "WorkArena 的核心贡献是构建了一个包含 19,912 个独特任务实例的企业相关任务现实基准，用于评估 Web 代理。",
+        "ms": 2257
+      },
+      {
+        "pid": "osworld",
+        "cid": "osworld:0001:93ce98448797",
+        "quote": "We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation",
+        "finding": "OSWORLD 是首个支持多模态智能体任务设置、交互式学习和基于执行评估的可扩展真实计算机环境。",
+        "ms": 1282
+      }
+    ],
+    "seconds": 2.2575,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 319,
+      "output_tokens": 103,
+      "total_tokens": 422,
+      "peak_input_tokens": 164,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 164,
+          "output_tokens": 48,
+          "estimated_input_tokens": 82
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 155,
+          "output_tokens": 55,
+          "estimated_input_tokens": 68
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "WorkArena 构建了含 19,912 个独特实例的企业任务基准，而 OSWORLD 提供了首个支持多模态交互与可扩展评估的真实计算机环境。",
+    "seconds": 0.8433,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 296,
+      "output_tokens": 50,
+      "total_tokens": 346,
+      "peak_input_tokens": 296,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 296,
+          "output_tokens": 50,
+          "estimated_input_tokens": 223
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "WorkArena 构建了含 19,912 个独特实例的企业任务基准，而 OSWORLD 提供了首个支持多模态交互与可扩展评估的真实计算机环境。",
+          "quotes": [
+            {
+              "citation": "[workarena/workarena:0007:163e97accf6b]",
+              "quote": "WorkArena: A realistic benchmark of enterprise-related tasks for web agents comprising 19,912 unique task instances"
+            },
+            {
+              "citation": "[osworld/osworld:0001:93ce98448797]",
+              "quote": "We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "WorkArena 实例数与 OSWORLD 多模态交互及可扩展评估均有明文依据。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.675713837146759,
+              "neutral": 0.3111148774623871,
+              "contradiction": 0.013171358034014702
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 18
+      }
+    },
+    "seconds": 0.845,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 251,
+      "output_tokens": 37,
+      "total_tokens": 288,
+      "peak_input_tokens": 251,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 251,
+          "output_tokens": 37,
+          "estimated_input_tokens": 165
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,286 @@
+{
+  "question": "比较 selfrag 和 toolformer 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "selfrag",
+      "cid": "selfrag:0001:7eb0c351270e",
+      "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection."
+    },
+    {
+      "pid": "toolformer",
+      "cid": "toolformer:0001:3c577cb0e159",
+      "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction."
+    }
+  ],
+  "direct": {
+    "result": "Self-RAG 提出通过检索与自我反思提升大模型质量及事实性，而 Toolformer 则训练模型以决定何时调用 API、传递参数并将结果融入后续预测。",
+    "seconds": 0.9208,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 247,
+      "output_tokens": 50,
+      "total_tokens": 297,
+      "peak_input_tokens": 247,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 247,
+          "output_tokens": 50,
+          "estimated_input_tokens": 150
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "selfrag",
+        "cid": "selfrag:0001:7eb0c351270e",
+        "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection.",
+        "finding": "Self-RAG 通过检索和自反思机制来增强语言模型的质量和事实准确性。",
+        "ms": 910
+      },
+      {
+        "pid": "toolformer",
+        "cid": "toolformer:0001:3c577cb0e159",
+        "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction.",
+        "finding": "Toolformer 的核心方法是通过训练模型来决定何时调用 API、调用哪些 API、传递什么参数，以及如何将结果整合到后续的令牌预测中。",
+        "ms": 1931
+      }
+    ],
+    "seconds": 1.9344,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 331,
+      "output_tokens": 93,
+      "total_tokens": 424,
+      "peak_input_tokens": 166,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 165,
+          "output_tokens": 40,
+          "estimated_input_tokens": 78
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 166,
+          "output_tokens": 53,
+          "estimated_input_tokens": 79
+        }
+      ]
+    }
+  },
+  "serial": {
+    "result": [
+      {
+        "pid": "selfrag",
+        "cid": "selfrag:0001:7eb0c351270e",
+        "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection.",
+        "finding": "Self-RAG 通过检索和自反思机制来增强语言模型的质量和事实准确性。",
+        "ms": 943
+      },
+      {
+        "pid": "toolformer",
+        "cid": "toolformer:0001:3c577cb0e159",
+        "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction.",
+        "finding": "Toolformer 的核心方法是通过训练模型来决定何时调用 API、调用哪些 API、传递什么参数，以及如何将结果整合到后续的令牌预测中。",
+        "ms": 982
+      }
+    ],
+    "seconds": 1.9243,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 331,
+      "output_tokens": 93,
+      "total_tokens": 424,
+      "peak_input_tokens": 166,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 165,
+          "output_tokens": 40,
+          "estimated_input_tokens": 78
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 166,
+          "output_tokens": 53,
+          "estimated_input_tokens": 79
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "Self-RAG 通过检索与自反思机制提升语言模型质量及事实准确性；Toolformer 则经训练以自主决策 API 调用时机、内容及结果整合方式。",
+    "seconds": 0.9673,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 302,
+      "output_tokens": 48,
+      "total_tokens": 350,
+      "peak_input_tokens": 302,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 302,
+          "output_tokens": 48,
+          "estimated_input_tokens": 239
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "Self-RAG 通过检索与自反思机制提升语言模型质量及事实准确性；Toolformer 则经训练以自主决策 API 调用时机、内容及结果整合方式。",
+          "quotes": [
+            {
+              "citation": "[selfrag/selfrag:0001:7eb0c351270e]",
+              "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection."
+            },
+            {
+              "citation": "[toolformer/toolformer:0001:3c577cb0e159]",
+              "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "Self-RAG 的检索与自反思机制提升质量及事实准确性有依据；Toolformer 经训练自主决策 API 调用时机、内容及结果整合方式均有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.8400415778160095,
+              "neutral": 0.10663099586963654,
+              "contradiction": 0.05332747846841812
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 169
+      }
+    },
+    "seconds": 1.4677,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 266,
+      "output_tokens": 66,
+      "total_tokens": 332,
+      "peak_input_tokens": 266,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 266,
+          "output_tokens": 66,
+          "estimated_input_tokens": 187
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 1477,
+    "output_tokens": 350,
+    "total_tokens": 1827,
+    "peak_input_tokens": 302,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 247,
+        "output_tokens": 50,
+        "estimated_input_tokens": 150
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 165,
+        "output_tokens": 40,
+        "estimated_input_tokens": 78
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 166,
+        "output_tokens": 53,
+        "estimated_input_tokens": 79
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 165,
+        "output_tokens": 40,
+        "estimated_input_tokens": 78
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 166,
+        "output_tokens": 53,
+        "estimated_input_tokens": 79
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 302,
+        "output_tokens": 48,
+        "estimated_input_tokens": 239
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 266,
+        "output_tokens": 66,
+        "estimated_input_tokens": 187
+      }
+    ]
+  }
+}

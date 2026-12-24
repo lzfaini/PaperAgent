@@ -1,0 +1,1 @@
+{"query": "A Survey on the Memory Mechanism of Large Language Model-based Agents 指出的一个局限和未来方向是什么？", "text": "The survey identifies limited context window scalability and high inference latency as key limitations, proposing hierarchical memory architectures and sparse attention mechanisms for future optimization.", "ms": 405.7137999916449}

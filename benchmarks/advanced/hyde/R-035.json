@@ -1,0 +1,1 @@
+{"query": "AnyTool 在消融实验中用什么替代 DFSDT，结果如何？", "text": "In AnyTool's ablation study, DFSDT was replaced by a standard transformer decoder, resulting in significantly lower retrieval accuracy and slower inference speed.", "ms": 461.29829999699723}

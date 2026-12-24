@@ -1,0 +1,1531 @@
+{
+  "paper_count": 80,
+  "chunk_count": 6095,
+  "active_index": "5b47949ce5c544738bdf4031f8a7a4e7",
+  "suite1_disambiguation": {
+    "n": 30,
+    "before_entity_match": 18,
+    "after_entity_match": 30,
+    "before_route_acc": 28,
+    "after_route_acc": 30,
+    "rows": [
+      {
+        "query": "SAM 2 的视频分割核心机制是什么？",
+        "expected_ids": [
+          "sam2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "sam",
+          "sam2"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "sam2"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "FlashAttention 2 如何提升并行度？",
+        "expected_ids": [
+          "flashattention2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "flashattention2"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "FlashAttention-2 相比第一代有哪些改进？",
+        "expected_ids": [
+          "flashattention2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "flashattention2"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "LLaVA 1.5 做了哪些基线改进？",
+        "expected_ids": [
+          "llava15"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "llava",
+          "llava15"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "llava15"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "LLaVA-1.5 的视觉指令微调方法？",
+        "expected_ids": [
+          "llava15"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "llava15"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "llava15"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Visual WebArena 如何评估多模态网页智能体？",
+        "expected_ids": [
+          "visualwebarena"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "visualwebarena"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Improved Baselines with Visual Instruction Tuning 的核心贡献？",
+        "expected_ids": [
+          "llava15"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "llava",
+          "llava15"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "llava15"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "τ-bench 如何评估工具智能体与用户交互？",
+        "expected_ids": [
+          "taubench"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [],
+        "before_route": "single_agent",
+        "after_ids": [
+          "taubench"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Segment Anything 的提示分割架构是什么？",
+        "expected_ids": [
+          "sam"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "sam"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "sam"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Let's Verify Step by Step 提出了什么奖励模型？",
+        "expected_ids": [
+          "prm"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "prm"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "prm"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "比较 SAM 和 SAM 2 在图像与视频分割上的差异",
+        "expected_ids": [
+          "sam",
+          "sam2"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "sam",
+          "sam2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "sam",
+          "sam2"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 FlashAttention 和 FlashAttention 2 的并行优化差异",
+        "expected_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 LLaVA 和 LLaVA 1.5 的核心改进与差异",
+        "expected_ids": [
+          "llava",
+          "llava15"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "llava",
+          "llava15"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "llava",
+          "llava15"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 WebArena 和 Visual WebArena 的任务环境差异",
+        "expected_ids": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 LoRA 和 QLoRA 如何降低微调显存开销",
+        "expected_ids": [
+          "lora",
+          "qlora"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "lora",
+          "qlora"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "lora",
+          "qlora"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 DPO 和 SimPO 在偏好优化上的差异",
+        "expected_ids": [
+          "dpo",
+          "simpo"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "dpo",
+          "simpo"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "dpo",
+          "simpo"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 DeepSeek-R1 和 DeepSeekMoE 的架构或训练侧重点差异",
+        "expected_ids": [
+          "deepseekr1",
+          "deepseekmoe"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "deepseekr1",
+          "deepseekmoe"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "deepseekr1",
+          "deepseekmoe"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 SAM 2 和 DINOv2 在视觉表征与分割上的差异",
+        "expected_ids": [
+          "sam2",
+          "dinov2"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "sam",
+          "dinov2",
+          "sam2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "sam2",
+          "dinov2"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 FlashAttention 2 和 vLLM 在推理加速上的侧重点差异",
+        "expected_ids": [
+          "flashattention2",
+          "vllm"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "flashattention",
+          "vllm",
+          "flashattention2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "flashattention2",
+          "vllm"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 LLaVA 1.5 和 BLIP-2 在视觉语言对齐上的区别",
+        "expected_ids": [
+          "llava15",
+          "blip2"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "blip2",
+          "llava",
+          "llava15"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "llava15",
+          "blip2"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 Visual WebArena 和 OSWorld 的多模态环境差异",
+        "expected_ids": [
+          "visualwebarena",
+          "osworld"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "webarena",
+          "osworld",
+          "visualwebarena"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "visualwebarena",
+          "osworld"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 HippoRAG 和 Self-RAG 如何利用外部记忆或检索",
+        "expected_ids": [
+          "hipporag",
+          "selfrag"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "selfrag",
+          "hipporag"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "hipporag",
+          "selfrag"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 CodeAct、ReAct 和 Reflexion 的智能体决策差异",
+        "expected_ids": [
+          "codeact",
+          "react",
+          "reflexion"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "reflexion",
+          "react",
+          "codeact"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "codeact",
+          "react",
+          "reflexion"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 Tree of Thoughts 和 LATS 的树搜索规划差异",
+        "expected_ids": [
+          "tot",
+          "lats"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "lats",
+          "tot"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "tot",
+          "lats"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 DiT 和 SD3 在扩散模型架构上的差异",
+        "expected_ids": [
+          "dit",
+          "sd3"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "dit",
+          "sd3"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "dit",
+          "sd3"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 Grounding DINO 和 SAM 在开放集视觉任务中的区别",
+        "expected_ids": [
+          "groundingdino",
+          "sam"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "sam",
+          "groundingdino"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "groundingdino",
+          "sam"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 SeeClick 和 OSWorld 在 GUI 智能体上的侧重点差异",
+        "expected_ids": [
+          "seeclick",
+          "osworld"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "osworld",
+          "seeclick"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "seeclick",
+          "osworld"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 τ-bench 和 AgentBench 在智能体评测上的不同",
+        "expected_ids": [
+          "taubench",
+          "agentbench"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "agentbench"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "taubench",
+          "agentbench"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "This sample uses the same method to evaluate data.",
+        "expected_ids": [],
+        "expected_route": "single_agent",
+        "before_ids": [],
+        "before_route": "single_agent",
+        "after_ids": [],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "比较 SAM、SAM 2、DINOv2、LLaVA 和 BLIP-2 的区别",
+        "expected_ids": [
+          "sam",
+          "sam2",
+          "dinov2",
+          "llava",
+          "blip2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "sam",
+          "dinov2",
+          "blip2",
+          "llava",
+          "sam2"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "sam",
+          "sam2",
+          "dinov2",
+          "llava",
+          "blip2"
+        ],
+        "after_route": "single_agent"
+      }
+    ]
+  },
+  "suite2_retrieval": {
+    "hybrid": {
+      "n": 24,
+      "hit1": 24,
+      "hit5": 24,
+      "mrr5": 1.0,
+      "mean_ms": 261.3,
+      "p50_ms": 228.7,
+      "p95_ms": 288.6,
+      "by_domain": {
+        "LLM": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        },
+        "Agent": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        },
+        "CV": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        }
+      },
+      "rows": [
+        {
+          "domain": "LLM",
+          "target": "lora",
+          "query": "LoRA 如何通过低秩分解减少大模型微调参数量？",
+          "top5_papers": [
+            "lora",
+            "lora",
+            "qlora",
+            "lora",
+            "controlnet"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 952.2
+        },
+        {
+          "domain": "LLM",
+          "target": "dpo",
+          "query": "DPO 为什么不需要显式训练奖励模型？",
+          "top5_papers": [
+            "dpo",
+            "simpo",
+            "dpo",
+            "dpo",
+            "simpo"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 288.6
+        },
+        {
+          "domain": "LLM",
+          "target": "simpo",
+          "query": "SimPO 如何消除对参考模型的依赖？",
+          "top5_papers": [
+            "simpo",
+            "simpo",
+            "simpo",
+            "simpo",
+            "simpo"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 253.6
+        },
+        {
+          "domain": "LLM",
+          "target": "deepseekr1",
+          "query": "DeepSeek-R1 如何通过纯强化学习激发推理能力？",
+          "top5_papers": [
+            "deepseekr1",
+            "deepseekr1",
+            "deepseekr1",
+            "deepseekr1",
+            "deepseekr1"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 233.1
+        },
+        {
+          "domain": "LLM",
+          "target": "flashattention2",
+          "query": "FlashAttention-2 相比第一代如何改进并行与工作划分？",
+          "top5_papers": [
+            "flashattention2",
+            "flashattention2",
+            "flashattention2",
+            "flashattention2",
+            "flashattention2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 247.1
+        },
+        {
+          "domain": "LLM",
+          "target": "vllm",
+          "query": "vLLM 的 PagedAttention 如何解决 KV Cache 显存碎片？",
+          "top5_papers": [
+            "vllm",
+            "vllm",
+            "vllm",
+            "vllm",
+            "vllm"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 240.5
+        },
+        {
+          "domain": "LLM",
+          "target": "awq",
+          "query": "AWQ 如何识别并保护显著权重进行量化？",
+          "top5_papers": [
+            "awq",
+            "awq",
+            "awq",
+            "awq",
+            "awq"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 230.3
+        },
+        {
+          "domain": "LLM",
+          "target": "mamba",
+          "query": "Mamba 的选择性状态空间模型如何实现线性复杂度？",
+          "top5_papers": [
+            "mamba",
+            "mamba",
+            "mamba",
+            "mamba",
+            "mamba"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 227.6
+        },
+        {
+          "domain": "Agent",
+          "target": "react",
+          "query": "ReAct 如何结合推理轨迹与环境动作？",
+          "top5_papers": [
+            "react",
+            "react",
+            "react",
+            "lats",
+            "react"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 225.8
+        },
+        {
+          "domain": "Agent",
+          "target": "hipporag",
+          "query": "HippoRAG 如何借鉴海马体索引实现多跳长程记忆检索？",
+          "top5_papers": [
+            "hipporag",
+            "hipporag",
+            "hipporag",
+            "hipporag",
+            "hipporag"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 228.2
+        },
+        {
+          "domain": "Agent",
+          "target": "codeact",
+          "query": "CodeAct 为什么用可执行 Python 代码统一智能体动作空间？",
+          "top5_papers": [
+            "codeact",
+            "codeact",
+            "codeact",
+            "codeact",
+            "codeact"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 216.9
+        },
+        {
+          "domain": "Agent",
+          "target": "taubench",
+          "query": "tau-bench 如何评估智能体与用户及领域规则的交互？",
+          "top5_papers": [
+            "taubench",
+            "taubench",
+            "taubench",
+            "taubench",
+            "taubench"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 225.1
+        },
+        {
+          "domain": "Agent",
+          "target": "gaia",
+          "query": "GAIA 基准的设计目标与难度分层是什么？",
+          "top5_papers": [
+            "gaia",
+            "gaia",
+            "gaia",
+            "gaia",
+            "gaia"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 217.8
+        },
+        {
+          "domain": "Agent",
+          "target": "metagpt",
+          "query": "MetaGPT 如何用 SOP 规范多智能体软件开发协作？",
+          "top5_papers": [
+            "metagpt",
+            "metagpt",
+            "metagpt",
+            "chatdev",
+            "metagpt"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 217.9
+        },
+        {
+          "domain": "Agent",
+          "target": "visualwebarena",
+          "query": "VisualWebArena 如何评测多模态网页智能体的视觉任务？",
+          "top5_papers": [
+            "visualwebarena",
+            "visualwebarena",
+            "visualwebarena",
+            "visualwebarena",
+            "visualwebarena"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 252.0
+        },
+        {
+          "domain": "Agent",
+          "target": "seeclick",
+          "query": "SeeClick 如何通过 GUI 定位预训练提升视觉智能体能力？",
+          "top5_papers": [
+            "seeclick",
+            "seeclick",
+            "seeclick",
+            "seeclick",
+            "seeclick"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 245.6
+        },
+        {
+          "domain": "CV",
+          "target": "mae",
+          "query": "MAE 为什么采用高掩码率与非对称编解码器架构？",
+          "top5_papers": [
+            "mae",
+            "mae",
+            "mae",
+            "mae",
+            "mae"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 239.7
+        },
+        {
+          "domain": "CV",
+          "target": "sam",
+          "query": "SAM 的可提示图像分割架构包含哪些组件？",
+          "top5_papers": [
+            "sam",
+            "sam",
+            "sam",
+            "sam2",
+            "sam"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 222.4
+        },
+        {
+          "domain": "CV",
+          "target": "sam2",
+          "query": "SAM 2 如何引入记忆机制扩展到视频分割？",
+          "top5_papers": [
+            "sam2",
+            "sam2",
+            "sam2",
+            "sam2",
+            "sam2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 229.2
+        },
+        {
+          "domain": "CV",
+          "target": "dit",
+          "query": "DiT 如何用 Transformer 替代扩散模型中的 U-Net？",
+          "top5_papers": [
+            "dit",
+            "dit",
+            "dit",
+            "dit",
+            "dit"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 234.0
+        },
+        {
+          "domain": "CV",
+          "target": "dinov2",
+          "query": "DINOv2 如何构建无监督通用视觉表征？",
+          "top5_papers": [
+            "dinov2",
+            "dinov2",
+            "dinov2",
+            "dinov2",
+            "dinov2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 220.1
+        },
+        {
+          "domain": "CV",
+          "target": "gsplat",
+          "query": "3D Gaussian Splatting 如何实现实时辐射场渲染？",
+          "top5_papers": [
+            "gsplat",
+            "gsplat",
+            "gsplat",
+            "gsplat",
+            "gsplat"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 213.9
+        },
+        {
+          "domain": "CV",
+          "target": "llava15",
+          "query": "LLaVA-1.5 相比 LLaVA 做了哪些关键基线改进？",
+          "top5_papers": [
+            "llava15",
+            "llava15",
+            "llava15",
+            "llava15",
+            "llava15"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 203.3
+        },
+        {
+          "domain": "CV",
+          "target": "sd3",
+          "query": "SD3 的 Rectified Flow 与 MMDiT 架构特点是什么？",
+          "top5_papers": [
+            "sd3",
+            "sd3",
+            "sd3",
+            "sd3",
+            "sd3"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 205.7
+        }
+      ]
+    },
+    "hybrid_rerank": {
+      "n": 24,
+      "hit1": 24,
+      "hit5": 24,
+      "mrr5": 1.0,
+      "mean_ms": 5713.1,
+      "p50_ms": 5461.3,
+      "p95_ms": 7623.4,
+      "by_domain": {
+        "LLM": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        },
+        "Agent": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        },
+        "CV": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        }
+      },
+      "rows": [
+        {
+          "domain": "LLM",
+          "target": "lora",
+          "query": "LoRA 如何通过低秩分解减少大模型微调参数量？",
+          "top5_papers": [
+            "lora",
+            "lora",
+            "lora",
+            "controlnet",
+            "qlora"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 9026.6
+        },
+        {
+          "domain": "LLM",
+          "target": "dpo",
+          "query": "DPO 为什么不需要显式训练奖励模型？",
+          "top5_papers": [
+            "dpo",
+            "dpo",
+            "dpo",
+            "simpo",
+            "simpo"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 5120.3
+        },
+        {
+          "domain": "LLM",
+          "target": "simpo",
+          "query": "SimPO 如何消除对参考模型的依赖？",
+          "top5_papers": [
+            "simpo",
+            "simpo",
+            "simpo",
+            "simpo",
+            "simpo"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 6838.3
+        },
+        {
+          "domain": "LLM",
+          "target": "deepseekr1",
+          "query": "DeepSeek-R1 如何通过纯强化学习激发推理能力？",
+          "top5_papers": [
+            "deepseekr1",
+            "deepseekr1",
+            "deepseekr1",
+            "deepseekr1",
+            "deepseekr1"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 6386.2
+        },
+        {
+          "domain": "LLM",
+          "target": "flashattention2",
+          "query": "FlashAttention-2 相比第一代如何改进并行与工作划分？",
+          "top5_papers": [
+            "flashattention2",
+            "flashattention2",
+            "flashattention2",
+            "flashattention2",
+            "flashattention2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 5674.5
+        },
+        {
+          "domain": "LLM",
+          "target": "vllm",
+          "query": "vLLM 的 PagedAttention 如何解决 KV Cache 显存碎片？",
+          "top5_papers": [
+            "vllm",
+            "vllm",
+            "vllm",
+            "vllm",
+            "vllm"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 4532.8
+        },
+        {
+          "domain": "LLM",
+          "target": "awq",
+          "query": "AWQ 如何识别并保护显著权重进行量化？",
+          "top5_papers": [
+            "awq",
+            "awq",
+            "awq",
+            "awq",
+            "awq"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 5938.1
+        },
+        {
+          "domain": "LLM",
+          "target": "mamba",
+          "query": "Mamba 的选择性状态空间模型如何实现线性复杂度？",
+          "top5_papers": [
+            "mamba",
+            "mamba",
+            "mamba",
+            "mamba",
+            "mamba"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 5196.2
+        },
+        {
+          "domain": "Agent",
+          "target": "react",
+          "query": "ReAct 如何结合推理轨迹与环境动作？",
+          "top5_papers": [
+            "react",
+            "react",
+            "react",
+            "react",
+            "react"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 7010.8
+        },
+        {
+          "domain": "Agent",
+          "target": "hipporag",
+          "query": "HippoRAG 如何借鉴海马体索引实现多跳长程记忆检索？",
+          "top5_papers": [
+            "hipporag",
+            "hipporag",
+            "hipporag",
+            "hipporag",
+            "hipporag"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 6500.6
+        },
+        {
+          "domain": "Agent",
+          "target": "codeact",
+          "query": "CodeAct 为什么用可执行 Python 代码统一智能体动作空间？",
+          "top5_papers": [
+            "codeact",
+            "codeact",
+            "codeact",
+            "codeact",
+            "codeact"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 4733.1
+        },
+        {
+          "domain": "Agent",
+          "target": "taubench",
+          "query": "tau-bench 如何评估智能体与用户及领域规则的交互？",
+          "top5_papers": [
+            "taubench",
+            "taubench",
+            "taubench",
+            "taubench",
+            "taubench"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 6385.5
+        },
+        {
+          "domain": "Agent",
+          "target": "gaia",
+          "query": "GAIA 基准的设计目标与难度分层是什么？",
+          "top5_papers": [
+            "gaia",
+            "gaia",
+            "gaia",
+            "gaia",
+            "gaia"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 3388.4
+        },
+        {
+          "domain": "Agent",
+          "target": "metagpt",
+          "query": "MetaGPT 如何用 SOP 规范多智能体软件开发协作？",
+          "top5_papers": [
+            "metagpt",
+            "metagpt",
+            "metagpt",
+            "metagpt",
+            "metagpt"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 3825.1
+        },
+        {
+          "domain": "Agent",
+          "target": "visualwebarena",
+          "query": "VisualWebArena 如何评测多模态网页智能体的视觉任务？",
+          "top5_papers": [
+            "visualwebarena",
+            "visualwebarena",
+            "visualwebarena",
+            "visualwebarena",
+            "visualwebarena"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 4668.6
+        },
+        {
+          "domain": "Agent",
+          "target": "seeclick",
+          "query": "SeeClick 如何通过 GUI 定位预训练提升视觉智能体能力？",
+          "top5_papers": [
+            "seeclick",
+            "seeclick",
+            "seeclick",
+            "seeclick",
+            "seeclick"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 4313.8
+        },
+        {
+          "domain": "CV",
+          "target": "mae",
+          "query": "MAE 为什么采用高掩码率与非对称编解码器架构？",
+          "top5_papers": [
+            "mae",
+            "mae",
+            "mae",
+            "mae",
+            "mae"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 6208.9
+        },
+        {
+          "domain": "CV",
+          "target": "sam",
+          "query": "SAM 的可提示图像分割架构包含哪些组件？",
+          "top5_papers": [
+            "sam",
+            "sam2",
+            "sam",
+            "sam",
+            "sam"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 5248.1
+        },
+        {
+          "domain": "CV",
+          "target": "sam2",
+          "query": "SAM 2 如何引入记忆机制扩展到视频分割？",
+          "top5_papers": [
+            "sam2",
+            "sam2",
+            "sam2",
+            "sam2",
+            "sam2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 4678.8
+        },
+        {
+          "domain": "CV",
+          "target": "dit",
+          "query": "DiT 如何用 Transformer 替代扩散模型中的 U-Net？",
+          "top5_papers": [
+            "dit",
+            "dit",
+            "dit",
+            "dit",
+            "dit"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 5127.7
+        },
+        {
+          "domain": "CV",
+          "target": "dinov2",
+          "query": "DINOv2 如何构建无监督通用视觉表征？",
+          "top5_papers": [
+            "dinov2",
+            "dinov2",
+            "dinov2",
+            "dinov2",
+            "dinov2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 7623.4
+        },
+        {
+          "domain": "CV",
+          "target": "gsplat",
+          "query": "3D Gaussian Splatting 如何实现实时辐射场渲染？",
+          "top5_papers": [
+            "gsplat",
+            "gsplat",
+            "gsplat",
+            "gsplat",
+            "gsplat"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 4959.8
+        },
+        {
+          "domain": "CV",
+          "target": "llava15",
+          "query": "LLaVA-1.5 相比 LLaVA 做了哪些关键基线改进？",
+          "top5_papers": [
+            "llava15",
+            "llava15",
+            "llava15",
+            "llava15",
+            "llava15"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 6636.1
+        },
+        {
+          "domain": "CV",
+          "target": "sd3",
+          "query": "SD3 的 Rectified Flow 与 MMDiT 架构特点是什么？",
+          "top5_papers": [
+            "sd3",
+            "sd3",
+            "sd3",
+            "sd3",
+            "sd3"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 7092.3
+        }
+      ]
+    }
+  },
+  "suite3_catalog_retention": {
+    "n": 12,
+    "unpinned_full_retention": 11,
+    "pinned_full_retention": 12,
+    "rows": [
+      {
+        "query": "比较 SAM 和 SAM 2 在图像与视频分割上的差异",
+        "targets": [
+          "sam",
+          "sam2"
+        ],
+        "named": [
+          "sam",
+          "sam2"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 FlashAttention 和 FlashAttention 2 的并行优化差异",
+        "targets": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "named": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 LLaVA 和 LLaVA 1.5 的视觉指令微调改进",
+        "targets": [
+          "llava",
+          "llava15"
+        ],
+        "named": [
+          "llava",
+          "llava15"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 WebArena 和 Visual WebArena 的任务环境差异",
+        "targets": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "named": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 SAM 2 和 DINOv2 在视觉表征与分割上的差异",
+        "targets": [
+          "sam2",
+          "dinov2"
+        ],
+        "named": [
+          "sam2",
+          "dinov2"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 DiT 和 SD3 在扩散 Transformer 架构上的差异",
+        "targets": [
+          "dit",
+          "sd3"
+        ],
+        "named": [
+          "dit",
+          "sd3"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 LoRA 和 QLoRA 如何降低大模型微调显存开销",
+        "targets": [
+          "lora",
+          "qlora"
+        ],
+        "named": [
+          "lora",
+          "qlora"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 DPO 和 SimPO 在偏好优化上的差异",
+        "targets": [
+          "dpo",
+          "simpo"
+        ],
+        "named": [
+          "dpo",
+          "simpo"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 HippoRAG 和 Self-RAG 如何利用外部记忆或检索",
+        "targets": [
+          "hipporag",
+          "selfrag"
+        ],
+        "named": [
+          "hipporag",
+          "selfrag"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 CodeAct、ReAct 和 Reflexion 的智能体决策差异",
+        "targets": [
+          "codeact",
+          "react",
+          "reflexion"
+        ],
+        "named": [
+          "codeact",
+          "react",
+          "reflexion"
+        ],
+        "unpinned_retained": false,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 τ-bench 和 AgentBench 在智能体评测上的不同",
+        "targets": [
+          "taubench",
+          "agentbench"
+        ],
+        "named": [
+          "taubench",
+          "agentbench"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 SeeClick 和 OSWorld 在 GUI 智能体上的侧重点差异",
+        "targets": [
+          "seeclick",
+          "osworld"
+        ],
+        "named": [
+          "seeclick",
+          "osworld"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      }
+    ]
+  }
+}

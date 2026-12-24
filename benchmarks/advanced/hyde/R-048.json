@@ -1,0 +1,1 @@
+{"query": "SWE-agent 的文件编辑器在设计上如何支持高效编辑？", "text": "SWE-agent employs a modular file editor architecture integrating LLM-driven syntax validation and incremental diff generation for efficient code manipulation.", "ms": 354.48760000872426}

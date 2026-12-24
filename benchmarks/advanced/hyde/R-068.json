@@ -1,0 +1,1 @@
+{"query": "Self-Refine 中反馈质量对结果有什么影响？", "text": "In Self-Refine, feedback quality directly modulates convergence speed and final accuracy, as high-fidelity critiques enable more precise iterative optimization cycles.", "ms": 413.38980000000447}

@@ -1,0 +1,1 @@
+{"query": "PromptBench 存在哪些局限性？", "text": "Current PromptBench limitations include lack of standardized evaluation metrics, insufficient coverage of adversarial scenarios, and absence of cross-lingual generalization benchmarks for LLMs.", "ms": 447.9512999969302}

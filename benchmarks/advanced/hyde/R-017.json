@@ -1,0 +1,1 @@
+{"query": "ToolLLM 如何解决多工具指令中工具组合稀疏的问题？", "text": "ToolLLM employs a sparse tool combination strategy via hierarchical reasoning to resolve multi-tool instruction challenges effectively.", "ms": 429.7604000021238}

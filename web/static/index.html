@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PaperAgent · 论文工作台</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script type="module" src="/assets/app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>打开 PaperAgent 工作台</h1>
+    <p>服务已启动时，点击<a href="http://127.0.0.1:8000/">进入本地工作台</a>。</p>
+    <p>首次使用或服务尚未启动时，在项目目录运行 <code>python3 start.py</code>。macOS 也可以双击 <code>start.command</code>。启动后会自动打开网页。</p>
+  </main>
+  <template id="workspace-shell">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <a class="brand" href="/" aria-label="PaperAgent 首页">
+        <span class="brand-mark">P</span>
+        <span class="brand-name">PaperAgent</span>
+        <span class="brand-version">v3.2</span>
+      </a>
+    </div>
+    <button id="new-session" class="new-session">
+      <svg class="nav-icon accent-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+      <span class="btn-text">新建研究会话</span>
+      <kbd class="kbd-hint">Alt+N</kbd>
+    </button>
+    <nav aria-label="工作台导航">
+      <button id="show-chat" class="nav-button active">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <span class="nav-label">问答空间</span>
+      </button>
+      <button id="show-library" class="nav-button">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <span class="nav-label">论文库</span>
+        <span id="paper-count" class="nav-count">0</span>
+      </button>
+      <button id="show-profile" class="nav-button">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 1 7 7c0 2.5-1.5 4.5-3 6l-1 4H9l-1-4c-1.5-1.5-3-3.5-3-6a7 7 0 0 1 7-7z"/></svg>
+        <span class="nav-label">长期记忆与档案</span>
+      </button>
+      <button id="show-eval" class="nav-button">
+        <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
+        <span class="nav-label">评测看板</span>
+        <span class="nav-count">6 关</span>
+      </button>
+    </nav>
+    <div class="sidebar-divider" aria-hidden="true"></div>
+    <div class="sidebar-label">最近会话</div>
+    <ol id="session-list" class="session-list"></ol>
+    <div class="sidebar-footer">
+      <span class="status-dot" aria-hidden="true"></span>
+      <div class="footer-meta">
+        <strong id="model-label">正在连接…</strong>
+        <small>本地工作空间 · 可信溯源</small>
+      </div>
+    </div>
+  </aside>
+  <main>
+    <header class="topbar">
+      <div class="topbar-left">
+        <button id="toggle-sidebar" class="icon-button" aria-controls="sidebar" aria-expanded="true" title="收起会话栏">
+          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        </button>
+        <div class="breadcrumb">
+          <span class="eyebrow">PaperAgent</span>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+          <h1 id="page-title">问答空间</h1>
+        </div>
+      </div>
+      <div class="topbar-right">
+        <span id="corpus-status" class="badge">正在检查论文库</span>
+        <button id="delete-session" class="delete-session" hidden>清空会话</button>
+      </div>
+    </header>
+    <div id="notice" class="notice" role="alert" hidden></div>
+    <section id="chat-view" class="chat-view">
+      <details id="session-metrics" class="session-metrics" hidden>
+        <summary id="session-metrics-summary">会话用量与上下文</summary>
+        <div id="session-metrics-content"></div>
+      </details>
+      <div id="conversation" class="conversation" aria-live="polite">
+        <div class="welcome">
+          <span class="welcome-kicker">MULTI-AGENT RESEARCH WORKBENCH</span>
+          <h2>读论文，也把问题问清楚。</h2>
+          <p>自动路由单篇精读与多智能体跨论文对比，每一句核心结论都锚定原文与页码。</p>
+          <div class="suggestions">
+            <button data-question="对比 Self-RAG 和 Toolformer 在外部检索或工具调用决策机制上的核心差异，并给出原文依据。">
+              <span class="suggestion-tag">多智能体跨论文对比</span>
+              <strong>对比 Self-RAG 与 Toolformer 决策机制</strong>
+              <span class="suggestion-sub">自动触发 5 步研究流水线 + 原子 NLI 审核 ↗</span>
+            </button>
+            <button data-question="Self-RAG 的核心贡献是什么？">
+              <span class="suggestion-tag">单篇深度精读</span>
+              <strong>Self-RAG 的核心贡献是什么？</strong>
+              <span class="suggestion-sub">精准定位原文段落并高亮 PDF 页码 ↗</span>
+            </button>
+            <button data-question="RAG 是什么？">
+              <span class="suggestion-tag">概念快速梳理</span>
+              <strong>RAG 是什么？</strong>
+              <span class="suggestion-sub">结合论文库解释基础概念与演进脉络 ↗</span>
+            </button>
+          </div>
+        </div>
+      </div>
+      <form id="composer" class="composer">
+        <label class="sr-only" for="question">输入问题</label>
+        <textarea id="question" rows="2" maxlength="12000" placeholder="输入问题或追问；跨论文对比会自动进入多智能体研究模式，也可用 /research 指定主题…" required></textarea>
+        <div class="composer-bottom">
+          <div class="composer-controls">
+            <label class="online-mode" title="开启后可以搜索 arXiv；要求下载并导入时才保存原文。">
+              <input id="online-enabled" type="checkbox" role="switch">
+              <span id="mode-label">本地模式</span>
+            </label>
+            <span class="mode-pill" aria-hidden="true">自动路由</span>
+          </div>
+          <div class="composer-actions">
+            <span id="composer-hint">Enter 发送 · Shift + Enter 换行</span>
+            <button id="send" class="primary send-button" type="submit" aria-label="发送问题" title="发送 (Enter)">
+              <svg class="send-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </form>
+    </section>
+    <section id="library-view" class="library-view" hidden>
+      <div class="library-intro">
+        <div>
+          <h2>论文知识库</h2>
+          <p>保留原始 PDF 与可溯源引用，支持自动解析 booktabs 学术表格与增量向量建库。</p>
+        </div>
+        <div class="library-intro-actions">
+          <button id="rebuild" class="secondary">更新检索索引</button>
+          <label class="primary import-cta" for="upload">＋ 导入论文</label>
+        </div>
+      </div>
+      <div class="library-toolbar">
+        <div class="library-toolbar-left">
+          <h3 id="library-heading" class="sr-only">全部文档</h3>
+          <div id="library-filters" class="library-filters" role="tablist" aria-label="按研究领域筛选"></div>
+        </div>
+        <label class="search-wrap">
+          <span class="sr-only">按标题搜索论文</span>
+          <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 19a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM21 21l-4.35-4.35"/></svg>
+          <input id="paper-search" type="search" placeholder="按标题、会议或年份搜索…">
+          <kbd class="kbd-hint">Ctrl+K</kbd>
+        </label>
+      </div>
+      <label id="dropzone" class="dropzone" for="upload">
+        <svg class="nav-icon accent-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></svg>
+        <strong>拖入或选择 PDF / Markdown / TXT 批量导入</strong>
+        <span>单文件最多 50 MB · 自动执行表格结构化提取与增量索引</span>
+        <input id="upload" type="file" accept=".pdf,.md,.txt" multiple>
+      </label>
+      <div id="import-jobs" aria-live="polite"></div>
+      <ol id="paper-list" class="paper-list"></ol>
+      <div id="compare-bar" class="compare-bar" hidden aria-live="polite">
+        <span id="compare-summary" class="compare-summary"></span>
+        <div class="compare-bar-actions">
+          <button id="clear-compare" class="secondary" type="button">清空选择</button>
+          <button id="launch-compare" class="primary" type="button">发起多智能体对比 →</button>
+        </div>
+      </div>
+    </section>
+    <section id="profile-view" class="profile-view" hidden>
+      <h2>长期记忆与档案</h2>
+      <p>这里保存你主动告诉 PaperAgent 的研究偏好与背景信息。同一工作空间的新会话也会自动延续它们。</p>
+      <div id="profile-fields"></div>
+      <div id="reading-controls">
+        <label class="hint-setting"><input type="checkbox" id="reading-hints" disabled>阅读时提示原文与当前研究问题的关联</label>
+        <p class="profile-help">填好问题后，阅读器会用已配置的模型检查正在看的原文。首次检查片段会使用 API 额度，重复阅读会复用结果。</p>
+      </div>
+      <p id="profile-status" role="status"></p>
+    </section>
+    <section id="eval-view" class="eval-view" hidden>
+      <div class="eval-header">
+        <div>
+          <h2>评测闭环与工程门禁看板</h2>
+          <p>所有指标实时读取自本地真实实验产物（<code>benchmarks/</code>）与 Prompt 注册表，严格区分云端 <code>qwen/qwen3.8-max</code> 与本地 <code>qwen3.5:4b</code> 基线。</p>
+        </div>
+        <button id="refresh-eval" class="secondary" type="button">刷新指标</button>
+      </div>
+      <div id="eval-dashboard-root" class="eval-dashboard-root" aria-live="polite"></div>
+    </section>
+  </main>
+  <aside id="reader" class="reader" hidden aria-label="论文阅读侧栏">
+    <header>
+      <div class="reader-head-title">
+        <svg class="nav-icon accent-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zM14 2v6h6"/></svg>
+        <div class="reader-title-wrap">
+          <span class="eyebrow">原始文档</span>
+          <h2 id="reader-title"></h2>
+        </div>
+      </div>
+      <div class="reader-head-actions">
+        <button id="expand-reader" class="secondary">放大阅读</button>
+        <button id="close-reader" class="secondary" aria-label="关闭原文">关闭 ×</button>
+      </div>
+    </header>
+    <div class="reader-tools">
+      <button id="ask-selection" class="secondary" disabled>划词提问</button>
+      <button id="annotate" class="secondary" disabled>划线批注</button>
+      <button id="toggle-notes" class="secondary" aria-expanded="false">本篇笔记</button>
+      <span id="reader-hint"></span>
+    </div>
+    <details id="research-link" hidden>
+      <summary>与当前研究问题的关联</summary>
+      <div id="research-link-body"></div>
+    </details>
+    <section id="notes-panel" hidden>
+      <button id="export-notes" class="secondary">导出 Markdown</button>
+      <ol id="note-list"></ol>
+    </section>
+    <div id="reader-content"></div>
+    <footer id="reader-footer"></footer>
+  </aside>
+  <dialog id="note-dialog">
+    <form id="note-form">
+      <h2>论文笔记</h2>
+      <p id="note-paper"></p>
+      <label id="anchor-label" hidden>选择这条结论的依据<select id="note-source"></select></label>
+      <blockquote id="note-quote"></blockquote>
+      <label id="claim-label">回答中的结论<textarea id="note-claim" rows="3" maxlength="12000"></textarea></label>
+      <label>我的批注<textarea id="note-comment" rows="3" maxlength="12000" placeholder="可留空，直接保存摘录"></textarea></label>
+      <p id="note-error" role="alert"></p>
+      <div class="dialog-actions"><button id="cancel-note" type="button" class="secondary">取消</button> <button id="save-note" class="primary">保存笔记</button></div>
+    </form>
+  </dialog>
+  </template>
+</body>
+</html>

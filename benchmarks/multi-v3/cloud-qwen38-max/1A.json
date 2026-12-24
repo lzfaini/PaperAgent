@@ -1,0 +1,223 @@
+{
+  "arm": "A",
+  "question": "比较 Self-RAG 和 Toolformer 的核心机制。它们如何利用外部信息？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "status": "ok",
+  "answer": "检索增强生成（RAG）是一种通过引入外部知识来补充语言模型参数化知识的技术。工具调用则允许语言模型通过应用程序接口访问计算器、搜索引擎等外部功能，以弥补其在算术或事实查询等方面的不足。\n\nSelf-RAG 是一个通过检索和自我反思来提升大型语言模型质量与事实性的框架[1]。该框架训练一个任意的语言模型，使其能够按需自适应地检索段落[1]。Self-RAG 的端到端训练使语言模型能够在需要时根据检索到的段落生成文本，并通过学习生成特殊标记来批评输出结果[1]。这些被称为“反思标记”的特殊标记用于指示是否需要检索，或者确认输出的相关性、支持度或完整性[1]。常见的 RAG 方法会不加区分地检索段落，而 Self-RAG 使用反思标记来决定检索的需求并自我评估生成质量[1]。这种机制旨在不牺牲语言模型原有创造性和多功能性的前提下增强其表现[1]。\n\nToolformer 是一个被训练为决定调用哪些 API、何时调用、传递什么参数以及如何将结果最佳地整合到未来标记预测中的模型[2]。该方法以自监督的方式进行，每个 API 仅需少量演示即可完成训练[2]。Toolformer 结合了多种工具，包括计算器、问答系统、搜索引擎、翻译系统和日历[2]。其核心机制是通过对采样的 API 调用进行微调，并根据这些调用是否能降低未来标记的困惑度来进行过滤[2]。Toolformer 显著提升了具有 6.7B 参数的 GPT-J 模型的零样本性能，使其在一系列不同的下游任务中甚至能超越大得多的 GPT-3 模型[2]。\n\n两者的核心差异在于利用外部信息的方式和决策机制。Self-RAG 专门针对文本段落的检索，利用生成的反思标记来自适应地决定是否检索以及评估检索内容和自身生成的质量[1]。Toolformer 则通过简单的 API 调用接入包括搜索引擎、计算器和翻译系统在内的多种异构外部工具[2]。在决策标准上，Self-RAG 依赖模型生成的特殊反思标记来控制检索与自我批评过程[1]。Toolformer 则是基于自监督学习，通过判断 API 调用是否能降低未来标记的困惑度来决定是否保留和使用该工具调用[2]。\n\n参考文献\n[1] Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection；ICLR 2024；2024-05；https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html\n[2] Toolformer: Language Models Can Teach Themselves to Use Tools；NeurIPS 2023；2023-12；https://proceedings.neurips.cc/paper_files/paper/2023/hash/d842425e4bf79ba039352da0f658a906-Abstract-Conference.html",
+  "action": "answer",
+  "references": [
+    {
+      "number": 1,
+      "paper_id": "selfrag",
+      "chunk_ids": [
+        "selfrag:0014:9e4625710596",
+        "selfrag:0001:7eb0c351270e"
+      ],
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+      "venue": "ICLR 2024",
+      "published": "2024-05"
+    },
+    {
+      "number": 2,
+      "paper_id": "toolformer",
+      "chunk_ids": [
+        "toolformer:0001:3c577cb0e159",
+        "toolformer:0048:509fbadbafdd"
+      ],
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/d842425e4bf79ba039352da0f658a906-Abstract-Conference.html",
+      "venue": "NeurIPS 2023",
+      "published": "2023-12"
+    }
+  ],
+  "citations": [
+    "selfrag:0014:9e4625710596",
+    "selfrag:0001:7eb0c351270e",
+    "toolformer:0001:3c577cb0e159",
+    "toolformer:0048:509fbadbafdd"
+  ],
+  "stages": [
+    [
+      "Guardrails",
+      "ok",
+      4995
+    ],
+    [
+      "NLU",
+      "ok",
+      6688
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      6292
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      5159
+    ],
+    [
+      "Reflect",
+      "ok",
+      15533
+    ],
+    [
+      "Generate",
+      "ok",
+      52007
+    ],
+    [
+      "Memory",
+      "ok",
+      2
+    ],
+    [
+      "Harness",
+      "ok",
+      0
+    ]
+  ],
+  "diagnostic": {
+    "tools": [
+      {
+        "tool": "search_papers",
+        "status": "ok",
+        "ids": [
+          "selfrag:0014:9e4625710596",
+          "selfrag:0015:d2112b71ebaa",
+          "selfrag:0001:7eb0c351270e",
+          "selfrag:0049:a88bf32e470e",
+          "selfrag:0004:6b66557d0f52"
+        ]
+      },
+      {
+        "tool": "search_papers",
+        "status": "ok",
+        "ids": [
+          "toolformer:0048:509fbadbafdd",
+          "toolformer:0008:59239e576457",
+          "toolformer:0001:3c577cb0e159",
+          "memorysurvey:0072:8678b7c7d844",
+          "toolformer:0038:846e3df5c958"
+        ]
+      }
+    ],
+    "reflect": [
+      {
+        "status": "ok",
+        "action": "answer",
+        "source": "evidence_loop",
+        "reason": "The retrieved chunks from both papers explicitly describe their core mechanisms and how they utilize external information. Self-RAG uses reflection tokens for on-demand retrieval and self-critique to ",
+        "evidence_ids": [
+          "selfrag:0014:9e4625710596",
+          "selfrag:0001:7eb0c351270e",
+          "toolformer:0001:3c577cb0e159",
+          "toolformer:0048:509fbadbafdd"
+        ],
+        "isolated_decision": false,
+        "stop_reason": "supported",
+        "suppressed": 0,
+        "prefetch": false,
+        "available_count": 10
+      }
+    ]
+  },
+  "seconds": 90.694,
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 14470,
+    "output_tokens": 3281,
+    "total_tokens": 17751,
+    "peak_input_tokens": 3858,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 592,
+        "output_tokens": 113,
+        "estimated_input_tokens": 771,
+        "status": "completed",
+        "started_at": "2026-12-17T08:27:39.507938+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:27:44.502537+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1552,
+        "output_tokens": 178,
+        "estimated_input_tokens": 2028,
+        "status": "completed",
+        "started_at": "2026-12-17T08:27:44.503739+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:27:51.191062+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1145,
+        "output_tokens": 85,
+        "estimated_input_tokens": 1028,
+        "status": "completed",
+        "started_at": "2026-12-17T08:27:51.191659+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:27:55.090674+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 2525,
+        "output_tokens": 89,
+        "estimated_input_tokens": 2649,
+        "status": "completed",
+        "started_at": "2026-12-17T08:28:01.383938+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1024,
+        "ended_at": "2026-12-17T08:28:03.604847+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 3858,
+        "output_tokens": 840,
+        "estimated_input_tokens": 4135,
+        "status": "completed",
+        "started_at": "2026-12-17T08:28:08.764942+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 2304,
+        "ended_at": "2026-12-17T08:28:19.972435+00:00"
+      },
+      {
+        "stage": "Generate",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1652,
+        "output_tokens": 765,
+        "estimated_input_tokens": 2128,
+        "status": "completed",
+        "started_at": "2026-12-17T08:28:19.976055+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:28:44.976892+00:00"
+      },
+      {
+        "stage": "Grounding",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 3146,
+        "output_tokens": 1211,
+        "estimated_input_tokens": 3520,
+        "status": "completed",
+        "started_at": "2026-12-17T08:28:44.978383+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:14.985822+00:00"
+      }
+    ]
+  }
+}

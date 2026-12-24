@@ -1,0 +1,250 @@
+{
+  "question": "比较 agentboard 和 promptbench 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "agentboard",
+      "cid": "agentboard:0001:24b8f190aea8",
+      "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+    },
+    {
+      "pid": "promptbench",
+      "cid": "promptbench:0001:90ca663e5f74",
+      "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+    }
+  ],
+  "serial": {
+    "result": [
+      {
+        "pid": "agentboard",
+        "cid": "agentboard:0001:24b8f190aea8",
+        "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents",
+        "finding": "AGENTBOARD 是一个开创性的综合基准测试和开源评估框架，专门用于对大型语言模型代理进行分析性评估。",
+        "ms": 936
+      },
+      null
+    ],
+    "seconds": 1.885,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 312,
+      "output_tokens": 102,
+      "total_tokens": 414,
+      "peak_input_tokens": 159,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 153,
+          "output_tokens": 48,
+          "estimated_input_tokens": 74
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 159,
+          "output_tokens": 54,
+          "estimated_input_tokens": 73
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "agentboard",
+        "cid": "agentboard:0001:24b8f190aea8",
+        "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents",
+        "finding": "AGENTBOARD 是一个开创性的综合基准测试和开源评估框架，专门用于对大型语言模型代理进行分析性评估。",
+        "ms": 1979
+      },
+      null
+    ],
+    "seconds": 1.9799,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 312,
+      "output_tokens": 102,
+      "total_tokens": 414,
+      "peak_input_tokens": 159,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 159,
+          "output_tokens": 54,
+          "estimated_input_tokens": 73
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 153,
+          "output_tokens": 48,
+          "estimated_input_tokens": 74
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "",
+    "seconds": 0.0,
+    "usage": {
+      "call_count": 0,
+      "reported_calls": 0,
+      "failed_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "peak_input_tokens": 0,
+      "peak_input_estimated": false,
+      "calls": []
+    }
+  },
+  "direct": {
+    "result": "AgentBoard 提出面向分析评估的开源框架，而 PromptBench 提供可轻松扩展的统一库。",
+    "seconds": 0.6924,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 227,
+      "output_tokens": 34,
+      "total_tokens": 261,
+      "peak_input_tokens": 227,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 227,
+          "output_tokens": 34,
+          "estimated_input_tokens": 140
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "",
+          "quotes": [
+            {
+              "citation": "[agentboard/agentboard:0001:24b8f190aea8]",
+              "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+            },
+            {
+              "citation": "[promptbench/promptbench:0001:90ca663e5f74]",
+              "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+            }
+          ],
+          "errors": [
+            "invalid_text"
+          ],
+          "supported": false,
+          "reason": "引文仅提及项目介绍与框架组成，未包含具体子句、限定条件、归属或比较关系的明文依据。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 1.0369,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 211,
+      "output_tokens": 50,
+      "total_tokens": 261,
+      "peak_input_tokens": 211,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 211,
+          "output_tokens": 50,
+          "estimated_input_tokens": 120
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 1062,
+    "output_tokens": 288,
+    "total_tokens": 1350,
+    "peak_input_tokens": 227,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 153,
+        "output_tokens": 48,
+        "estimated_input_tokens": 74
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 159,
+        "output_tokens": 54,
+        "estimated_input_tokens": 73
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 159,
+        "output_tokens": 54,
+        "estimated_input_tokens": 73
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 153,
+        "output_tokens": 48,
+        "estimated_input_tokens": 74
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 227,
+        "output_tokens": 34,
+        "estimated_input_tokens": 140
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 211,
+        "output_tokens": 50,
+        "estimated_input_tokens": 120
+      }
+    ]
+  }
+}

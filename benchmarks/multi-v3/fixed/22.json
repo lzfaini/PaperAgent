@@ -1,0 +1,250 @@
+{
+  "question": "比较 agentbench 和 promptbench 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "agentbench",
+      "cid": "agentbench:0014:c532eac8626b",
+      "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types"
+    },
+    {
+      "pid": "promptbench",
+      "cid": "promptbench:0001:90ca663e5f74",
+      "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+    }
+  ],
+  "serial": {
+    "result": [
+      {
+        "pid": "agentbench",
+        "cid": "agentbench:0014:c532eac8626b",
+        "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types",
+        "finding": "AGENTBENCH 通过引入将大语言模型评估为智能体的概念，并定义包含三种类型的八个不同环境来标准化其评估。",
+        "ms": 813
+      },
+      null
+    ],
+    "seconds": 1.6489,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 324,
+      "output_tokens": 91,
+      "total_tokens": 415,
+      "peak_input_tokens": 165,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 165,
+          "output_tokens": 46,
+          "estimated_input_tokens": 81
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 159,
+          "output_tokens": 45,
+          "estimated_input_tokens": 73
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "agentbench",
+        "cid": "agentbench:0014:c532eac8626b",
+        "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types",
+        "finding": "AGENTBENCH 通过引入将大语言模型评估为智能体的概念，并定义包含三种类型的八个不同环境来标准化其评估。",
+        "ms": 1606
+      },
+      null
+    ],
+    "seconds": 1.6066,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 324,
+      "output_tokens": 91,
+      "total_tokens": 415,
+      "peak_input_tokens": 165,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 159,
+          "output_tokens": 45,
+          "estimated_input_tokens": 73
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 165,
+          "output_tokens": 46,
+          "estimated_input_tokens": 81
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "",
+    "seconds": 0.0,
+    "usage": {
+      "call_count": 0,
+      "reported_calls": 0,
+      "failed_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "peak_input_tokens": 0,
+      "peak_input_estimated": false,
+      "calls": []
+    }
+  },
+  "direct": {
+    "result": "AgentBench 提出将大模型作为智能体评估的概念并定义八类环境，而 PromptBench 则构建了一个可由研究者轻松使用和扩展的统一评估库。",
+    "seconds": 0.849,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 239,
+      "output_tokens": 47,
+      "total_tokens": 286,
+      "peak_input_tokens": 239,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 239,
+          "output_tokens": 47,
+          "estimated_input_tokens": 146
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "",
+          "quotes": [
+            {
+              "citation": "[agentbench/agentbench:0014:c532eac8626b]",
+              "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types"
+            },
+            {
+              "citation": "[promptbench/promptbench:0001:90ca663e5f74]",
+              "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+            }
+          ],
+          "errors": [
+            "invalid_text"
+          ],
+          "supported": false,
+          "reason": "引文仅提及 AGENTBENCH 和 PromptBench 的定义与构成，未包含任何具体数值、限定条件或比较关系。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 1.1858,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 223,
+      "output_tokens": 54,
+      "total_tokens": 277,
+      "peak_input_tokens": 223,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 223,
+          "output_tokens": 54,
+          "estimated_input_tokens": 127
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 1110,
+    "output_tokens": 283,
+    "total_tokens": 1393,
+    "peak_input_tokens": 239,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 165,
+        "output_tokens": 46,
+        "estimated_input_tokens": 81
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 159,
+        "output_tokens": 45,
+        "estimated_input_tokens": 73
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 159,
+        "output_tokens": 45,
+        "estimated_input_tokens": 73
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 165,
+        "output_tokens": 46,
+        "estimated_input_tokens": 81
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 239,
+        "output_tokens": 47,
+        "estimated_input_tokens": 146
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 223,
+        "output_tokens": 54,
+        "estimated_input_tokens": 127
+      }
+    ]
+  }
+}

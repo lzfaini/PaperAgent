@@ -1,0 +1,140 @@
+{
+  "rows": {
+    "1A": {
+      "linked": 2,
+      "markers": 2,
+      "papers": 2,
+      "exact": 2,
+      "dual": true,
+      "tokens": 17751,
+      "calls": 7,
+      "seconds": 90.694
+    },
+    "1B": {
+      "linked": 2,
+      "markers": 2,
+      "papers": 2,
+      "exact": 1,
+      "dual": true,
+      "tokens": 6130,
+      "calls": 6,
+      "seconds": 16.427
+    },
+    "2A": {
+      "linked": 2,
+      "markers": 2,
+      "papers": 2,
+      "exact": 1,
+      "dual": true,
+      "tokens": 25927,
+      "calls": 9,
+      "seconds": 90.757
+    },
+    "2B": {
+      "linked": 2,
+      "markers": 2,
+      "papers": 2,
+      "exact": 1,
+      "dual": true,
+      "tokens": 7022,
+      "calls": 8,
+      "seconds": 20.747
+    },
+    "3A": {
+      "linked": 0,
+      "markers": 0,
+      "papers": 0,
+      "exact": 0,
+      "dual": false,
+      "tokens": 4403,
+      "calls": 3,
+      "seconds": 16.825
+    },
+    "3B": {
+      "linked": 2,
+      "markers": 2,
+      "papers": 2,
+      "exact": 1,
+      "dual": true,
+      "tokens": 7133,
+      "calls": 8,
+      "seconds": 20.069
+    },
+    "4A": {
+      "linked": 0,
+      "markers": 0,
+      "papers": 0,
+      "exact": 0,
+      "dual": false,
+      "tokens": 33968,
+      "calls": 11,
+      "seconds": 178.218
+    },
+    "4B": {
+      "linked": 2,
+      "markers": 2,
+      "papers": 2,
+      "exact": 1,
+      "dual": true,
+      "tokens": 7459,
+      "calls": 8,
+      "seconds": 21.73
+    }
+  },
+  "paired_dual": [
+    "1",
+    "2"
+  ],
+  "A": {
+    "n": 4,
+    "dual": 2,
+    "papers": 4,
+    "linked": 4,
+    "markers": 4,
+    "exact": 3,
+    "avg_tokens": 20512.25,
+    "avg_calls": 7.5,
+    "avg_seconds": 94.12349999999999,
+    "p50": 90.72550000000001,
+    "p95": 178.218,
+    "paired": {
+      "n": 2,
+      "dual": 2,
+      "papers": 4,
+      "linked": 4,
+      "markers": 4,
+      "exact": 3,
+      "avg_tokens": 21839,
+      "avg_calls": 8,
+      "avg_seconds": 90.72550000000001,
+      "p50": 90.72550000000001,
+      "p95": 90.757
+    }
+  },
+  "B": {
+    "n": 4,
+    "dual": 4,
+    "papers": 8,
+    "linked": 8,
+    "markers": 8,
+    "exact": 4,
+    "avg_tokens": 6936,
+    "avg_calls": 7.5,
+    "avg_seconds": 19.74325,
+    "p50": 20.408,
+    "p95": 21.73,
+    "paired": {
+      "n": 2,
+      "dual": 2,
+      "papers": 4,
+      "linked": 4,
+      "markers": 4,
+      "exact": 2,
+      "avg_tokens": 6576,
+      "avg_calls": 7,
+      "avg_seconds": 18.587,
+      "p50": 18.587,
+      "p95": 20.747
+    }
+  }
+}

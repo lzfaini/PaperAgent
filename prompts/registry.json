@@ -1,0 +1,137 @@
+{
+  "schema_version": 1,
+  "policy": "Any modification to a registered prompt text requires bumping its version, updating prompts/registry.json, logging rationale in prompts/CHANGELOG.md, and passing its eval_suite + CI gate.",
+  "count": 13,
+  "prompts": {
+    "multi.planner": {
+      "id": "multi.planner",
+      "version": "v3.0",
+      "pipeline": "multi_agent",
+      "owner_stage": "Planner",
+      "eval_suite": "eval/scale_80.py",
+      "purpose": "从候选论文目录中规划 2-4 篇目标论文及简短英文检索词",
+      "sha256": "58f33c357d844c65b57e70f33efc42b4ec27634dc0fc2aa177995ffbe80c1980",
+      "short_hash": "58f33c35"
+    },
+    "multi.reading.legacy_single": {
+      "id": "multi.reading.legacy_single",
+      "version": "v3.0",
+      "pipeline": "multi_agent",
+      "owner_stage": "Reading",
+      "eval_suite": "eval/reader_scope.py",
+      "purpose": "单段旧版阅读任务模板（消融基线保留）",
+      "sha256": "fc188cf9a7ef8748b9c3965edbeaaff08209c5fafb1be5913bb371d21026b54b",
+      "short_hash": "fc188cf9"
+    },
+    "multi.reading.scoped_single": {
+      "id": "multi.reading.scoped_single",
+      "version": "v3.1",
+      "pipeline": "multi_agent",
+      "owner_stage": "Reading",
+      "eval_suite": "eval/reader_scope.py",
+      "purpose": "单篇范围约束阅读提示词（消除跨论文泛化与误拒）",
+      "sha256": "81f978864a0220b31792fd8509168eb680a0967bab12f9aa9d4bd72d85672296",
+      "short_hash": "81f97886"
+    },
+    "multi.reading.scoped_multi_passage": {
+      "id": "multi.reading.scoped_multi_passage",
+      "version": "v3.2",
+      "pipeline": "multi_agent",
+      "owner_stage": "Reading",
+      "eval_suite": "eval/multi_passage_ab.py",
+      "purpose": "Top-2 互补段落四槽位顺序定位提示词（方法段 + 实验/局限互补段）",
+      "sha256": "dd5f64d2ab7cf255f7f7a0eee646ff6e1638e958471b4a02aada03291ae4bec5",
+      "short_hash": "dd5f64d2"
+    },
+    "multi.reading.legacy_multi_passage": {
+      "id": "multi.reading.legacy_multi_passage",
+      "version": "v3.2",
+      "pipeline": "multi_agent",
+      "owner_stage": "Reading",
+      "eval_suite": "eval/multi_passage_ab.py",
+      "purpose": "非范围限定模式下的双段互补阅读提示词（消融对照）",
+      "sha256": "580eb0065efed6fab3e51484ce6a93cfed0c7df3c21d85ad7ab75345eed6c79f",
+      "short_hash": "580eb006"
+    },
+    "multi.comparison": {
+      "id": "multi.comparison",
+      "version": "v3.1",
+      "pipeline": "multi_agent",
+      "owner_stage": "Comparison",
+      "eval_suite": "eval/multi_ablation.py",
+      "purpose": "点名对比多篇论文的具体方法、贡献或适用条件差异，防止伪共性泛化",
+      "sha256": "ac03d8c257f889528637d8ca58707dbcabe4155ad287fb607a1de7cbce376c48",
+      "short_hash": "ac03d8c2"
+    },
+    "multi.writer.summary": {
+      "id": "multi.writer.summary",
+      "version": "v3.2",
+      "pipeline": "multi_agent",
+      "owner_stage": "Writer",
+      "eval_suite": "eval/v32_cloud_verify.py",
+      "purpose": "撰写不超过 100 字的非外推研究报告摘要",
+      "sha256": "ed4848a5243f53649780512fe07edbefce8b57566adda629e068b17c688dbda2",
+      "short_hash": "ed4848a5"
+    },
+    "multi.writer.revise": {
+      "id": "multi.writer.revise",
+      "version": "v3.2",
+      "pipeline": "multi_agent",
+      "owner_stage": "Writer",
+      "eval_suite": "eval/multi_ablation.py",
+      "purpose": "首轮审核不通过时，仅压缩已通过的观点为 80 字以内修订摘要",
+      "sha256": "c6ef86f4f5258d5cea3e1d0e10f5878d02370c51d1eed1a21c382e388e17ef8f",
+      "short_hash": "c6ef86f4"
+    },
+    "multi.reviewer": {
+      "id": "multi.reviewer",
+      "version": "v3.1",
+      "pipeline": "multi_agent",
+      "owner_stage": "Reviewer",
+      "eval_suite": "eval/multi_ablation.py",
+      "purpose": "逐条核对结论与引文，先说明依据或缺口再给出布尔判定",
+      "sha256": "c2232c246b6b1edc53524b42534aa8164e0ecd73fba6cab5b8f3a45363a25c57",
+      "short_hash": "c2232c24"
+    },
+    "single.evidence_loop.system": {
+      "id": "single.evidence_loop.system",
+      "version": "v3.2",
+      "pipeline": "single_agent",
+      "owner_stage": "Reflect",
+      "eval_suite": "eval/reflect_replay.py",
+      "purpose": "单智能体只读取证工具循环系统提示词（4 次预算 + 追问优先 retrieve_chunk）",
+      "sha256": "48d6b1ba26bb7c88e7438c1e15e8d5a99f31c113c35c12a57ac3d3d8928da08a",
+      "short_hash": "48d6b1ba"
+    },
+    "single.evidence_loop.final_isolated": {
+      "id": "single.evidence_loop.final_isolated",
+      "version": "v3.2",
+      "pipeline": "single_agent",
+      "owner_stage": "Reflect",
+      "eval_suite": "eval/reflect_replay.py",
+      "purpose": "预算耗尽后的上下文隔离终判提示词（消除工具调用惯性崩溃）",
+      "sha256": "b16de8bab23d200811815775d95167ef11ec1c8519eef132a40df62be63d4402",
+      "short_hash": "b16de8ba"
+    },
+    "single.generate.grounded": {
+      "id": "single.generate.grounded",
+      "version": "v3.2",
+      "pipeline": "single_agent",
+      "owner_stage": "Generate",
+      "eval_suite": "eval/v32_cloud_verify.py",
+      "purpose": "单智能体可信生成主指令（逐段自包含引用 + 溯源追问约束）",
+      "sha256": "da21051a0f44528cedc15b7a41c87515b9a2f9a06349222dce796c80c55cf08e",
+      "short_hash": "da21051a"
+    },
+    "single.grounding.audit": {
+      "id": "single.grounding.audit",
+      "version": "v3.2",
+      "pipeline": "single_agent",
+      "owner_stage": "Grounding",
+      "eval_suite": "eval/v32_cloud_verify.py",
+      "purpose": "单智能体生成后原子化逐句证据审查提示词（含 strict quotes 强制摘录约束）",
+      "sha256": "4254c91ab2a5df26a7bd005fbcd6e43826aab84ab539520b2e9d0e35398f7309",
+      "short_hash": "4254c91a"
+    }
+  }
+}

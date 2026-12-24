@@ -1,0 +1,1 @@
+{"query": "Self-RAG 如何训练生成器模型以产生反思标记？", "text": "The Self-RAG generator is trained via reinforcement learning from human feedback to produce high-quality reflection tokens for iterative retrieval-augmented generation tasks.", "ms": 550.4455000045709}

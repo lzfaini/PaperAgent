@@ -1,0 +1,1 @@
+{"query": "SWE-bench 如何通过执行式过滤筛选任务实例？", "text": "SWE-bench employs execution-based filtering to validate task instances by verifying code correctness via automated test suites within the Python environment.", "ms": 506.7553999979282}

@@ -1,0 +1,16 @@
+{
+  "paper_count": 80,
+  "pdf_total": 80,
+  "updated_papers": 78,
+  "papers_with_tables": 78,
+  "total_table_blocks_extracted": 771,
+  "extract_seconds": 509.77,
+  "rebuild_seconds": 1127.66,
+  "total_chunks_after": 6288,
+  "table_chunks_after": 629,
+  "reused_vectors": 3365,
+  "encoded_vectors": 2923,
+  "vector_reuse_pct": 53.5,
+  "rebuild_message": "索引更新完成，现可检索 80 篇文档（复用 3365 段向量，新编码 2923 段）。",
+  "errors": []
+}

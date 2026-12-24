@@ -1,0 +1,1 @@
+{"query": "Toolformer 如何筛选出真正有用的 API 调用？", "text": "Toolformer employs a two-stage process: first, it filters candidate APIs via semantic matching; second, it validates selected calls through execution feedback loops to ensure utility.", "ms": 430.3805000090506}

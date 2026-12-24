@@ -1,0 +1,108 @@
+{
+  "fixture": "mock generator and judge, real local NLI",
+  "calls": [
+    "Generate",
+    "Grounding",
+    "Generate",
+    "Grounding"
+  ],
+  "audit": {
+    "action": "answer",
+    "claims": [
+      {
+        "id": 1,
+        "text": "准确率从70%提升至80% [p/0]。",
+        "kind": "paper",
+        "supported": true,
+        "reason": "",
+        "quote_errors": [],
+        "quotes": [
+          {
+            "citation": "[p/0]",
+            "quote": "Accuracy increased from 70% to 80%."
+          }
+        ],
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.9788908362388611,
+            "neutral": 0.008984314277768135,
+            "contradiction": 0.012124881148338318
+          }
+        }
+      },
+      {
+        "id": 2,
+        "text": "该模型不检索外部文档 [p/1]。",
+        "kind": "paper",
+        "supported": true,
+        "reason": "",
+        "quote_errors": [],
+        "quotes": [
+          {
+            "citation": "[p/1]",
+            "quote": "The model does not retrieve any external documents."
+          }
+        ],
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.979873538017273,
+            "neutral": 0.014176242053508759,
+            "contradiction": 0.005950157530605793
+          }
+        }
+      }
+    ],
+    "all_claims_covered": true,
+    "nli": {
+      "mode": "guard",
+      "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+      "threshold": 0.85,
+      "checked": 2,
+      "blocked": 0,
+      "ms": 13
+    },
+    "valid": true,
+    "errors": [],
+    "failure_type": null,
+    "parse_attempts": 1,
+    "method": "atomic_quote_audit",
+    "split_sentences": 0,
+    "review_issues": [],
+    "units": 2,
+    "verified_units": 2,
+    "initial_errors": [
+      "claim 2 is not supported: NLI contradiction: check the claim against its exact quote"
+    ],
+    "initial_plan": [
+      {
+        "id": 1,
+        "text": "准确率从70%提升至80% [p/0]",
+        "operation": "keep",
+        "citations": [
+          "[p/0]"
+        ]
+      },
+      {
+        "id": 2,
+        "text": "该模型会检索外部文档 [p/1]。",
+        "operation": "repair or remove",
+        "citations": [
+          "[p/1]"
+        ]
+      }
+    ],
+    "initial_nli": {
+      "mode": "guard",
+      "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+      "threshold": 0.85,
+      "checked": 2,
+      "blocked": 1,
+      "ms": 6416
+    }
+  },
+  "answer": "准确率从70%提升至80% [p/0]。该模型不检索外部文档 [p/1]。"
+}

@@ -1,0 +1,238 @@
+{
+  "question": "比较 agentbench 和 osworld 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "agentbench",
+      "cid": "agentbench:0014:c532eac8626b",
+      "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types"
+    },
+    {
+      "pid": "osworld",
+      "cid": "osworld:0001:93ce98448797",
+      "quote": "We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation"
+    }
+  ],
+  "direct": {
+    "result": "AgentBench 提出将大模型作为智能体评估的概念并定义八类环境，而 OSWorld 则是首个支持多模态智能体的可扩展真实计算机环境。",
+    "seconds": 0.7953,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 242,
+      "output_tokens": 48,
+      "total_tokens": 290,
+      "peak_input_tokens": 242,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 242,
+          "output_tokens": 48,
+          "estimated_input_tokens": 150
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      null,
+      null
+    ],
+    "seconds": 1.6805,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 328,
+      "output_tokens": 76,
+      "total_tokens": 404,
+      "peak_input_tokens": 166,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 166,
+          "output_tokens": 38,
+          "estimated_input_tokens": 80
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 162,
+          "output_tokens": 38,
+          "estimated_input_tokens": 77
+        }
+      ]
+    }
+  },
+  "serial": {
+    "result": [
+      null,
+      null
+    ],
+    "seconds": 1.5703,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 328,
+      "output_tokens": 76,
+      "total_tokens": 404,
+      "peak_input_tokens": 166,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 166,
+          "output_tokens": 38,
+          "estimated_input_tokens": 80
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 162,
+          "output_tokens": 38,
+          "estimated_input_tokens": 77
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "",
+    "seconds": 0.0,
+    "usage": {
+      "call_count": 0,
+      "reported_calls": 0,
+      "failed_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "peak_input_tokens": 0,
+      "peak_input_estimated": false,
+      "calls": []
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "",
+          "quotes": [
+            {
+              "citation": "[agentbench/agentbench:0014:c532eac8626b]",
+              "quote": "We introduce the concept of evaluating LLMs as agents and present AGENTBENCH, a comprehensive benchmark to standardize the evaluation. It defines eight distinct environments of 3 types"
+            },
+            {
+              "citation": "[osworld/osworld:0001:93ce98448797]",
+              "quote": "We introduce OSWORLD, the first-of-its-kind scalable real computer environment for multimodal agents, supporting task setup, interactive learning, and execution-based evaluation"
+            }
+          ],
+          "errors": [
+            "invalid_text"
+          ],
+          "supported": false,
+          "reason": "引文仅提及 AGENTBENCH 定义八种环境，未说明具体类型；OSWORLD 仅称其为“首个可扩展环境”，未明确其是否属于前述八种类型或存在何种比较关系。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 1.3135,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 224,
+      "output_tokens": 70,
+      "total_tokens": 294,
+      "peak_input_tokens": 224,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 224,
+          "output_tokens": 70,
+          "estimated_input_tokens": 131
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 1122,
+    "output_tokens": 270,
+    "total_tokens": 1392,
+    "peak_input_tokens": 242,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 242,
+        "output_tokens": 48,
+        "estimated_input_tokens": 150
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 166,
+        "output_tokens": 38,
+        "estimated_input_tokens": 80
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 162,
+        "output_tokens": 38,
+        "estimated_input_tokens": 77
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 166,
+        "output_tokens": 38,
+        "estimated_input_tokens": 80
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 162,
+        "output_tokens": 38,
+        "estimated_input_tokens": 77
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 224,
+        "output_tokens": 70,
+        "estimated_input_tokens": 131
+      }
+    ]
+  }
+}

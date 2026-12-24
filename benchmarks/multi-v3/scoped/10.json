@@ -1,0 +1,147 @@
+{
+  "question": "比较 webarena 和 workarena 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "webarena",
+      "cid": "webarena:0001:20ce943e80ca",
+      "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+    },
+    {
+      "pid": "workarena",
+      "cid": "workarena:0007:163e97accf6b",
+      "quote": "WorkArena: A realistic benchmark of enterprise-related tasks for web agents comprising 19,912 unique task instances"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "webarena",
+        "cid": "webarena:0001:20ce943e80ca",
+        "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web",
+        "finding": "本文构建了一个高度真实且可复现的语言引导智能体环境，专注于让智能体在网络上执行任务。",
+        "ms": 2634
+      },
+      {
+        "pid": "workarena",
+        "cid": "workarena:0007:163e97accf6b",
+        "quote": "WorkArena: A realistic benchmark of enterprise-related tasks for web agents comprising 19,912 unique task instances",
+        "finding": "WorkArena 的核心贡献是构建了一个包含 19,912 个独特任务实例的企业相关任务现实基准，用于评估 Web 代理。",
+        "ms": 1162
+      }
+    ],
+    "seconds": 2.6349,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 319,
+      "output_tokens": 101,
+      "total_tokens": 420,
+      "peak_input_tokens": 164,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 155,
+          "output_tokens": 55,
+          "estimated_input_tokens": 68
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 164,
+          "output_tokens": 46,
+          "estimated_input_tokens": 81
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "WebArena 构建了高度真实且可复现的语言引导智能体环境以执行网络任务；WorkArena 则提供了包含近两万企业相关任务实例的基准。",
+    "seconds": 0.8934,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 293,
+      "output_tokens": 46,
+      "total_tokens": 339,
+      "peak_input_tokens": 293,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 293,
+          "output_tokens": 46,
+          "estimated_input_tokens": 222
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "WebArena 构建了高度真实且可复现的语言引导智能体环境以执行网络任务；WorkArena 则提供了包含近两万企业相关任务实例的基准。",
+          "quotes": [
+            {
+              "citation": "[webarena/webarena:0001:20ce943e80ca]",
+              "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+            },
+            {
+              "citation": "[workarena/workarena:0007:163e97accf6b]",
+              "quote": "WorkArena: A realistic benchmark of enterprise-related tasks for web agents comprising 19,912 unique task instances"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "WebArena 的“高度真实且可复现”及 WorkArena 的“近两万实例”均有原文直接支持。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.18071416020393372,
+              "neutral": 0.809739887714386,
+              "contradiction": 0.00954600889235735
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 37
+      }
+    },
+    "seconds": 1.1896,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 247,
+      "output_tokens": 52,
+      "total_tokens": 299,
+      "peak_input_tokens": 247,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 247,
+          "output_tokens": 52,
+          "estimated_input_tokens": 167
+        }
+      ]
+    }
+  }
+}

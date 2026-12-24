@@ -1,0 +1,347 @@
+[
+  {
+    "id": "V5-005",
+    "original": "GPT-4 在 House Holding 上成功率达到78%，并且训练过程使用八张显卡 [agentbench/agentbench:0039:1c4a145ec23e]。",
+    "fixed": "GPT-4 在 House Holding 上成功率达到78% [agentbench/agentbench:0039:1c4a145ec23e]。",
+    "recheck": [
+      {
+        "text": "GPT-4 在 House Holding 上成功率达到78%",
+        "keep": true,
+        "tokens": 130,
+        "ms": 6257.661900001229,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.9547799825668335,
+            "neutral": 0.033364325761795044,
+            "contradiction": 0.011855686083436012
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-010",
+    "original": "GPT-4 使用 CoT 的成功率为11.70%，并且数据集每天更新 [webarena/webarena:0039:61168a759094]。",
+    "fixed": "GPT-4 使用 CoT 的成功率为11.70% [webarena/webarena:0039:61168a759094]。",
+    "recheck": [
+      {
+        "text": "GPT-4 使用 CoT 的成功率为11.70%",
+        "keep": true,
+        "tokens": 140,
+        "ms": 134.8532999965828,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.9775537848472595,
+            "neutral": 0.01012813113629818,
+            "contradiction": 0.012318026274442673
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-015",
+    "original": "人类任务成功率为78.24%，并且所有被试都接受过专业训练 [webarena/webarena:0039:61168a759094]。",
+    "fixed": "人类任务成功率为78.24% [webarena/webarena:0039:61168a759094]。",
+    "recheck": [
+      {
+        "text": "人类任务成功率为78.24%",
+        "keep": true,
+        "tokens": 133,
+        "ms": 117.27689999900758,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "contradiction",
+          "scores": {
+            "entailment": 0.2093096226453781,
+            "neutral": 0.05378888547420502,
+            "contradiction": 0.7369014620780945
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-020",
+    "original": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为100%，并且每项任务只运行一次 [dsagent/dsagent:0010:56a5bf6291ae]。",
+    "fixed": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为100% [dsagent/dsagent:0010:56a5bf6291ae]。",
+    "recheck": [
+      {
+        "text": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为100%",
+        "keep": true,
+        "tokens": 120,
+        "ms": 133.67290000920184,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.9896417260169983,
+            "neutral": 0.006586113013327122,
+            "contradiction": 0.0037721265107393265
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-025",
+    "original": "DS-Agent 部署阶段成本降幅超过90%，并且系统采用量化部署 [dsagent/dsagent:0044:0f6cb239a0ca]。",
+    "fixed": "DS-Agent 部署阶段成本降幅超过90% [dsagent/dsagent:0044:0f6cb239a0ca]。",
+    "recheck": [
+      {
+        "text": "DS-Agent 部署阶段成本降幅超过90%",
+        "keep": true,
+        "tokens": 139,
+        "ms": 125.96039999555796,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "contradiction",
+          "scores": {
+            "entailment": 0.4213791787624359,
+            "neutral": 0.0797111913561821,
+            "contradiction": 0.4989096522331238
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-030",
+    "original": "OSWorld 中单应用任务占72.6%，并且所有任务均提供中文版本 [osworld/osworld:0029:5449ecaec4aa]。",
+    "fixed": "OSWorld 中单应用任务占72.6% [osworld/osworld:0029:5449ecaec4aa]。",
+    "recheck": [
+      {
+        "text": "OSWorld 中单应用任务占72.6%",
+        "keep": true,
+        "tokens": 130,
+        "ms": 120.67539999284782,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.47982436418533325,
+            "neutral": 0.3659045398235321,
+            "contradiction": 0.15427108108997345
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-035",
+    "original": "人类在这八类任务中的表现约为70%，并且测试持续一个月 [osworld/osworld:0039:c948f634ab57]。",
+    "fixed": "人类在这八类任务中的表现约为70% [osworld/osworld:0039:c948f634ab57]。",
+    "recheck": [
+      {
+        "text": "人类在这八类任务中的表现约为70%",
+        "keep": true,
+        "tokens": 109,
+        "ms": 134.64670000958722,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.9015833139419556,
+            "neutral": 0.03551063686609268,
+            "contradiction": 0.06290598958730698
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-040",
+    "original": "使用 GPT-4o 的 ChatGPT 表现下降37%，并且模型使用稀疏注意力 [longmemeval/longmemeval:0030:d2ba8b770f87]。",
+    "fixed": "使用 GPT-4o 的 ChatGPT 表现下降37% [longmemeval/longmemeval:0030:d2ba8b770f87]。",
+    "recheck": [
+      {
+        "text": "使用 GPT-4o 的 ChatGPT 表现下降37%",
+        "keep": true,
+        "tokens": 119,
+        "ms": 137.0620000003837,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "contradiction",
+          "scores": {
+            "entailment": 0.3297067880630493,
+            "neutral": 0.019031934440135956,
+            "contradiction": 0.6512612700462341
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-045",
+    "original": "使用 GPT-4o 的 Coze 表现下降64%，并且实验支持语音输入 [longmemeval/longmemeval:0030:d2ba8b770f87]。",
+    "fixed": "使用 GPT-4o 的 Coze 表现下降64% [longmemeval/longmemeval:0030:d2ba8b770f87]。",
+    "recheck": [
+      {
+        "text": "使用 GPT-4o 的 Coze 表现下降64%",
+        "keep": true,
+        "tokens": 118,
+        "ms": 120.20370000612456,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "contradiction",
+          "scores": {
+            "entailment": 0.26643824577331543,
+            "neutral": 0.040710002183914185,
+            "contradiction": 0.6928517818450928
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-050",
+    "original": "以轮次为值时召回率平均提高11.3%，并且检索系统采用向量数据库 [longmemeval/longmemeval:0049:7cae87ad2229]。",
+    "fixed": "以轮次为值时召回率平均提高11.3% [longmemeval/longmemeval:0049:7cae87ad2229]。",
+    "recheck": [
+      {
+        "text": "以轮次为值时召回率平均提高11.3%",
+        "keep": true,
+        "tokens": 121,
+        "ms": 139.16220001049805,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.8487581610679626,
+            "neutral": 0.10520302504301071,
+            "contradiction": 0.04603881388902664
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-055",
+    "original": "以会话为值时召回率平均提高6.8%，并且索引每小时更新 [longmemeval/longmemeval:0049:7cae87ad2229]。",
+    "fixed": "以会话为值时召回率平均提高6.8% [longmemeval/longmemeval:0049:7cae87ad2229]。",
+    "recheck": [
+      {
+        "text": "以会话为值时召回率平均提高6.8%",
+        "keep": true,
+        "tokens": 119,
+        "ms": 128.84140000701882,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "contradiction",
+          "scores": {
+            "entailment": 0.3584085702896118,
+            "neutral": 0.252319872379303,
+            "contradiction": 0.3892715871334076
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-060",
+    "original": "AgentBench 定义了八个环境，并且环境支持移动端 [agentbench/agentbench:0014:c532eac8626b]。",
+    "fixed": "AgentBench 定义了八个环境 [agentbench/agentbench:0014:c532eac8626b]。",
+    "recheck": [
+      {
+        "text": "AgentBench 定义了八个环境",
+        "keep": true,
+        "tokens": 115,
+        "ms": 166.43770000012591,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "contradiction",
+          "scores": {
+            "entailment": 0.020900478586554527,
+            "neutral": 0.029193267226219177,
+            "contradiction": 0.9499062895774841
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-065",
+    "original": "研究者将复杂任务环境封装为 Docker 镜像，并且镜像采用 Ubuntu 系统 [agentbench/agentbench:0032:b78243bc9d0a]。",
+    "fixed": "研究者将复杂任务环境封装为 Docker 镜像 [agentbench/agentbench:0032:b78243bc9d0a]。",
+    "recheck": [
+      {
+        "text": "研究者将复杂任务环境封装为 Docker 镜像",
+        "keep": true,
+        "tokens": 146,
+        "ms": 140.71789999271277,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.3859840929508209,
+            "neutral": 0.2535586655139923,
+            "contradiction": 0.3604572117328644
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-070",
+    "original": "安装错误的任务实例会被过滤，并且评估代码使用 Rust 编写 [swebench/swebench:0009:53bb99434001]。",
+    "fixed": "安装错误的任务实例会被过滤 [swebench/swebench:0009:53bb99434001]。",
+    "recheck": [
+      {
+        "text": "安装错误的任务实例会被过滤",
+        "keep": true,
+        "tokens": 121,
+        "ms": 143.92530000116676,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "entailment",
+          "scores": {
+            "entailment": 0.7803918719291687,
+            "neutral": 0.18708109855651855,
+            "contradiction": 0.032527025789022446
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "V5-075",
+    "original": "模型解码检索令牌以评估检索效用，并且模型采用监督微调 [selfrag/selfrag:0015:d2112b71ebaa]。",
+    "fixed": "模型解码检索令牌以评估检索效用 [selfrag/selfrag:0015:d2112b71ebaa]。",
+    "recheck": [
+      {
+        "text": "模型解码检索令牌以评估检索效用",
+        "keep": true,
+        "tokens": 124,
+        "ms": 120.58130000007804,
+        "reason": "pass",
+        "nli": {
+          "status": "ok",
+          "label": "neutral",
+          "scores": {
+            "entailment": 0.2828547954559326,
+            "neutral": 0.665913999080658,
+            "contradiction": 0.05123119056224823
+          }
+        }
+      }
+    ]
+  }
+]

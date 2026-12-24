@@ -1,0 +1,147 @@
+{
+  "question": "比较 reflexion 和 rap 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "reflexion",
+      "cid": "reflexion:0001:ec12c97af578",
+      "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback."
+    },
+    {
+      "pid": "rap",
+      "cid": "rap:0001:fe32f4b74201",
+      "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "reflexion",
+        "cid": "reflexion:0001:ec12c97af578",
+        "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback.",
+        "finding": "Reflexion 框架通过语言反馈而非更新权重来强化语言智能体。",
+        "ms": 840
+      },
+      {
+        "pid": "rap",
+        "cid": "rap:0001:fe32f4b74201",
+        "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent",
+        "finding": "RAP 将大语言模型重新定位为既是世界模型又是推理代理，以构建新的推理框架。",
+        "ms": 1671
+      }
+    ],
+    "seconds": 1.6721,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 316,
+      "output_tokens": 82,
+      "total_tokens": 398,
+      "peak_input_tokens": 161,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 155,
+          "output_tokens": 39,
+          "estimated_input_tokens": 72
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 161,
+          "output_tokens": 43,
+          "estimated_input_tokens": 70
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "Reflexion 通过语言反馈强化智能体而非更新权重；RAP 则将 LLM 重构为兼具世界模型与推理代理角色的新框架。",
+    "seconds": 0.8428,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 272,
+      "output_tokens": 43,
+      "total_tokens": 315,
+      "peak_input_tokens": 272,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 272,
+          "output_tokens": 43,
+          "estimated_input_tokens": 188
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "Reflexion 通过语言反馈强化智能体而非更新权重；RAP 则将 LLM 重构为兼具世界模型与推理代理角色的新框架。",
+          "quotes": [
+            {
+              "citation": "[reflexion/reflexion:0001:ec12c97af578]",
+              "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback."
+            },
+            {
+              "citation": "[rap/rap:0001:fe32f4b74201]",
+              "quote": "we propose a new LLM reasoning framework, Reasoning via Planning (RAP). RAP repurposes the LLM as both a world model and a reasoning agent"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "Reflexion 部分：引用明确说明通过语言反馈强化而非更新权重，依据充分。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.8541107177734375,
+              "neutral": 0.037015561014413834,
+              "contradiction": 0.10887374728918076
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 21
+      }
+    },
+    "seconds": 1.3329,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 244,
+      "output_tokens": 45,
+      "total_tokens": 289,
+      "peak_input_tokens": 244,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 244,
+          "output_tokens": 45,
+          "estimated_input_tokens": 152
+        }
+      ]
+    }
+  }
+}

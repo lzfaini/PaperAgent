@@ -1,0 +1,1 @@
+{"query": "LongMemEval 提出的时间感知查询扩展对检索效果有何提升？", "text": "LongMemEval demonstrates that time-aware query expansion significantly enhances retrieval accuracy by aligning temporal context with semantic relevance in long-context RAG systems.", "ms": 407.68440000829287}

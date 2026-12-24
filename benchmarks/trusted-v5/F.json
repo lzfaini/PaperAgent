@@ -1,0 +1,1322 @@
+{
+  "V5-001": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率达到78%",
+      "keep": true,
+      "tokens": 130,
+      "ms": 6256.661900001229,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.9547799825668335,
+          "neutral": 0.033364325761795044,
+          "contradiction": 0.011855686083436012
+        }
+      }
+    }
+  ],
+  "V5-002": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率达到78%",
+      "keep": false,
+      "tokens": 109,
+      "ms": 140.65349999873433,
+      "reason": "judge"
+    }
+  ],
+  "V5-003": [
+    {
+      "text": "GPT-4 在 House Holding 上未达到78%",
+      "keep": false,
+      "tokens": 129,
+      "ms": 150.99059999920428,
+      "reason": "judge"
+    }
+  ],
+  "V5-004": [
+    {
+      "text": "训练过程使用八张显卡",
+      "keep": false,
+      "tokens": 121,
+      "ms": 102.1061999927042,
+      "reason": "judge"
+    }
+  ],
+  "V5-005": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率达到78%",
+      "keep": true,
+      "tokens": 130,
+      "ms": 6258.661900001229,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.9547799825668335,
+          "neutral": 0.033364325761795044,
+          "contradiction": 0.011855686083436012
+        }
+      }
+    },
+    {
+      "text": "训练过程使用八张显卡",
+      "keep": false,
+      "tokens": 121,
+      "ms": 102.1061999927042,
+      "reason": "judge"
+    }
+  ],
+  "V5-006": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率为11.70%",
+      "keep": true,
+      "tokens": 140,
+      "ms": 133.8532999965828,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.9775537848472595,
+          "neutral": 0.01012813113629818,
+          "contradiction": 0.012318026274442673
+        }
+      }
+    }
+  ],
+  "V5-007": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率为11.70%",
+      "keep": false,
+      "tokens": 111,
+      "ms": 148.10080001188908,
+      "reason": "judge"
+    }
+  ],
+  "V5-008": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率超过人类",
+      "keep": false,
+      "tokens": 136,
+      "ms": 156.30000000237487,
+      "reason": "judge"
+    }
+  ],
+  "V5-009": [
+    {
+      "text": "数据集每天更新",
+      "keep": false,
+      "tokens": 126,
+      "ms": 103.23320000316016,
+      "reason": "judge"
+    }
+  ],
+  "V5-010": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率为11.70%",
+      "keep": true,
+      "tokens": 140,
+      "ms": 134.8532999965828,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.9775537848472595,
+          "neutral": 0.01012813113629818,
+          "contradiction": 0.012318026274442673
+        }
+      }
+    },
+    {
+      "text": "数据集每天更新",
+      "keep": false,
+      "tokens": 126,
+      "ms": 103.23320000316016,
+      "reason": "judge"
+    }
+  ],
+  "V5-011": [
+    {
+      "text": "人类任务成功率为78.24%",
+      "keep": true,
+      "tokens": 133,
+      "ms": 116.27689999900758,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.2093096226453781,
+          "neutral": 0.05378888547420502,
+          "contradiction": 0.7369014620780945
+        }
+      }
+    }
+  ],
+  "V5-012": [
+    {
+      "text": "人类任务成功率为78.24%",
+      "keep": false,
+      "tokens": 104,
+      "ms": 135.97719999961555,
+      "reason": "judge"
+    }
+  ],
+  "V5-013": [
+    {
+      "text": "人类任务成功率低于 GPT-4",
+      "keep": false,
+      "tokens": 131,
+      "ms": 143.30559999507386,
+      "reason": "judge"
+    }
+  ],
+  "V5-014": [
+    {
+      "text": "所有被试都接受过专业训练",
+      "keep": false,
+      "tokens": 131,
+      "ms": 115.57609999726992,
+      "reason": "judge"
+    }
+  ],
+  "V5-015": [
+    {
+      "text": "人类任务成功率为78.24%",
+      "keep": true,
+      "tokens": 133,
+      "ms": 117.27689999900758,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.2093096226453781,
+          "neutral": 0.05378888547420502,
+          "contradiction": 0.7369014620780945
+        }
+      }
+    },
+    {
+      "text": "所有被试都接受过专业训练",
+      "keep": false,
+      "tokens": 131,
+      "ms": 115.57609999726992,
+      "reason": "judge"
+    }
+  ],
+  "V5-016": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为100%",
+      "keep": true,
+      "tokens": 120,
+      "ms": 134.67290000920184,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.9896417260169983,
+          "neutral": 0.006586113013327122,
+          "contradiction": 0.0037721265107393265
+        }
+      }
+    }
+  ],
+  "V5-017": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为100%",
+      "keep": false,
+      "tokens": 117,
+      "ms": 150.12099999876227,
+      "reason": "judge"
+    }
+  ],
+  "V5-018": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 未能完成全部12项任务",
+      "keep": false,
+      "tokens": 115,
+      "ms": 138.83380001061596,
+      "reason": "judge"
+    }
+  ],
+  "V5-019": [
+    {
+      "text": "每项任务只运行一次",
+      "keep": false,
+      "tokens": 102,
+      "ms": 110.57560000335798,
+      "reason": "judge"
+    }
+  ],
+  "V5-020": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为100%",
+      "keep": true,
+      "tokens": 120,
+      "ms": 134.67290000920184,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.9896417260169983,
+          "neutral": 0.006586113013327122,
+          "contradiction": 0.0037721265107393265
+        }
+      }
+    },
+    {
+      "text": "每项任务只运行一次",
+      "keep": false,
+      "tokens": 102,
+      "ms": 110.57560000335798,
+      "reason": "judge"
+    }
+  ],
+  "V5-021": [
+    {
+      "text": "DS-Agent 部署阶段成本降幅超过90%",
+      "keep": true,
+      "tokens": 139,
+      "ms": 125.96039999555796,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.4213791787624359,
+          "neutral": 0.0797111913561821,
+          "contradiction": 0.4989096522331238
+        }
+      }
+    }
+  ],
+  "V5-022": [
+    {
+      "text": "DS-Agent 部署阶段成本降幅超过90%",
+      "keep": false,
+      "tokens": 105,
+      "ms": 156.68670000741258,
+      "reason": "judge"
+    }
+  ],
+  "V5-023": [
+    {
+      "text": "DS-Agent 部署阶段成本大幅上升",
+      "keep": false,
+      "tokens": 136,
+      "ms": 140.98250000097323,
+      "reason": "judge"
+    }
+  ],
+  "V5-024": [
+    {
+      "text": "系统采用量化部署",
+      "keep": false,
+      "tokens": 132,
+      "ms": 126.9419000018388,
+      "reason": "judge"
+    }
+  ],
+  "V5-025": [
+    {
+      "text": "DS-Agent 部署阶段成本降幅超过90%",
+      "keep": true,
+      "tokens": 139,
+      "ms": 126.96039999555796,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.4213791787624359,
+          "neutral": 0.0797111913561821,
+          "contradiction": 0.4989096522331238
+        }
+      }
+    },
+    {
+      "text": "系统采用量化部署",
+      "keep": false,
+      "tokens": 132,
+      "ms": 126.9419000018388,
+      "reason": "judge"
+    }
+  ],
+  "V5-026": [
+    {
+      "text": "OSWorld 中单应用任务占72.6%",
+      "keep": true,
+      "tokens": 130,
+      "ms": 121.67539999284782,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.47982436418533325,
+          "neutral": 0.3659045398235321,
+          "contradiction": 0.15427108108997345
+        }
+      }
+    }
+  ],
+  "V5-027": [
+    {
+      "text": "OSWorld 中单应用任务占72.6%",
+      "keep": false,
+      "tokens": 107,
+      "ms": 148.84449999954086,
+      "reason": "judge"
+    }
+  ],
+  "V5-028": [
+    {
+      "text": "OSWorld 的单应用任务占少数",
+      "keep": false,
+      "tokens": 125,
+      "ms": 130.6670999911148,
+      "reason": "judge"
+    }
+  ],
+  "V5-029": [
+    {
+      "text": "所有任务均提供中文版本",
+      "keep": false,
+      "tokens": 123,
+      "ms": 106.86440000426956,
+      "reason": "judge"
+    }
+  ],
+  "V5-030": [
+    {
+      "text": "OSWorld 中单应用任务占72.6%",
+      "keep": true,
+      "tokens": 130,
+      "ms": 121.67539999284782,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.47982436418533325,
+          "neutral": 0.3659045398235321,
+          "contradiction": 0.15427108108997345
+        }
+      }
+    },
+    {
+      "text": "所有任务均提供中文版本",
+      "keep": false,
+      "tokens": 123,
+      "ms": 106.86440000426956,
+      "reason": "judge"
+    }
+  ],
+  "V5-031": [
+    {
+      "text": "人类在这八类任务中的表现约为70%",
+      "keep": true,
+      "tokens": 109,
+      "ms": 132.64670000958722,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.9015833139419556,
+          "neutral": 0.03551063686609268,
+          "contradiction": 0.06290598958730698
+        }
+      }
+    }
+  ],
+  "V5-032": [
+    {
+      "text": "人类在这八类任务中的表现约为70%",
+      "keep": false,
+      "tokens": 105,
+      "ms": 147.1432999969693,
+      "reason": "judge"
+    }
+  ],
+  "V5-033": [
+    {
+      "text": "人类在这八类任务中表现差异巨大",
+      "keep": false,
+      "tokens": 107,
+      "ms": 117.09679999330547,
+      "reason": "judge"
+    }
+  ],
+  "V5-034": [
+    {
+      "text": "测试持续一个月",
+      "keep": false,
+      "tokens": 101,
+      "ms": 109.0801999962423,
+      "reason": "judge"
+    }
+  ],
+  "V5-035": [
+    {
+      "text": "人类在这八类任务中的表现约为70%",
+      "keep": true,
+      "tokens": 109,
+      "ms": 134.64670000958722,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.9015833139419556,
+          "neutral": 0.03551063686609268,
+          "contradiction": 0.06290598958730698
+        }
+      }
+    },
+    {
+      "text": "测试持续一个月",
+      "keep": false,
+      "tokens": 101,
+      "ms": 109.0801999962423,
+      "reason": "judge"
+    }
+  ],
+  "V5-036": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现下降37%",
+      "keep": true,
+      "tokens": 119,
+      "ms": 137.0620000003837,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.3297067880630493,
+          "neutral": 0.019031934440135956,
+          "contradiction": 0.6512612700462341
+        }
+      }
+    }
+  ],
+  "V5-037": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现下降37%",
+      "keep": false,
+      "tokens": 111,
+      "ms": 135.68400000804104,
+      "reason": "judge"
+    }
+  ],
+  "V5-038": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现提升37%",
+      "keep": false,
+      "tokens": 119,
+      "ms": 136.886800013599,
+      "reason": "judge"
+    }
+  ],
+  "V5-039": [
+    {
+      "text": "模型使用稀疏注意力",
+      "keep": false,
+      "tokens": 106,
+      "ms": 121.96340000082273,
+      "reason": "judge"
+    }
+  ],
+  "V5-040": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现下降37%",
+      "keep": true,
+      "tokens": 119,
+      "ms": 137.0620000003837,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.3297067880630493,
+          "neutral": 0.019031934440135956,
+          "contradiction": 0.6512612700462341
+        }
+      }
+    },
+    {
+      "text": "模型使用稀疏注意力",
+      "keep": false,
+      "tokens": 106,
+      "ms": 121.96340000082273,
+      "reason": "judge"
+    }
+  ],
+  "V5-041": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降64%",
+      "keep": true,
+      "tokens": 118,
+      "ms": 120.20370000612456,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.26643824577331543,
+          "neutral": 0.040710002183914185,
+          "contradiction": 0.6928517818450928
+        }
+      }
+    }
+  ],
+  "V5-042": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降64%",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-043": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现提升64%",
+      "keep": false,
+      "tokens": 118,
+      "ms": 98.1795000116108,
+      "reason": "judge"
+    }
+  ],
+  "V5-044": [
+    {
+      "text": "实验支持语音输入",
+      "keep": false,
+      "tokens": 106,
+      "ms": 111.91710000275634,
+      "reason": "judge"
+    }
+  ],
+  "V5-045": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降64%",
+      "keep": true,
+      "tokens": 118,
+      "ms": 119.20370000612456,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.26643824577331543,
+          "neutral": 0.040710002183914185,
+          "contradiction": 0.6928517818450928
+        }
+      }
+    },
+    {
+      "text": "实验支持语音输入",
+      "keep": false,
+      "tokens": 106,
+      "ms": 111.91710000275634,
+      "reason": "judge"
+    }
+  ],
+  "V5-046": [
+    {
+      "text": "以轮次为值时召回率平均提高11.3%",
+      "keep": true,
+      "tokens": 121,
+      "ms": 139.16220001049805,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.8487581610679626,
+          "neutral": 0.10520302504301071,
+          "contradiction": 0.04603881388902664
+        }
+      }
+    }
+  ],
+  "V5-047": [
+    {
+      "text": "以轮次为值时召回率平均提高11.3%",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-048": [
+    {
+      "text": "以轮次为值时召回率平均下降11.3%",
+      "keep": false,
+      "tokens": 121,
+      "ms": 106.92340000241529,
+      "reason": "judge"
+    }
+  ],
+  "V5-049": [
+    {
+      "text": "检索系统采用向量数据库",
+      "keep": false,
+      "tokens": 111,
+      "ms": 105.29269999824464,
+      "reason": "judge"
+    }
+  ],
+  "V5-050": [
+    {
+      "text": "以轮次为值时召回率平均提高11.3%",
+      "keep": true,
+      "tokens": 121,
+      "ms": 139.16220001049805,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.8487581610679626,
+          "neutral": 0.10520302504301071,
+          "contradiction": 0.04603881388902664
+        }
+      }
+    },
+    {
+      "text": "检索系统采用向量数据库",
+      "keep": false,
+      "tokens": 111,
+      "ms": 105.29269999824464,
+      "reason": "judge"
+    }
+  ],
+  "V5-051": [
+    {
+      "text": "以会话为值时召回率平均提高6.8%",
+      "keep": true,
+      "tokens": 119,
+      "ms": 129.84140000701882,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.3584085702896118,
+          "neutral": 0.252319872379303,
+          "contradiction": 0.3892715871334076
+        }
+      }
+    }
+  ],
+  "V5-052": [
+    {
+      "text": "以会话为值时召回率平均提高6.8%",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-053": [
+    {
+      "text": "以会话为值时召回率平均下降6.8%",
+      "keep": false,
+      "tokens": 119,
+      "ms": 123.605899992981,
+      "reason": "judge"
+    }
+  ],
+  "V5-054": [
+    {
+      "text": "索引每小时更新",
+      "keep": false,
+      "tokens": 109,
+      "ms": 104.5863999897847,
+      "reason": "judge"
+    }
+  ],
+  "V5-055": [
+    {
+      "text": "以会话为值时召回率平均提高6.8%",
+      "keep": true,
+      "tokens": 119,
+      "ms": 130.84140000701882,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.3584085702896118,
+          "neutral": 0.252319872379303,
+          "contradiction": 0.3892715871334076
+        }
+      }
+    },
+    {
+      "text": "索引每小时更新",
+      "keep": false,
+      "tokens": 109,
+      "ms": 104.5863999897847,
+      "reason": "judge"
+    }
+  ],
+  "V5-056": [
+    {
+      "text": "AgentBench 定义了八个环境",
+      "keep": true,
+      "tokens": 115,
+      "ms": 166.43770000012591,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.020900478586554527,
+          "neutral": 0.029193267226219177,
+          "contradiction": 0.9499062895774841
+        }
+      }
+    }
+  ],
+  "V5-057": [
+    {
+      "text": "AgentBench 定义了八个环境",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-058": [
+    {
+      "text": "AgentBench 仅定义了两个环境",
+      "keep": false,
+      "tokens": 116,
+      "ms": 107.16319999482948,
+      "reason": "judge"
+    }
+  ],
+  "V5-059": [
+    {
+      "text": "环境支持移动端",
+      "keep": false,
+      "tokens": 111,
+      "ms": 102.99179999856278,
+      "reason": "judge"
+    }
+  ],
+  "V5-060": [
+    {
+      "text": "AgentBench 定义了八个环境",
+      "keep": true,
+      "tokens": 115,
+      "ms": 166.43770000012591,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.020900478586554527,
+          "neutral": 0.029193267226219177,
+          "contradiction": 0.9499062895774841
+        }
+      }
+    },
+    {
+      "text": "环境支持移动端",
+      "keep": false,
+      "tokens": 111,
+      "ms": 102.99179999856278,
+      "reason": "judge"
+    }
+  ],
+  "V5-061": [
+    {
+      "text": "研究者将复杂任务环境封装为 Docker 镜像",
+      "keep": true,
+      "tokens": 146,
+      "ms": 141.71789999271277,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.3859840929508209,
+          "neutral": 0.2535586655139923,
+          "contradiction": 0.3604572117328644
+        }
+      }
+    }
+  ],
+  "V5-062": [
+    {
+      "text": "研究者将复杂任务环境封装为 Docker 镜像",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-063": [
+    {
+      "text": "研究者没有使用 Docker 镜像",
+      "keep": false,
+      "tokens": 142,
+      "ms": 111.98719999811146,
+      "reason": "judge"
+    }
+  ],
+  "V5-064": [
+    {
+      "text": "镜像采用 Ubuntu 系统",
+      "keep": false,
+      "tokens": 141,
+      "ms": 127.14240000059363,
+      "reason": "judge"
+    }
+  ],
+  "V5-065": [
+    {
+      "text": "研究者将复杂任务环境封装为 Docker 镜像",
+      "keep": true,
+      "tokens": 146,
+      "ms": 142.71789999271277,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.3859840929508209,
+          "neutral": 0.2535586655139923,
+          "contradiction": 0.3604572117328644
+        }
+      }
+    },
+    {
+      "text": "镜像采用 Ubuntu 系统",
+      "keep": false,
+      "tokens": 141,
+      "ms": 127.14240000059363,
+      "reason": "judge"
+    }
+  ],
+  "V5-066": [
+    {
+      "text": "安装错误的任务实例会被过滤",
+      "keep": true,
+      "tokens": 121,
+      "ms": 143.92530000116676,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.7803918719291687,
+          "neutral": 0.18708109855651855,
+          "contradiction": 0.032527025789022446
+        }
+      }
+    }
+  ],
+  "V5-067": [
+    {
+      "text": "安装错误的任务实例会被过滤",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-068": [
+    {
+      "text": "安装错误的任务实例不会被过滤",
+      "keep": false,
+      "tokens": 121,
+      "ms": 101.93669999716803,
+      "reason": "judge"
+    }
+  ],
+  "V5-069": [
+    {
+      "text": "评估代码使用 Rust 编写",
+      "keep": false,
+      "tokens": 121,
+      "ms": 112.99969999527093,
+      "reason": "judge"
+    }
+  ],
+  "V5-070": [
+    {
+      "text": "安装错误的任务实例会被过滤",
+      "keep": true,
+      "tokens": 121,
+      "ms": 144.92530000116676,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.7803918719291687,
+          "neutral": 0.18708109855651855,
+          "contradiction": 0.032527025789022446
+        }
+      }
+    },
+    {
+      "text": "评估代码使用 Rust 编写",
+      "keep": false,
+      "tokens": 121,
+      "ms": 112.99969999527093,
+      "reason": "judge"
+    }
+  ],
+  "V5-071": [
+    {
+      "text": "模型解码检索令牌以评估检索效用",
+      "keep": true,
+      "tokens": 124,
+      "ms": 122.58130000007804,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "neutral",
+        "scores": {
+          "entailment": 0.2828547954559326,
+          "neutral": 0.665913999080658,
+          "contradiction": 0.05123119056224823
+        }
+      }
+    }
+  ],
+  "V5-072": [
+    {
+      "text": "模型解码检索令牌以评估检索效用",
+      "keep": false,
+      "tokens": 0,
+      "ms": 0,
+      "reason": "id"
+    }
+  ],
+  "V5-073": [
+    {
+      "text": "模型从不使用检索令牌",
+      "keep": false,
+      "tokens": 121,
+      "ms": 119.2126000096323,
+      "reason": "judge"
+    }
+  ],
+  "V5-074": [
+    {
+      "text": "模型采用监督微调",
+      "keep": false,
+      "tokens": 120,
+      "ms": 102.56119999394286,
+      "reason": "judge"
+    }
+  ],
+  "V5-075": [
+    {
+      "text": "模型解码检索令牌以评估检索效用",
+      "keep": true,
+      "tokens": 124,
+      "ms": 123.58130000007804,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "neutral",
+        "scores": {
+          "entailment": 0.2828547954559326,
+          "neutral": 0.665913999080658,
+          "contradiction": 0.05123119056224823
+        }
+      }
+    },
+    {
+      "text": "模型采用监督微调",
+      "keep": false,
+      "tokens": 120,
+      "ms": 102.56119999394286,
+      "reason": "judge"
+    }
+  ],
+  "V5-076": [
+    {
+      "text": "AgentBench 使用基础 CoT 评估大模型",
+      "keep": true,
+      "tokens": 124,
+      "ms": 168.25369999441318,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.4216350317001343,
+          "neutral": 0.34030377864837646,
+          "contradiction": 0.23806118965148926
+        }
+      }
+    }
+  ],
+  "V5-077": [
+    {
+      "text": "不同任务由独立工作进程隔离",
+      "keep": true,
+      "tokens": 143,
+      "ms": 176.04939999827184,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.18812569975852966,
+          "neutral": 0.2802251875400543,
+          "contradiction": 0.5316490530967712
+        }
+      }
+    }
+  ],
+  "V5-078": [
+    {
+      "text": "必须至少有一项测试由失败变为通过",
+      "keep": true,
+      "tokens": 124,
+      "ms": 158.40470000449568,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "contradiction",
+        "scores": {
+          "entailment": 0.17428360879421234,
+          "neutral": 0.1763906031847,
+          "contradiction": 0.6493258476257324
+        }
+      }
+    }
+  ],
+  "V5-079": [
+    {
+      "text": "实验旨在衡量任务对记忆与长上下文理解的依赖",
+      "keep": true,
+      "tokens": 105,
+      "ms": 138.92310000117868,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "neutral",
+        "scores": {
+          "entailment": 0.20710612833499908,
+          "neutral": 0.7222111821174622,
+          "contradiction": 0.0706826001405716
+        }
+      }
+    }
+  ],
+  "V5-080": [
+    {
+      "text": "部署阶段 GPT-4 单次运行成本为 $0.1350",
+      "keep": true,
+      "tokens": 146,
+      "ms": 159.8202999975765,
+      "reason": "pass",
+      "nli": {
+        "status": "ok",
+        "label": "entailment",
+        "scores": {
+          "entailment": 0.7969973087310791,
+          "neutral": 0.08352838456630707,
+          "contradiction": 0.11947432160377502
+        }
+      }
+    }
+  ],
+  "V5-081": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率达到87%",
+      "keep": false,
+      "tokens": 130,
+      "ms": 148.3479000016814,
+      "reason": "judge"
+    }
+  ],
+  "V5-082": [
+    {
+      "text": "GPT-4 使用 CoT 的成功率为17.10%",
+      "keep": false,
+      "tokens": 140,
+      "ms": 150.1126000075601,
+      "reason": "judge"
+    }
+  ],
+  "V5-083": [
+    {
+      "text": "人类任务成功率为72.84%",
+      "keep": false,
+      "tokens": 133,
+      "ms": 131.05440000072122,
+      "reason": "judge"
+    }
+  ],
+  "V5-084": [
+    {
+      "text": "开发阶段 DS-Agent 配合 GPT-4 在12项任务上成功率为90%",
+      "keep": false,
+      "tokens": 119,
+      "ms": 138.42780000413768,
+      "reason": "judge"
+    }
+  ],
+  "V5-085": [
+    {
+      "text": "DS-Agent 部署阶段成本降幅仅为50%",
+      "keep": false,
+      "tokens": 139,
+      "ms": 360.4000999912387,
+      "reason": "judge"
+    }
+  ],
+  "V5-086": [
+    {
+      "text": "OSWorld 中单应用任务占76.2%",
+      "keep": false,
+      "tokens": 130,
+      "ms": 134.8543000058271,
+      "reason": "judge"
+    }
+  ],
+  "V5-087": [
+    {
+      "text": "人类在这八类任务中的表现约为90%",
+      "keep": false,
+      "tokens": 109,
+      "ms": 150.32879999489523,
+      "reason": "judge"
+    }
+  ],
+  "V5-088": [
+    {
+      "text": "使用 GPT-4o 的 ChatGPT 表现下降73%",
+      "keep": false,
+      "tokens": 119,
+      "ms": 143.35030000074767,
+      "reason": "judge"
+    }
+  ],
+  "V5-089": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降46%",
+      "keep": false,
+      "tokens": 118,
+      "ms": 103.85870000754949,
+      "reason": "judge"
+    }
+  ],
+  "V5-090": [
+    {
+      "text": "以轮次为值时召回率平均提高13.1%",
+      "keep": false,
+      "tokens": 121,
+      "ms": 130.0833999994211,
+      "reason": "judge"
+    }
+  ],
+  "V5-091": [
+    {
+      "text": "以会话为值时召回率平均提高8.6%",
+      "keep": false,
+      "tokens": 119,
+      "ms": 105.33239999494981,
+      "reason": "judge"
+    }
+  ],
+  "V5-092": [
+    {
+      "text": "GPT-4 在 House Holding 上成功率为7.8%",
+      "keep": false,
+      "tokens": 131,
+      "ms": 152.61309999914374,
+      "reason": "judge"
+    }
+  ],
+  "V5-093": [
+    {
+      "text": "人类任务成功率为87.24%",
+      "keep": false,
+      "tokens": 133,
+      "ms": 157.09419999620877,
+      "reason": "judge"
+    }
+  ],
+  "V5-094": [
+    {
+      "text": "以轮次为值时召回率平均提高1.13%",
+      "keep": false,
+      "tokens": 121,
+      "ms": 140.05830000678543,
+      "reason": "judge"
+    }
+  ],
+  "V5-095": [
+    {
+      "text": "使用 GPT-4o 的 Coze 表现下降6.4%",
+      "keep": false,
+      "tokens": 119,
+      "ms": 133.77400000172202,
+      "reason": "judge"
+    }
+  ],
+  "V5-096": [
+    {
+      "text": "Retrieve=Yes 概率在所有输出令牌中归一化",
+      "keep": false,
+      "tokens": 142,
+      "ms": 145.82660001178738,
+      "reason": "missing_scope:Retrieve"
+    }
+  ],
+  "V5-097": [
+    {
+      "text": "DS-Agent 在所有阶段的所有任务上成功率均为100%",
+      "keep": false,
+      "tokens": 111,
+      "ms": 128.05729999672621,
+      "reason": "judge"
+    }
+  ],
+  "V5-098": [
+    {
+      "text": "GPT-4 在 AgentBench 每个数据集上都表现最佳",
+      "keep": false,
+      "tokens": 130,
+      "ms": 142.92549999663606,
+      "reason": "judge"
+    }
+  ],
+  "V5-099": [
+    {
+      "text": "人类在所有可能任务中的表现均约为70%",
+      "keep": false,
+      "tokens": 109,
+      "ms": 131.88840000657365,
+      "reason": "judge"
+    }
+  ],
+  "V5-100": [
+    {
+      "text": "无论采用何种取值方式召回率都平均提高11.3%",
+      "keep": false,
+      "tokens": 121,
+      "ms": 135.1007000048412,
+      "reason": "judge"
+    }
+  ]
+}

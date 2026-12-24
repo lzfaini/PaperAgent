@@ -1,0 +1,191 @@
+{
+  "id": "R-012",
+  "version": "after",
+  "question": "SWE-bench 如何通过执行式过滤筛选任务实例？",
+  "model": "qwen/qwen3.7-plus",
+  "seconds": 31.02,
+  "trace": "turn-0000-c911383c",
+  "action": "answer",
+  "status": "ok",
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 9685,
+    "output_tokens": 1206,
+    "total_tokens": 10891,
+    "peak_input_tokens": 2750,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 567,
+        "output_tokens": 88,
+        "estimated_input_tokens": 732,
+        "status": "completed",
+        "started_at": "2026-12-16T03:24:53.397877+00:00",
+        "ended_at": "2026-12-16T03:24:55.887058+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1527,
+        "output_tokens": 179,
+        "estimated_input_tokens": 1989,
+        "status": "completed",
+        "started_at": "2026-12-16T03:24:55.887863+00:00",
+        "ended_at": "2026-12-16T03:24:59.661400+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2480,
+        "output_tokens": 216,
+        "estimated_input_tokens": 2473,
+        "status": "completed",
+        "started_at": "2026-12-16T03:25:06.886088+00:00",
+        "ended_at": "2026-12-16T03:25:12.629602+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2750,
+        "output_tokens": 229,
+        "estimated_input_tokens": 2754,
+        "status": "completed",
+        "started_at": "2026-12-16T03:25:12.631104+00:00",
+        "ended_at": "2026-12-16T03:25:17.365594+00:00"
+      },
+      {
+        "stage": "Generate",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 975,
+        "output_tokens": 153,
+        "estimated_input_tokens": 1287,
+        "status": "completed",
+        "started_at": "2026-12-16T03:25:17.366079+00:00",
+        "ended_at": "2026-12-16T03:25:20.993237+00:00"
+      },
+      {
+        "stage": "Grounding",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1386,
+        "output_tokens": 341,
+        "estimated_input_tokens": 1620,
+        "status": "completed",
+        "started_at": "2026-12-16T03:25:20.994032+00:00",
+        "ended_at": "2026-12-16T03:25:27.305274+00:00"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "tool": "search_papers",
+      "cache_hit": false,
+      "new_chunks": 5,
+      "suppressed": 0,
+      "ms": 4322,
+      "status": "ok",
+      "ids": [
+        "swebench:0009:53bb99434001",
+        "swebench:0010:633c7dd3bca2",
+        "swebench:0008:1fcb584ad40b",
+        "swebench:0046:a4575001d414",
+        "swebench:0007:64ceed247f7e"
+      ]
+    },
+    {
+      "tool": "retrieve_chunk",
+      "cache_hit": false,
+      "new_chunks": 0,
+      "suppressed": 1,
+      "ms": 1,
+      "status": "ok",
+      "ids": [
+        "swebench:0009:53bb99434001"
+      ]
+    }
+  ],
+  "answer": "SWE-bench 的执行式过滤（Stage III）针对每个候选任务应用 PR 的测试内容，并记录在应用 PR 的其他内容之前和之后的相关测试结果 [1]。\n\n该阶段会过滤掉那些没有任何一个测试状态从失败变为通过（即 fail-to-pass 测试）的任务实例 [1]。\n\n此外，该阶段还会过滤掉导致安装错误或运行时错误的实例 [1]。\n\n参考文献\n[1] SWE-bench: Can Language Models Resolve Real-world Github Issues?；ICLR 2024；2024-05；https://proceedings.iclr.cc/paper_files/paper/2024/hash/edac78c3e300629acfe6cbe9ca88fb84-Abstract-Conference.html",
+  "citations": [
+    "swebench:0009:53bb99434001"
+  ],
+  "gold": [
+    "swebench:0009:53bb99434001"
+  ],
+  "reflect": [
+    {
+      "harness": true,
+      "suppressed": 1,
+      "prefetch": true,
+      "stop_reason": "supported"
+    }
+  ],
+  "issues": [],
+  "decision": [
+    "direct support"
+  ],
+  "cited_text": {
+    "swebench:0009:53bb99434001": "coverage. Each PR has an associated codebase specified by it’s base commit. Stage II: Attribute-based filtering. We create candidate tasks by selecting the merged PRs that (1) resolve a GitHub issue and (2) make changes to the test files of the repository, which indicates that the user likely contributed tests to check whether the issue has been resolved. Stage III: Execution-based filtering. For each candidate task, we apply the PR’s test content, and log the associated test results before and after the PR’s other content is applied. We filter out task instances without at least one test where its status changes from a fail to pass (henceforth referred to as fail-to-pass test). We also filter out instances that result in installation or runtime errors. 2 Published as a conference paper at ICLR 2024 Through these stages of filtering, the original 90,000 PRs are filtered down to the 2,294 task instances which comprise SWE-bench. A final breakdown of these task instances across reposito"
+  },
+  "reference": "对每个候选任务，先应用 PR 的测试内容并记录应用 PR 其他内容前后的测试结果，只保留至少有一个测试从失败变为通过的任务，同时过滤掉导致安装或运行时错误的实例。",
+  "quote": "We filter out task instances without at least one test where its status changes from a fail to pass (henceforth referred to as fail-to-pass test). We also filter out instances that result in installation or runtime errors.",
+  "audits": [
+    {
+      "action": "answer",
+      "claims": [
+        {
+          "id": 1,
+          "text": "SWE-bench 的执行式过滤（Stage III）针对每个候选任务应用 PR 的测试内容，并记录在应用 PR 的其他内容之前和之后的相关测试结果 [swebench/swebench:0009:53bb99434001]。",
+          "kind": "paper",
+          "supported": true,
+          "reason": "",
+          "quote_errors": [],
+          "quotes": [
+            {
+              "citation": "[swebench/swebench:0009:53bb99434001]",
+              "quote": "Stage III: Execution-based filtering. For each candidate task, we apply the PR’s test content, and log the associated test results before and after the PR’s other content is applied."
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "text": "该阶段会过滤掉那些没有任何一个测试状态从失败变为通过（即 fail-to-pass 测试）的任务实例 [swebench/swebench:0009:53bb99434001]。",
+          "kind": "paper",
+          "supported": true,
+          "reason": "",
+          "quote_errors": [],
+          "quotes": [
+            {
+              "citation": "[swebench/swebench:0009:53bb99434001]",
+              "quote": "We filter out task instances without at least one test where its status changes from a fail to pass (henceforth referred to as fail-to-pass test)."
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "text": "此外，该阶段还会过滤掉导致安装错误或运行时错误的实例 [swebench/swebench:0009:53bb99434001]。",
+          "kind": "paper",
+          "supported": true,
+          "reason": "",
+          "quote_errors": [],
+          "quotes": [
+            {
+              "citation": "[swebench/swebench:0009:53bb99434001]",
+              "quote": "We also filter out instances that result in installation or runtime errors."
+            }
+          ]
+        }
+      ],
+      "all_claims_covered": true,
+      "valid": true,
+      "errors": [],
+      "failure_type": null,
+      "parse_attempts": 1,
+      "method": "sentence_quote_audit",
+      "units": 3,
+      "verified_units": 3
+    }
+  ]
+}

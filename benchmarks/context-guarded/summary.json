@@ -1,0 +1,62 @@
+[
+  {
+    "turns": 10,
+    "group": "A",
+    "input": 19266,
+    "output": 50,
+    "correct": 10,
+    "source_present": 10,
+    "prefix_chars": 72,
+    "ms": 6702
+  },
+  {
+    "turns": 10,
+    "group": "B",
+    "input": 17404,
+    "output": 50,
+    "correct": 10,
+    "source_present": 10,
+    "prefix_chars": 855,
+    "ms": 5945
+  },
+  {
+    "turns": 20,
+    "group": "A",
+    "input": 44871,
+    "output": 100,
+    "correct": 20,
+    "source_present": 20,
+    "prefix_chars": 144,
+    "ms": 15217
+  },
+  {
+    "turns": 20,
+    "group": "B",
+    "input": 34398,
+    "output": 100,
+    "correct": 20,
+    "source_present": 20,
+    "prefix_chars": 1797,
+    "ms": 12640
+  },
+  {
+    "turns": 30,
+    "group": "A",
+    "input": 77289,
+    "output": 150,
+    "correct": 30,
+    "source_present": 30,
+    "prefix_chars": 215,
+    "ms": 25141
+  },
+  {
+    "turns": 30,
+    "group": "B",
+    "input": 51205,
+    "output": 150,
+    "correct": 30,
+    "source_present": 30,
+    "prefix_chars": 2738,
+    "ms": 19273
+  }
+]

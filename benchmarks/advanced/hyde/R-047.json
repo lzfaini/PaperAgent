@@ -1,0 +1,1 @@
+{"query": "SWE-agent 的搜索接口如何避免冗长的搜索结果？", "text": "SWE-agent employs a multi-stage filtering pipeline to prune irrelevant results, ensuring concise and targeted search outputs for efficient agent navigation.", "ms": 364.47359999874607}

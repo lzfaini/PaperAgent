@@ -1,0 +1,117 @@
+{
+  "arm": "A",
+  "question": "比较 WebArena 和 OSWorld 的核心贡献。两者支持的交互环境有何差别？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "status": "degraded",
+  "answer": "请补充要检索的论文、方法或比较条件。",
+  "action": "clarify",
+  "references": [],
+  "citations": [],
+  "stages": [
+    [
+      "Guardrails",
+      "ok",
+      3561
+    ],
+    [
+      "NLU",
+      "degraded",
+      13264
+    ],
+    [
+      "Retrieve",
+      "skipped",
+      0
+    ],
+    [
+      "Rerank",
+      "skipped",
+      0
+    ],
+    [
+      "Reflect",
+      "ok",
+      0
+    ],
+    [
+      "Generate",
+      "ok",
+      0
+    ],
+    [
+      "Memory",
+      "ok",
+      0
+    ],
+    [
+      "Harness",
+      "ok",
+      0
+    ]
+  ],
+  "diagnostic": {
+    "tools": [],
+    "reflect": [
+      {
+        "status": "ok",
+        "action": "clarify",
+        "source": "deterministic_route",
+        "reason": "NLU deterministic route",
+        "evidence_ids": [],
+        "isolated_decision": false,
+        "stop_reason": "",
+        "suppressed": 0,
+        "prefetch": false,
+        "available_count": 0
+      }
+    ]
+  },
+  "seconds": 16.825,
+  "usage": {
+    "call_count": 3,
+    "reported_calls": 3,
+    "failed_calls": 0,
+    "input_tokens": 3928,
+    "output_tokens": 475,
+    "total_tokens": 4403,
+    "peak_input_tokens": 1782,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 593,
+        "output_tokens": 94,
+        "estimated_input_tokens": 773,
+        "status": "completed",
+        "started_at": "2026-12-17T08:31:29.181950+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:31:32.742875+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1553,
+        "output_tokens": 190,
+        "estimated_input_tokens": 2030,
+        "status": "completed",
+        "started_at": "2026-12-17T08:31:32.743479+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1088,
+        "ended_at": "2026-12-17T08:31:41.836002+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1782,
+        "output_tokens": 191,
+        "estimated_input_tokens": 2347,
+        "status": "completed",
+        "started_at": "2026-12-17T08:31:41.836827+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:31:47.612632+00:00"
+      }
+    ]
+  }
+}

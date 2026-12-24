@@ -1,0 +1,1 @@
+{"query": "在 LongBench 上，GPT-3.5-Turbo-16k 在更长上下文上的表现如何？", "text": "LongBench evaluations indicate GPT-3.5-Turbo-16k demonstrates superior context-window retention and reasoning accuracy compared to shorter-context variants.", "ms": 488.82439998851623}

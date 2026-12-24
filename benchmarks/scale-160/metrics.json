@@ -1,0 +1,1651 @@
+{
+  "paper_count": 160,
+  "chunk_count": 12834,
+  "active_index": "f3e1f562503a4bb19d5c145299dcd768",
+  "suite1_disambiguation": {
+    "n": 45,
+    "before_entity_match": 29,
+    "after_entity_match": 45,
+    "before_route_acc": 43,
+    "after_route_acc": 45,
+    "mismatches": [],
+    "rows": [
+      {
+        "query": "SAM 2 的视频分割核心机制是什么？",
+        "expected_ids": [
+          "sam2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "sam",
+          "sam2"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "sam2"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "FlashAttention 2 如何提升并行度？",
+        "expected_ids": [
+          "flashattention2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "flashattention2"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "FlashAttention-2 相比第一代有哪些改进？",
+        "expected_ids": [
+          "flashattention2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "flashattention2"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "LLaVA 1.5 做了哪些基线改进？",
+        "expected_ids": [
+          "llava15"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "llava",
+          "llava15"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "llava15"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "LLaVA-1.5 的视觉指令微调方法？",
+        "expected_ids": [
+          "llava15"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "llava15"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "llava15"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Visual WebArena 如何评估多模态网页智能体？",
+        "expected_ids": [
+          "visualwebarena"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "visualwebarena"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Improved Baselines with Visual Instruction Tuning 的核心贡献？",
+        "expected_ids": [
+          "llava15"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "llava",
+          "llava15"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "llava15"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "τ-bench 如何评估工具智能体与用户交互？",
+        "expected_ids": [
+          "taubench"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [],
+        "before_route": "single_agent",
+        "after_ids": [
+          "taubench"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Segment Anything 的提示分割架构是什么？",
+        "expected_ids": [
+          "sam"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "sam"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "sam"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Let's Verify Step by Step 提出了什么奖励模型？",
+        "expected_ids": [
+          "prm"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "prm"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "prm"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "比较 SAM 和 SAM 2 在图像与视频分割上的差异",
+        "expected_ids": [
+          "sam",
+          "sam2"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "sam",
+          "sam2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "sam",
+          "sam2"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 FlashAttention 和 FlashAttention 2 的并行优化差异",
+        "expected_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "flashattention",
+          "flashattention2"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 LLaVA 和 LLaVA 1.5 的核心改进与差异",
+        "expected_ids": [
+          "llava",
+          "llava15"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "llava",
+          "llava15"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "llava",
+          "llava15"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 WebArena 和 Visual WebArena 的任务环境差异",
+        "expected_ids": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "webarena",
+          "visualwebarena"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 LoRA 和 QLoRA 如何降低微调显存开销",
+        "expected_ids": [
+          "lora",
+          "qlora"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "lora",
+          "qlora"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "lora",
+          "qlora"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 DPO 和 SimPO 在偏好优化上的差异",
+        "expected_ids": [
+          "dpo",
+          "simpo"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "dpo",
+          "simpo"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "dpo",
+          "simpo"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 DeepSeek-R1 和 DeepSeekMoE 的架构或训练侧重点差异",
+        "expected_ids": [
+          "deepseekr1",
+          "deepseekmoe"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "deepseekr1",
+          "deepseekmoe"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "deepseekr1",
+          "deepseekmoe"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 SAM 2 和 DINOv2 在视觉表征与分割上的差异",
+        "expected_ids": [
+          "sam2",
+          "dinov2"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "sam",
+          "dinov2",
+          "sam2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "sam2",
+          "dinov2"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 FlashAttention 2 和 vLLM 在推理加速上的侧重点差异",
+        "expected_ids": [
+          "flashattention2",
+          "vllm"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "flashattention",
+          "vllm",
+          "flashattention2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "flashattention2",
+          "vllm"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 LLaVA 1.5 和 BLIP-2 在视觉语言对齐上的区别",
+        "expected_ids": [
+          "llava15",
+          "blip2"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "blip2",
+          "llava",
+          "llava15"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "llava15",
+          "blip2"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 Visual WebArena 和 OSWorld 的多模态环境差异",
+        "expected_ids": [
+          "visualwebarena",
+          "osworld"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "webarena",
+          "osworld",
+          "visualwebarena"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "visualwebarena",
+          "osworld"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 HippoRAG 和 Self-RAG 如何利用外部记忆或检索",
+        "expected_ids": [
+          "hipporag",
+          "selfrag"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "selfrag",
+          "hipporag"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "hipporag",
+          "selfrag"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 CodeAct、ReAct 和 Reflexion 的智能体决策差异",
+        "expected_ids": [
+          "codeact",
+          "react",
+          "reflexion"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "reflexion",
+          "react",
+          "codeact"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "codeact",
+          "react",
+          "reflexion"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 Tree of Thoughts 和 LATS 的树搜索规划差异",
+        "expected_ids": [
+          "tot",
+          "lats"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "lats",
+          "tot"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "tot",
+          "lats"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 DiT 和 SD3 在扩散模型架构上的差异",
+        "expected_ids": [
+          "dit",
+          "sd3"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "dit",
+          "sd3"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "dit",
+          "sd3"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 Grounding DINO 和 SAM 在开放集视觉任务中的区别",
+        "expected_ids": [
+          "groundingdino",
+          "sam"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "sam",
+          "groundingdino"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "groundingdino",
+          "sam"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 SeeClick 和 OSWorld 在 GUI 智能体上的侧重点差异",
+        "expected_ids": [
+          "seeclick",
+          "osworld"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "osworld",
+          "seeclick"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "seeclick",
+          "osworld"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 τ-bench 和 AgentBench 在智能体评测上的不同",
+        "expected_ids": [
+          "taubench",
+          "agentbench"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "agentbench"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "taubench",
+          "agentbench"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "This sample uses the same method to evaluate data.",
+        "expected_ids": [],
+        "expected_route": "single_agent",
+        "before_ids": [],
+        "before_route": "single_agent",
+        "after_ids": [],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "比较 SAM、SAM 2、DINOv2、LLaVA 和 BLIP-2 的区别",
+        "expected_ids": [
+          "sam",
+          "sam2",
+          "dinov2",
+          "llava",
+          "blip2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "sam",
+          "dinov2",
+          "blip2",
+          "llava",
+          "sam2"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "sam",
+          "sam2",
+          "dinov2",
+          "llava",
+          "blip2"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "FlashAttention-3 在 Hopper GPU 上的异步与低精度优化是什么？",
+        "expected_ids": [
+          "flashattention3"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "flashattention",
+          "flashattention3"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "flashattention3"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "DeepSeek-V3 的负载均衡与 FP8 训练策略是什么？",
+        "expected_ids": [
+          "deepseekv3"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "deepseekv3"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "deepseekv3"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "DeepSeek-V2 的 MLA 多头潜在注意力如何压缩 KV Cache？",
+        "expected_ids": [
+          "deepseekv2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "deepseekv2"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "deepseekv2"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Qwen2.5 相比前代在数据规模与能力上有哪些提升？",
+        "expected_ids": [
+          "qwen25"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "qwen25"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "qwen25"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Qwen2-VL 如何实现任意分辨率图像与视频理解？",
+        "expected_ids": [
+          "qwen2vl"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "qwen2vl"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "qwen2vl"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Llama 3 报告中模型规模与多模态扩展设计是什么？",
+        "expected_ids": [
+          "llama3"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "llama3"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "llama3"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Depth Anything V2 如何利用合成数据提升单目深度估计？",
+        "expected_ids": [
+          "depthanythingv2"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "depthanything",
+          "depthanythingv2"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "depthanythingv2"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "Grounded SAM 如何结合开放集检测与分割？",
+        "expected_ids": [
+          "groundedsam"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "sam",
+          "groundedsam"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "groundedsam"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "LLaVA-OneVision 如何统一单图、多图与视频视觉迁移？",
+        "expected_ids": [
+          "llavaonevision"
+        ],
+        "expected_route": "single_agent",
+        "before_ids": [
+          "llavaonevision"
+        ],
+        "before_route": "single_agent",
+        "after_ids": [
+          "llavaonevision"
+        ],
+        "after_route": "single_agent"
+      },
+      {
+        "query": "比较 FlashAttention-2 和 FlashAttention-3 的硬件与并行优化差异",
+        "expected_ids": [
+          "flashattention2",
+          "flashattention3"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "flashattention",
+          "flashattention2",
+          "flashattention3"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "flashattention2",
+          "flashattention3"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 DeepSeek-V2 和 DeepSeek-V3 的架构与训练演进差异",
+        "expected_ids": [
+          "deepseekv2",
+          "deepseekv3"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "deepseekv2",
+          "deepseekv3"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "deepseekv2",
+          "deepseekv3"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 Llama 2 和 Llama 3 的预训练数据与架构区别",
+        "expected_ids": [
+          "llama2",
+          "llama3"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "llama3",
+          "llama2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "llama2",
+          "llama3"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 Depth Anything 和 Depth Anything V2 的训练数据策略差异",
+        "expected_ids": [
+          "depthanything",
+          "depthanythingv2"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "depthanything",
+          "depthanythingv2"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "depthanything",
+          "depthanythingv2"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 GraphRAG、RAPTOR 和 HippoRAG 在结构化检索上的差异",
+        "expected_ids": [
+          "graphrag",
+          "raptor",
+          "hipporag"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "hipporag",
+          "graphrag",
+          "raptor"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "graphrag",
+          "raptor",
+          "hipporag"
+        ],
+        "after_route": "multi_agent"
+      },
+      {
+        "query": "比较 OpenHands、SWE-agent 和 Agentless 在软件工程修复上的差异",
+        "expected_ids": [
+          "openhands",
+          "sweagent",
+          "agentless"
+        ],
+        "expected_route": "multi_agent",
+        "before_ids": [
+          "sweagent",
+          "agentless",
+          "openhands"
+        ],
+        "before_route": "multi_agent",
+        "after_ids": [
+          "openhands",
+          "sweagent",
+          "agentless"
+        ],
+        "after_route": "multi_agent"
+      }
+    ]
+  },
+  "suite2_retrieval": {
+    "hybrid": {
+      "n": 32,
+      "hit1": 32,
+      "hit5": 32,
+      "mrr5": 1.0,
+      "mean_ms": 383.2,
+      "p50_ms": 366.2,
+      "p95_ms": 469.8,
+      "by_domain": {
+        "LLM": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        },
+        "RAG": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        },
+        "Agent": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        },
+        "CV": {
+          "n": 8,
+          "hit1": 8,
+          "hit5": 8,
+          "mrr5": 1.0
+        }
+      },
+      "rows": [
+        {
+          "domain": "LLM",
+          "target": "deepseekv2",
+          "top_papers": [
+            "deepseekv2",
+            "deepseekv2",
+            "deepseekv2",
+            "deepseekv2",
+            "deepseekv2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 499.2
+        },
+        {
+          "domain": "LLM",
+          "target": "deepseekv3",
+          "top_papers": [
+            "deepseekv3",
+            "deepseekv3",
+            "deepseekv3",
+            "deepseekv3",
+            "deepseekv3"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 469.8
+        },
+        {
+          "domain": "LLM",
+          "target": "flashattention3",
+          "top_papers": [
+            "flashattention3",
+            "flashattention3",
+            "flashattention3",
+            "flashattention3",
+            "flashattention3"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 448.5
+        },
+        {
+          "domain": "LLM",
+          "target": "sglang",
+          "top_papers": [
+            "sglang",
+            "sglang",
+            "sglang",
+            "sglang",
+            "sglang"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 449.9
+        },
+        {
+          "domain": "LLM",
+          "target": "mamba2",
+          "top_papers": [
+            "mamba2",
+            "mamba2",
+            "mamba2",
+            "mamba2",
+            "mamba2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 389.3
+        },
+        {
+          "domain": "LLM",
+          "target": "eagle",
+          "top_papers": [
+            "eagle",
+            "eagle",
+            "eagle",
+            "eagle",
+            "eagle"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 412.6
+        },
+        {
+          "domain": "LLM",
+          "target": "streamingllm",
+          "top_papers": [
+            "streamingllm",
+            "streamingllm",
+            "streamingllm",
+            "streamingllm",
+            "streamingllm"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 397.0
+        },
+        {
+          "domain": "LLM",
+          "target": "s1budget",
+          "top_papers": [
+            "s1budget",
+            "s1budget",
+            "s1budget",
+            "s1budget",
+            "s1budget"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 367.2
+        },
+        {
+          "domain": "RAG",
+          "target": "crag",
+          "top_papers": [
+            "crag",
+            "crag",
+            "crag",
+            "crag",
+            "crag"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 355.7
+        },
+        {
+          "domain": "RAG",
+          "target": "graphrag",
+          "top_papers": [
+            "graphrag",
+            "graphrag",
+            "graphrag",
+            "graphrag",
+            "graphrag"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 356.7
+        },
+        {
+          "domain": "RAG",
+          "target": "raptor",
+          "top_papers": [
+            "raptor",
+            "raptor",
+            "raptor",
+            "raptor",
+            "raptor"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 378.3
+        },
+        {
+          "domain": "RAG",
+          "target": "colbertv2",
+          "top_papers": [
+            "colbertv2",
+            "colbertv2",
+            "colbertv2",
+            "colbertv2",
+            "colbertv2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 361.8
+        },
+        {
+          "domain": "RAG",
+          "target": "bgem3",
+          "top_papers": [
+            "bgem3",
+            "bgem3",
+            "bgem3",
+            "bgem3",
+            "bgem3"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 364.9
+        },
+        {
+          "domain": "RAG",
+          "target": "memgpt",
+          "top_papers": [
+            "memgpt",
+            "memgpt",
+            "memgpt",
+            "memgpt",
+            "memgpt"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 441.5
+        },
+        {
+          "domain": "RAG",
+          "target": "adaptiverag",
+          "top_papers": [
+            "adaptiverag",
+            "adaptiverag",
+            "adaptiverag",
+            "adaptiverag",
+            "adaptiverag"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 452.5
+        },
+        {
+          "domain": "RAG",
+          "target": "amem",
+          "top_papers": [
+            "amem",
+            "amem",
+            "amem",
+            "amem",
+            "amem"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 419.0
+        },
+        {
+          "domain": "Agent",
+          "target": "agentless",
+          "top_papers": [
+            "agentless",
+            "agentless",
+            "agentless",
+            "agentless",
+            "agentless"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 352.8
+        },
+        {
+          "domain": "Agent",
+          "target": "openhands",
+          "top_papers": [
+            "openhands",
+            "openhands",
+            "openhands",
+            "openhands",
+            "openhands"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 380.4
+        },
+        {
+          "domain": "Agent",
+          "target": "got",
+          "top_papers": [
+            "got",
+            "got",
+            "got",
+            "got",
+            "got"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 353.4
+        },
+        {
+          "domain": "Agent",
+          "target": "webvoyager",
+          "top_papers": [
+            "webvoyager",
+            "webvoyager",
+            "webvoyager",
+            "webvoyager",
+            "webvoyager"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 345.9
+        },
+        {
+          "domain": "Agent",
+          "target": "uitars",
+          "top_papers": [
+            "uitars",
+            "uitars",
+            "uitars",
+            "uitars",
+            "uitars"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 370.5
+        },
+        {
+          "domain": "Agent",
+          "target": "osatlas",
+          "top_papers": [
+            "osatlas",
+            "osatlas",
+            "osatlas",
+            "osatlas",
+            "osatlas"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 345.2
+        },
+        {
+          "domain": "Agent",
+          "target": "androidworld",
+          "top_papers": [
+            "androidworld",
+            "androidworld",
+            "androidworld",
+            "androidworld",
+            "androidworld"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 333.2
+        },
+        {
+          "domain": "Agent",
+          "target": "searchr1",
+          "top_papers": [
+            "searchr1",
+            "searchr1",
+            "searchr1",
+            "searchr1",
+            "searchr1"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 337.0
+        },
+        {
+          "domain": "CV",
+          "target": "qwen2vl",
+          "top_papers": [
+            "qwen2vl",
+            "qwen2vl",
+            "qwen2vl",
+            "qwen2vl",
+            "qwen2vl"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 369.7
+        },
+        {
+          "domain": "CV",
+          "target": "internvl",
+          "top_papers": [
+            "internvl",
+            "internvl",
+            "internvl",
+            "internvl",
+            "internvl"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 383.1
+        },
+        {
+          "domain": "CV",
+          "target": "florence2",
+          "top_papers": [
+            "florence2",
+            "florence2",
+            "florence2",
+            "florence2",
+            "florence2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 340.2
+        },
+        {
+          "domain": "CV",
+          "target": "depthanythingv2",
+          "top_papers": [
+            "depthanythingv2",
+            "depthanythingv2",
+            "depthanythingv2",
+            "depthanythingv2",
+            "depthanythingv2"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 339.8
+        },
+        {
+          "domain": "CV",
+          "target": "groundedsam",
+          "top_papers": [
+            "groundedsam",
+            "groundedsam",
+            "groundedsam",
+            "groundedsam",
+            "groundedsam"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 364.1
+        },
+        {
+          "domain": "CV",
+          "target": "rtdetr",
+          "top_papers": [
+            "rtdetr",
+            "rtdetr",
+            "rtdetr",
+            "rtdetr",
+            "rtdetr"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 355.2
+        },
+        {
+          "domain": "CV",
+          "target": "cambrian1",
+          "top_papers": [
+            "cambrian1",
+            "cambrian1",
+            "cambrian1",
+            "cambrian1",
+            "cambrian1"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 362.6
+        },
+        {
+          "domain": "CV",
+          "target": "llavaonevision",
+          "top_papers": [
+            "llavaonevision",
+            "llavaonevision",
+            "llavaonevision",
+            "llavaonevision",
+            "llavaonevision"
+          ],
+          "hit1": true,
+          "hit5": true,
+          "rr": 1.0,
+          "ms": 365.2
+        }
+      ]
+    }
+  },
+  "suite3_open_topic_diversity": {
+    "n": 12,
+    "naive_avg_distinct_papers": 14.2,
+    "quota_avg_distinct_papers": 29.2,
+    "naive_family_recall_pct": 70.5,
+    "quota_family_recall_pct": 89.6,
+    "rows": [
+      {
+        "query": "对比主流视觉语言模型的动态分辨率与跨模态对齐设计",
+        "family_size": 6,
+        "naive_distinct": 13,
+        "quota_distinct": 32,
+        "naive_family_hits": 4,
+        "quota_family_hits": 6
+      },
+      {
+        "query": "对比主流检索增强生成中的树状、图状与纠错检索策略",
+        "family_size": 6,
+        "naive_distinct": 21,
+        "quota_distinct": 32,
+        "naive_family_hits": 4,
+        "quota_family_hits": 4
+      },
+      {
+        "query": "对比大模型推理加速中的投机解码与并行多头预测方法",
+        "family_size": 5,
+        "naive_distinct": 13,
+        "quota_distinct": 32,
+        "naive_family_hits": 3,
+        "quota_family_hits": 3
+      },
+      {
+        "query": "对比大模型低比特量化在权重与激活值上的不同优化思路",
+        "family_size": 4,
+        "naive_distinct": 12,
+        "quota_distinct": 32,
+        "naive_family_hits": 3,
+        "quota_family_hits": 4
+      },
+      {
+        "query": "对比软件工程自动化代码修复智能体的典型架构差异",
+        "family_size": 6,
+        "naive_distinct": 12,
+        "quota_distinct": 29,
+        "naive_family_hits": 5,
+        "quota_family_hits": 5
+      },
+      {
+        "query": "对比移动端与桌面端 GUI 视觉定位智能体的训练与评测方式",
+        "family_size": 7,
+        "naive_distinct": 6,
+        "quota_distinct": 11,
+        "naive_family_hits": 5,
+        "quota_family_hits": 7
+      },
+      {
+        "query": "对比长上下文位置编码扩展与流式 KV Cache 压缩方法",
+        "family_size": 5,
+        "naive_distinct": 14,
+        "quota_distinct": 29,
+        "naive_family_hits": 3,
+        "quota_family_hits": 4
+      },
+      {
+        "query": "对比基于偏好优化的大模型对齐算法及其无参考模型改进",
+        "family_size": 6,
+        "naive_distinct": 17,
+        "quota_distinct": 32,
+        "naive_family_hits": 5,
+        "quota_family_hits": 6
+      },
+      {
+        "query": "对比开源通用大语言模型在 MoE 稀疏路由与注意力压缩上的演进",
+        "family_size": 5,
+        "naive_distinct": 9,
+        "quota_distinct": 27,
+        "naive_family_hits": 3,
+        "quota_family_hits": 5
+      },
+      {
+        "query": "对比扩散模型架构演进与少步加速生成方法",
+        "family_size": 7,
+        "naive_distinct": 22,
+        "quota_distinct": 32,
+        "naive_family_hits": 6,
+        "quota_family_hits": 6
+      },
+      {
+        "query": "对比大模型测试时计算扩展与强化学习推理激发范式",
+        "family_size": 6,
+        "naive_distinct": 18,
+        "quota_distinct": 32,
+        "naive_family_hits": 6,
+        "quota_family_hits": 6
+      },
+      {
+        "query": "对比智能体长期记忆管理与工作流经验复用机制",
+        "family_size": 6,
+        "naive_distinct": 13,
+        "quota_distinct": 31,
+        "naive_family_hits": 2,
+        "quota_family_hits": 6
+      }
+    ]
+  },
+  "suite4_pinned_retention": {
+    "n": 16,
+    "unpinned_full_retention": 16,
+    "pinned_full_retention": 16,
+    "rows": [
+      {
+        "query": "比较 SAM、SAM 2 和 Grounded SAM 的分割能力演进",
+        "targets": [
+          "sam",
+          "sam2",
+          "groundedsam"
+        ],
+        "named": [
+          "sam",
+          "sam2",
+          "groundedsam"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 FlashAttention、FlashAttention-2 和 FlashAttention-3 的优化演进",
+        "targets": [
+          "flashattention",
+          "flashattention2",
+          "flashattention3"
+        ],
+        "named": [
+          "flashattention",
+          "flashattention2",
+          "flashattention3"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 DeepSeek-V2、DeepSeek-V3 和 DeepSeek-R1 的核心创新",
+        "targets": [
+          "deepseekv2",
+          "deepseekv3",
+          "deepseekr1"
+        ],
+        "named": [
+          "deepseekv2",
+          "deepseekv3",
+          "deepseekr1"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 Llama 2 和 Llama 3 的架构与数据差异",
+        "targets": [
+          "llama2",
+          "llama3"
+        ],
+        "named": [
+          "llama2",
+          "llama3"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 Qwen2、Qwen2.5 和 Qwen2-VL 的定位差异",
+        "targets": [
+          "qwen2",
+          "qwen25",
+          "qwen2vl"
+        ],
+        "named": [
+          "qwen2",
+          "qwen25",
+          "qwen2vl"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 LLaVA、LLaVA-1.5 和 LLaVA-OneVision 的视觉指令微调演进",
+        "targets": [
+          "llava",
+          "llava15",
+          "llavaonevision"
+        ],
+        "named": [
+          "llava",
+          "llava15",
+          "llavaonevision"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 Depth Anything 和 Depth Anything V2 的训练范式差异",
+        "targets": [
+          "depthanything",
+          "depthanythingv2"
+        ],
+        "named": [
+          "depthanything",
+          "depthanythingv2"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 GraphRAG、RAPTOR 和 HippoRAG 的结构化索引设计",
+        "targets": [
+          "graphrag",
+          "raptor",
+          "hipporag"
+        ],
+        "named": [
+          "graphrag",
+          "raptor",
+          "hipporag"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 CRAG、Self-RAG 和 Adaptive-RAG 的自适应检索决策",
+        "targets": [
+          "crag",
+          "selfrag",
+          "adaptiverag"
+        ],
+        "named": [
+          "crag",
+          "selfrag",
+          "adaptiverag"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 OpenHands、SWE-agent 和 Agentless 的代码修复路径",
+        "targets": [
+          "openhands",
+          "sweagent",
+          "agentless"
+        ],
+        "named": [
+          "openhands",
+          "sweagent",
+          "agentless"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 UI-TARS、OS-ATLAS 和 SeeClick 的 GUI 定位能力",
+        "targets": [
+          "uitars",
+          "osatlas",
+          "seeclick"
+        ],
+        "named": [
+          "uitars",
+          "osatlas",
+          "seeclick"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 vLLM 和 SGLang 在大模型服务与 KV Cache 管理上的差异",
+        "targets": [
+          "vllm",
+          "sglang"
+        ],
+        "named": [
+          "vllm",
+          "sglang"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 AWQ、GPTQ 和 SmoothQuant 的量化侧重点差异",
+        "targets": [
+          "awq",
+          "gptq",
+          "smoothquant"
+        ],
+        "named": [
+          "awq",
+          "gptq",
+          "smoothquant"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 EAGLE、Medusa 和 Speculative Decoding 的推理加速原理",
+        "targets": [
+          "eagle",
+          "medusa",
+          "speculative"
+        ],
+        "named": [
+          "eagle",
+          "medusa",
+          "speculative"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 MemGPT 和 A-MEM 的智能体长期记忆组织方式",
+        "targets": [
+          "memgpt",
+          "amem"
+        ],
+        "named": [
+          "memgpt",
+          "amem"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      },
+      {
+        "query": "比较 DINOv2、MAE 和 V-JEPA 的自监督视觉表征学习差异",
+        "targets": [
+          "dinov2",
+          "mae",
+          "vjepa"
+        ],
+        "named": [
+          "dinov2",
+          "mae",
+          "vjepa"
+        ],
+        "unpinned_retained": true,
+        "pinned_retained": true
+      }
+    ]
+  }
+}

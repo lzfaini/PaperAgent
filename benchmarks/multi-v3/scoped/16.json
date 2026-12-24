@@ -1,0 +1,147 @@
+{
+  "question": "比较 toolllm 和 toolformer 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "toolllm",
+      "cid": "toolllm:0001:77cd40274a88",
+      "quote": "we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use"
+    },
+    {
+      "pid": "toolformer",
+      "cid": "toolformer:0001:3c577cb0e159",
+      "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction."
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "toolllm",
+        "cid": "toolllm:0001:77cd40274a88",
+        "quote": "we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use",
+        "finding": "ToolLLM 通过构建包含数据、训练和评估的通用工具使用框架，并引入用于工具使用的指令微调数据集 ToolBench 来实现其核心方法。",
+        "ms": 1538
+      },
+      {
+        "pid": "toolformer",
+        "cid": "toolformer:0001:3c577cb0e159",
+        "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction.",
+        "finding": "Toolformer 的核心方法是通过训练模型来决定调用哪些 API、何时调用、传递什么参数，以及如何将结果整合到未来的令牌预测中。",
+        "ms": 2406
+      }
+    ],
+    "seconds": 2.407,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 338,
+      "output_tokens": 109,
+      "total_tokens": 447,
+      "peak_input_tokens": 170,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 170,
+          "output_tokens": 57,
+          "estimated_input_tokens": 84
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 168,
+          "output_tokens": 52,
+          "estimated_input_tokens": 85
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "ToolLLM 提出通用框架并构建 ToolBench 数据集；Toolformer 则训练模型以决定 API 调用时机、参数及结果整合方式。",
+    "seconds": 1.3009,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 322,
+      "output_tokens": 45,
+      "total_tokens": 367,
+      "peak_input_tokens": 322,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 322,
+          "output_tokens": 45,
+          "estimated_input_tokens": 265
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "ToolLLM 提出通用框架并构建 ToolBench 数据集；Toolformer 则训练模型以决定 API 调用时机、参数及结果整合方式。",
+          "quotes": [
+            {
+              "citation": "[toolllm/toolllm:0001:77cd40274a88]",
+              "quote": "we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use"
+            },
+            {
+              "citation": "[toolformer/toolformer:0001:3c577cb0e159]",
+              "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "ToolLLM 构建数据集与训练框架、Toolformer 决定调用时机及参数整合均有原文依据。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.9547735452651978,
+              "neutral": 0.013696272857487202,
+              "contradiction": 0.03153015300631523
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 29
+      }
+    },
+    "seconds": 1.2557,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 266,
+      "output_tokens": 51,
+      "total_tokens": 317,
+      "peak_input_tokens": 266,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 266,
+          "output_tokens": 51,
+          "estimated_input_tokens": 178
+        }
+      ]
+    }
+  }
+}

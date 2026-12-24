@@ -1,0 +1,2666 @@
+{
+  "baseline": {
+    "limits": {
+      "high": 40,
+      "medium": 40,
+      "low": 40
+    },
+    "weight": 0.5,
+    "hits": 40,
+    "ndcg": 0.59071,
+    "pairs": 1598
+  },
+  "selected": {
+    "limits": {
+      "high": 8,
+      "medium": 28,
+      "low": 28
+    },
+    "weight": 0.25,
+    "hits": 41,
+    "ndcg": 0.62174,
+    "pairs": 1031
+  },
+  "grid": [
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 8
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.56674,
+      "pairs": 400
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 8
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.57365,
+      "pairs": 400
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 12
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.58186,
+      "pairs": 468
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 12
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57123,
+      "pairs": 468
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 16
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.57762,
+      "pairs": 536
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 16
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57211,
+      "pairs": 536
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.57412,
+      "pairs": 604
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56524,
+      "pairs": 604
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.58047,
+      "pairs": 672
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56524,
+      "pairs": 672
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.60536,
+      "pairs": 740
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.59071,
+      "pairs": 740
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59885,
+      "pairs": 807
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58297,
+      "pairs": 807
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59361,
+      "pairs": 868
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 8,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.59071,
+      "pairs": 868
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 12
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.57063,
+      "pairs": 528
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 12
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.5635,
+      "pairs": 528
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 16
+      },
+      "weight": 0.25,
+      "hits": 36,
+      "ndcg": 0.56639,
+      "pairs": 596
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 16
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56437,
+      "pairs": 596
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 36,
+      "ndcg": 0.56289,
+      "pairs": 664
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.5575,
+      "pairs": 664
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.56924,
+      "pairs": 732
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.5575,
+      "pairs": 732
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.59412,
+      "pairs": 800
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58297,
+      "pairs": 800
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.58762,
+      "pairs": 867
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57524,
+      "pairs": 867
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.58238,
+      "pairs": 928
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 12,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58297,
+      "pairs": 928
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 16
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.57151,
+      "pairs": 656
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 16
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56488,
+      "pairs": 656
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.56801,
+      "pairs": 724
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55801,
+      "pairs": 724
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.57436,
+      "pairs": 792
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55801,
+      "pairs": 792
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59924,
+      "pairs": 860
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58348,
+      "pairs": 860
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59274,
+      "pairs": 927
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57575,
+      "pairs": 927
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.5875,
+      "pairs": 988
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 16,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58348,
+      "pairs": 988
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.56539,
+      "pairs": 784
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55801,
+      "pairs": 784
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.57174,
+      "pairs": 852
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55801,
+      "pairs": 852
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59662,
+      "pairs": 920
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58348,
+      "pairs": 920
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59012,
+      "pairs": 987
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57575,
+      "pairs": 987
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.58488,
+      "pairs": 1048
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 20,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58348,
+      "pairs": 1048
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59174,
+      "pairs": 912
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56662,
+      "pairs": 912
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.61662,
+      "pairs": 980
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.5921,
+      "pairs": 980
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.61012,
+      "pairs": 1047
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58436,
+      "pairs": 1047
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.60488,
+      "pairs": 1108
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.5921,
+      "pairs": 1108
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62174,
+      "pairs": 1031
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.5921,
+      "pairs": 1031
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61524,
+      "pairs": 1098
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58436,
+      "pairs": 1098
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61,
+      "pairs": 1159
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.5921,
+      "pairs": 1159
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61524,
+      "pairs": 1124
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58436,
+      "pairs": 1124
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61,
+      "pairs": 1185
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.5921,
+      "pairs": 1185
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61,
+      "pairs": 1195
+    },
+    {
+      "limits": {
+        "high": 8,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.5921,
+      "pairs": 1195
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 12
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.56975,
+      "pairs": 600
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 12
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.55949,
+      "pairs": 600
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 16
+      },
+      "weight": 0.25,
+      "hits": 36,
+      "ndcg": 0.56551,
+      "pairs": 668
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 16
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56037,
+      "pairs": 668
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 36,
+      "ndcg": 0.56202,
+      "pairs": 736
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.5535,
+      "pairs": 736
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.56837,
+      "pairs": 804
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.5535,
+      "pairs": 804
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.59325,
+      "pairs": 872
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57897,
+      "pairs": 872
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.58674,
+      "pairs": 939
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57123,
+      "pairs": 939
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.58151,
+      "pairs": 1000
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 12,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57897,
+      "pairs": 1000
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 16
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.57063,
+      "pairs": 728
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 16
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56088,
+      "pairs": 728
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.56713,
+      "pairs": 796
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 796
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.57348,
+      "pairs": 864
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 864
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59837,
+      "pairs": 932
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 932
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59186,
+      "pairs": 999
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57174,
+      "pairs": 999
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.58662,
+      "pairs": 1060
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 16,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 1060
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.56452,
+      "pairs": 856
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 856
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.57087,
+      "pairs": 924
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 924
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59575,
+      "pairs": 992
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 992
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.58924,
+      "pairs": 1059
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57174,
+      "pairs": 1059
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.58401,
+      "pairs": 1120
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 20,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 1120
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59087,
+      "pairs": 984
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56262,
+      "pairs": 984
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.61575,
+      "pairs": 1052
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1052
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.60924,
+      "pairs": 1119
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1119
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.60401,
+      "pairs": 1180
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1180
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62087,
+      "pairs": 1103
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1103
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61436,
+      "pairs": 1170
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1170
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.60912,
+      "pairs": 1231
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1231
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61436,
+      "pairs": 1196
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1196
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.60912,
+      "pairs": 1257
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1257
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.60912,
+      "pairs": 1267
+    },
+    {
+      "limits": {
+        "high": 12,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1267
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 16
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.57801,
+      "pairs": 800
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 16
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56088,
+      "pairs": 800
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.57452,
+      "pairs": 868
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 868
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.58087,
+      "pairs": 936
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 936
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.60575,
+      "pairs": 1004
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 1004
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59924,
+      "pairs": 1071
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57174,
+      "pairs": 1071
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59401,
+      "pairs": 1132
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 16,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 1132
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.5719,
+      "pairs": 928
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 928
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.57825,
+      "pairs": 996
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 996
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.60313,
+      "pairs": 1064
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 1064
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59662,
+      "pairs": 1131
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57174,
+      "pairs": 1131
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59139,
+      "pairs": 1192
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 20,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 1192
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59825,
+      "pairs": 1056
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56262,
+      "pairs": 1056
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.62313,
+      "pairs": 1124
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1124
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.61662,
+      "pairs": 1191
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1191
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.61139,
+      "pairs": 1252
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1252
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62825,
+      "pairs": 1175
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1175
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62174,
+      "pairs": 1242
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1242
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61651,
+      "pairs": 1303
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1303
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62174,
+      "pairs": 1268
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1268
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61651,
+      "pairs": 1329
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1329
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61651,
+      "pairs": 1339
+    },
+    {
+      "limits": {
+        "high": 16,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1339
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 20
+      },
+      "weight": 0.25,
+      "hits": 37,
+      "ndcg": 0.57416,
+      "pairs": 1000
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 20
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 1000
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 38,
+      "ndcg": 0.58051,
+      "pairs": 1068
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 36,
+      "ndcg": 0.55401,
+      "pairs": 1068
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.60539,
+      "pairs": 1136
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 1136
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59889,
+      "pairs": 1203
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 38,
+      "ndcg": 0.57174,
+      "pairs": 1203
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.59365,
+      "pairs": 1264
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 20,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.57948,
+      "pairs": 1264
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.60051,
+      "pairs": 1128
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56262,
+      "pairs": 1128
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.62539,
+      "pairs": 1196
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1196
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.61889,
+      "pairs": 1263
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1263
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.61365,
+      "pairs": 1324
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1324
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.63051,
+      "pairs": 1247
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1247
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62401,
+      "pairs": 1314
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1314
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1375
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1375
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62401,
+      "pairs": 1340
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1340
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1401
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1401
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1411
+    },
+    {
+      "limits": {
+        "high": 20,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1411
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.25,
+      "hits": 39,
+      "ndcg": 0.60051,
+      "pairs": 1200
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 24,
+        "low": 24
+      },
+      "weight": 0.5,
+      "hits": 37,
+      "ndcg": 0.56262,
+      "pairs": 1200
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.62539,
+      "pairs": 1268
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 24,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1268
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.61889,
+      "pairs": 1335
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 24,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1335
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 40,
+      "ndcg": 0.61365,
+      "pairs": 1396
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 24,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1396
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.63051,
+      "pairs": 1319
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1319
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62401,
+      "pairs": 1386
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1386
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1447
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1447
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62401,
+      "pairs": 1412
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58036,
+      "pairs": 1412
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1473
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1473
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1483
+    },
+    {
+      "limits": {
+        "high": 24,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.58809,
+      "pairs": 1483
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.63051,
+      "pairs": 1385
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 28,
+        "low": 28
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.59071,
+      "pairs": 1385
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62401,
+      "pairs": 1452
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 28,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58297,
+      "pairs": 1452
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1513
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 28,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.59071,
+      "pairs": 1513
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62401,
+      "pairs": 1478
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58297,
+      "pairs": 1478
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1539
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.59071,
+      "pairs": 1539
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1549
+    },
+    {
+      "limits": {
+        "high": 28,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.59071,
+      "pairs": 1549
+    },
+    {
+      "limits": {
+        "high": 32,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.62401,
+      "pairs": 1520
+    },
+    {
+      "limits": {
+        "high": 32,
+        "medium": 32,
+        "low": 32
+      },
+      "weight": 0.5,
+      "hits": 39,
+      "ndcg": 0.58297,
+      "pairs": 1520
+    },
+    {
+      "limits": {
+        "high": 32,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1581
+    },
+    {
+      "limits": {
+        "high": 32,
+        "medium": 32,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.59071,
+      "pairs": 1581
+    },
+    {
+      "limits": {
+        "high": 32,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1591
+    },
+    {
+      "limits": {
+        "high": 32,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.59071,
+      "pairs": 1591
+    },
+    {
+      "limits": {
+        "high": 40,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.25,
+      "hits": 41,
+      "ndcg": 0.61877,
+      "pairs": 1598
+    },
+    {
+      "limits": {
+        "high": 40,
+        "medium": 40,
+        "low": 40
+      },
+      "weight": 0.5,
+      "hits": 40,
+      "ndcg": 0.59071,
+      "pairs": 1598
+    }
+  ]
+}

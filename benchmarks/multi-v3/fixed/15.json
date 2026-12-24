@@ -1,0 +1,277 @@
+{
+  "question": "比较 anytool 和 toolformer 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "anytool",
+      "cid": "anytool:0001:bb3f34880ca8",
+      "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism"
+    },
+    {
+      "pid": "toolformer",
+      "cid": "toolformer:0001:3c577cb0e159",
+      "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction."
+    }
+  ],
+  "direct": {
+    "result": "AnyTool 提出包含 API 检索器、求解器和自反思机制的三要素架构；而 Toolformer 则训练模型直接决定调用时机、参数及结果整合方式。",
+    "seconds": 0.8632,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 247,
+      "output_tokens": 49,
+      "total_tokens": 296,
+      "peak_input_tokens": 247,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 247,
+          "output_tokens": 49,
+          "estimated_input_tokens": 157
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "anytool",
+        "cid": "anytool:0001:bb3f34880ca8",
+        "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism",
+        "finding": "AnyTool 的核心方法包含三个要素：具有层级结构的 API 检索器、用于解决用户查询的求解器以及自我反思机制。",
+        "ms": 2046
+      },
+      {
+        "pid": "toolformer",
+        "cid": "toolformer:0001:3c577cb0e159",
+        "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction.",
+        "finding": "Toolformer 的核心方法是通过训练模型来决定何时调用 API、调用哪些 API、传递什么参数，以及如何将结果整合到未来的令牌预测中。",
+        "ms": 1096
+      }
+    ],
+    "seconds": 2.0472,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 332,
+      "output_tokens": 104,
+      "total_tokens": 436,
+      "peak_input_tokens": 166,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 166,
+          "output_tokens": 53,
+          "estimated_input_tokens": 79
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 166,
+          "output_tokens": 51,
+          "estimated_input_tokens": 85
+        }
+      ]
+    }
+  },
+  "serial": {
+    "result": [
+      {
+        "pid": "anytool",
+        "cid": "anytool:0001:bb3f34880ca8",
+        "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism",
+        "finding": "AnyTool 的核心方法包含三个要素：具有层级结构的 API 检索器、用于解决用户查询的求解器以及自我反思机制。",
+        "ms": 850
+      },
+      {
+        "pid": "toolformer",
+        "cid": "toolformer:0001:3c577cb0e159",
+        "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction.",
+        "finding": "Toolformer 的核心方法是通过训练模型来决定何时调用 API、调用哪些 API、传递什么参数，以及如何将结果整合到未来的令牌预测中。",
+        "ms": 898
+      }
+    ],
+    "seconds": 1.7473,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 332,
+      "output_tokens": 104,
+      "total_tokens": 436,
+      "peak_input_tokens": 166,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 166,
+          "output_tokens": 51,
+          "estimated_input_tokens": 85
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 166,
+          "output_tokens": 53,
+          "estimated_input_tokens": 79
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "AnyTool 采用层级结构 API 检索器与求解器组合，而 Toolformer 通过训练模型直接决定调用时机、参数及结果整合方式。",
+    "seconds": 0.7729,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 313,
+      "output_tokens": 44,
+      "total_tokens": 357,
+      "peak_input_tokens": 313,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 313,
+          "output_tokens": 44,
+          "estimated_input_tokens": 264
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "AnyTool 采用层级结构 API 检索器与求解器组合，而 Toolformer 通过训练模型直接决定调用时机、参数及结果整合方式。",
+          "quotes": [
+            {
+              "citation": "[anytool/anytool:0001:bb3f34880ca8]",
+              "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism"
+            },
+            {
+              "citation": "[toolformer/toolformer:0001:3c577cb0e159]",
+              "quote": "We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction."
+            }
+          ],
+          "errors": [],
+          "supported": false,
+          "reason": "子句‘层级结构 API 检索器与求解器组合’有依据，但‘直接决定调用时机、参数及结果整合方式’中‘直接’一词缺乏原文支持。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 1.22,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 263,
+      "output_tokens": 68,
+      "total_tokens": 331,
+      "peak_input_tokens": 263,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 263,
+          "output_tokens": 68,
+          "estimated_input_tokens": 187
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 1487,
+    "output_tokens": 369,
+    "total_tokens": 1856,
+    "peak_input_tokens": 313,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 247,
+        "output_tokens": 49,
+        "estimated_input_tokens": 157
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 166,
+        "output_tokens": 53,
+        "estimated_input_tokens": 79
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 166,
+        "output_tokens": 51,
+        "estimated_input_tokens": 85
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 166,
+        "output_tokens": 51,
+        "estimated_input_tokens": 85
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 166,
+        "output_tokens": 53,
+        "estimated_input_tokens": 79
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 313,
+        "output_tokens": 44,
+        "estimated_input_tokens": 264
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 263,
+        "output_tokens": 68,
+        "estimated_input_tokens": 187
+      }
+    ]
+  }
+}

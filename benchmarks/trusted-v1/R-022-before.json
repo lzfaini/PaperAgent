@@ -1,0 +1,160 @@
+{
+  "id": "R-022",
+  "version": "before",
+  "question": "Self-RAG 在推理时如何决定是否需要检索？",
+  "model": "qwen/qwen3.7-plus",
+  "seconds": 37.87,
+  "trace": "turn-0000-de0ce1c1",
+  "action": "answer",
+  "status": "ok",
+  "usage": {
+    "call_count": 5,
+    "reported_calls": 5,
+    "failed_calls": 0,
+    "input_tokens": 8687,
+    "output_tokens": 1198,
+    "total_tokens": 9885,
+    "peak_input_tokens": 2517,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 566,
+        "output_tokens": 85,
+        "estimated_input_tokens": 731,
+        "status": "completed",
+        "started_at": "2026-12-16T03:26:32.031225+00:00",
+        "ended_at": "2026-12-16T03:26:34.995414+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1526,
+        "output_tokens": 166,
+        "estimated_input_tokens": 1988,
+        "status": "completed",
+        "started_at": "2026-12-16T03:26:34.996071+00:00",
+        "ended_at": "2026-12-16T03:26:38.746074+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2517,
+        "output_tokens": 551,
+        "estimated_input_tokens": 2489,
+        "status": "completed",
+        "started_at": "2026-12-16T03:26:54.568920+00:00",
+        "ended_at": "2026-12-16T03:27:04.133667+00:00"
+      },
+      {
+        "stage": "Generate",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1795,
+        "output_tokens": 264,
+        "estimated_input_tokens": 2151,
+        "status": "completed",
+        "started_at": "2026-12-16T03:27:04.137879+00:00",
+        "ended_at": "2026-12-16T03:27:09.605804+00:00"
+      },
+      {
+        "stage": "Grounding",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2283,
+        "output_tokens": 132,
+        "estimated_input_tokens": 2593,
+        "status": "completed",
+        "started_at": "2026-12-16T03:27:09.607579+00:00",
+        "ended_at": "2026-12-16T03:27:13.001363+00:00"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "tool": "search_papers",
+      "cache_hit": false,
+      "new_chunks": 5,
+      "suppressed": 0,
+      "ms": 12632,
+      "status": "ok",
+      "ids": [
+        "selfrag:0016:6f140ed27a9d",
+        "selfrag:0014:9e4625710596",
+        "selfrag:0027:fef9ca7b5f7f",
+        "selfrag:0015:d2112b71ebaa",
+        "selfrag:0017:f43d23580e1b"
+      ]
+    }
+  ],
+  "answer": "Self-RAG 在推理过程中，通过让生成模型针对每个输入 $x$ 和已生成的前文 $y_{<t}$ 预测一个特殊的“检索令牌”（Retrieve token）来评估检索的效用，从而决定是否需要检索 [1]。\n\n如果模型预测不需要检索（即 Retrieve == No），它将像标准语言模型一样直接预测下一个输出片段 [1]。\n\n如果模型预测需要检索（即 Retrieve == Yes），则会调用检索器获取相关文本段落，并随后生成评论令牌来评估检索结果的相关性、支持度以及最终响应的实用性 [1]。\n\n此外，Self-RAG 还支持通过设定阈值来进行自适应检索控制：如果生成“Retrieve = Yes”令牌的归一化概率超过指定阈值 $t$，则触发检索，这使得模型可以根据任务需求（如事实准确性或开放性创作）动态调整检索频率 [1]。\n\n参考文献\n[1] Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection；ICLR 2024；2024-05；https://proceedings.iclr.cc/paper_files/paper/2024/hash/25f7be9694d7b32d5cc670927b8091e1-Abstract-Conference.html",
+  "citations": [
+    "selfrag:0015:d2112b71ebaa",
+    "selfrag:0016:6f140ed27a9d",
+    "selfrag:0017:f43d23580e1b",
+    "selfrag:0027:fef9ca7b5f7f"
+  ],
+  "gold": [
+    "selfrag:0015:d2112b71ebaa"
+  ],
+  "reflect": [
+    {
+      "harness": true,
+      "suppressed": 0,
+      "prefetch": true,
+      "stop_reason": "supported"
+    }
+  ],
+  "issues": [],
+  "decision": [
+    "The passages explicitly describe that Self-RAG decides whether retrieval is needed by predicting a special 'Retrieve' token based on the input and preceding generation. If the token indicates 'Yes', retrieval is performed; if 'No', the model generates the next segment directly. An alternative threshold-based method is also mentioned."
+  ],
+  "cited_text": {
+    "selfrag:0015:d2112b71ebaa": "ens. These reflection tokens (Table 1) signal the need for retrieval or confirm the output’s relevance, support, or completeness. In contrast, common RAG approaches retrieve passages indiscriminately, without ensuring complete support from cited sources. 3.1 PROBLEM FORMALIZATION AND OVERVIEW Formally, given input x, we train M to sequentially generate textual outputs y consisting of multiple segments y = [y1, . . . , yT ], where yt indicates a sequence of tokens for the t-th segment.2 Generated tokens in yt include text from the original vocabulary as well as the reflection tokens (Table 1). Inference overview. Figure 1 and Algorithm 1 present an overview of SELF-RAG at inference. For every x and preceding generation y<t, the model decodes a retrieval token to evaluate the utility of retrieval. If retrieval is not required, the model predicts the next output segment, as it does in a standard LM. If retrieval is needed, the model generates: a critique token to evaluate the retrieved pa",
+    "selfrag:0016:6f140ed27a9d": "ieval. If retrieval is not required, the model predicts the next output segment, as it does in a standard LM. If retrieval is needed, the model generates: a critique token to evaluate the retrieved passage’s relevance, the next response segment, and a critique token to evaluate if the information in the response segment is supported by the passage. Finally, a new critique token evaluates the overall utility of the response.3 To generate each segment, SELF-RAG processes multiple passages in parallel and uses its own generated reflection tokens to enforce soft constraints (Section 3.3) or hard control 2In this paper, we treat one sentence as a segment in our experiments, but our framework is applicable to any segment unit (i.e., sub-sentence). 3We follow Liu et al. (2023a) in using a “perceived” utility value that is independent of retrieved passages. 3 Published as a conference paper at ICLR 2024 Algorithm 1 SELF-RAG Inference Require: Generator LM M, Retriever R, Large-scale passage co",
+    "selfrag:0017:f43d23580e1b": "ved” utility value that is independent of retrieved passages. 3 Published as a conference paper at ICLR 2024 Algorithm 1 SELF-RAG Inference Require: Generator LM M, Retriever R, Large-scale passage collections {d1, . . . , dN} 1: Input: input prompt x and preceding generation y<t, Output: next output segment yt 2: M predicts Retrieve given (x, y<t) 3: if Retrieve == Yes then 4: Retrieve relevant text passages D using R given (x, yt−1) ▷Retrieve 5: M predicts ISREL given x, d and yt given x, d, y<t for each d ∈D ▷Generate 6: M predicts ISSUP and ISUSE given x, yt, d for each d ∈D ▷Critique 7: Rank yt based on ISREL , ISSUP , ISUSE ▷Detailed in Section 3.3 8: else if Retrieve == No then 9: Mgen predicts yt given x ▷Generate 10: Mgen predicts ISUSE given x, yt ▷Critique (Algorithm 1) over the generated task output. For instance, in Figure 1 (right), the retrieved passages d1 is selected at the first time step since d2 does not provide direct evidence ( ISREL is Irrelevant) and d3 output i",
+    "selfrag:0027:fef9ca7b5f7f": "te its own output makes SELF-RAG controllable during the inference phase, enabling it to tailor its behavior to diverse task requirements. For tasks demanding factual accuracy (Min et al., 2023), we aim for the model to retrieve passages more frequently to ensure that the output aligns closely with the available evidence. Conversely, in more open-ended tasks, like composing a personal experience essay, the emphasis shifts towards retrieving less and prioritizing the overall creativity or utility score. In this section, we describe approaches to enforce control to meet these distinct objectives during the inference process. Adaptive retrieval with threshold. SELF-RAG dynamically decides when to retrieve text passages by predicting Retrieve . Alternatively, our framework allows a threshold to be set. Specifically, if the prob- 5 Published as a conference paper at ICLR 2024 ability of generating the Retrieve =Yes token normalized over all output tokens in Retrieve surpasses a designated t"
+  },
+  "reference": "对于每个输入及此前生成的文本，模型会解码一个检索标记来评估检索的效用；若不需要检索，模型就像标准语言模型一样预测下一段输出。",
+  "quote": "For every x and preceding generation y<t, the model decodes a retrieval token to evaluate the utility of retrieval. If retrieval is not required, the model predicts the next output segment, as it does in a standard LM.",
+  "audits": [
+    {
+      "action": "answer",
+      "claims": [
+        {
+          "id": 1,
+          "text": "Self-RAG 在推理过程中，通过让生成模型针对每个输入 $x$ 和已生成的前文 $y_{<t}$ 预测一个特殊的“检索令牌”（Retrieve token）来评估检索的效用，从而决定是否需要检索 [selfrag/selfrag:0015:d2112b71ebaa]。",
+          "kind": "paper",
+          "supported": true,
+          "reason": ""
+        },
+        {
+          "id": 2,
+          "text": "如果模型预测不需要检索（即 Retrieve == No），它将像标准语言模型一样直接预测下一个输出片段 [selfrag/selfrag:0016:6f140ed27a9d]。",
+          "kind": "paper",
+          "supported": true,
+          "reason": ""
+        },
+        {
+          "id": 3,
+          "text": "如果模型预测需要检索（即 Retrieve == Yes），则会调用检索器获取相关文本段落，并随后生成评论令牌来评估检索结果的相关性、支持度以及最终响应的实用性 [selfrag/selfrag:0017:f43d23580e1b]。",
+          "kind": "paper",
+          "supported": true,
+          "reason": ""
+        },
+        {
+          "id": 4,
+          "text": "此外，Self-RAG 还支持通过设定阈值来进行自适应检索控制：如果生成“Retrieve = Yes”令牌的归一化概率超过指定阈值 $t$，则触发检索，这使得模型可以根据任务需求（如事实准确性或开放性创作）动态调整检索频率 [selfrag/selfrag:0027:fef9ca7b5f7f]。",
+          "kind": "paper",
+          "supported": true,
+          "reason": ""
+        }
+      ],
+      "all_claims_covered": true,
+      "valid": true,
+      "errors": [],
+      "failure_type": null,
+      "parse_attempts": 1,
+      "method": "model_support_audit"
+    }
+  ]
+}

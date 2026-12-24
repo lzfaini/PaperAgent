@@ -1,0 +1,103 @@
+{
+  "state": {
+    "position": 4,
+    "final": 1
+  },
+  "decision": {
+    "sufficient": false,
+    "action": "partial_answer",
+    "missing_information": "两篇论文在利用外部信息的具体机制上的详细对比（例如 Self-RAG 的检索过程与 Toolformer 的工具调用过程的直接比较）以及各自方法的具体差异细节未完全覆盖。",
+    "rewritten_query": "",
+    "sparse_query_en": "",
+    "reason": "Self-RAG 通过生成特殊的反射令牌（reflection tokens）来自主决定是否需要检索以及评估生成质量，而 Toolformer 则通过自监督微调让模型学会调用外部工具（如搜索、计算器）。两者都利用外部信息，但 Self-RAG 侧重于检索和内部反思，Toolformer 侧重于工具调用。",
+    "answerable_information": "Self-RAG 使用反射令牌来指示是否需要检索或评估生成质量；Toolformer 通过自监督方式学习调用外部 API 工具。",
+    "source": "evidence_loop",
+    "evidence_ids": [
+      "selfrag:0014:9e4625710596",
+      "toolformer:0048:509fbadbafdd"
+    ]
+  },
+  "meta": {
+    "harness": true,
+    "suppressed": 3,
+    "prefetch": false,
+    "isolated_decision": true,
+    "available_ids": [
+      "selfrag:0014:9e4625710596",
+      "selfrag:0004:6b66557d0f52",
+      "selfrag:0001:7eb0c351270e",
+      "selfrag:0049:a88bf32e470e",
+      "selfrag:0003:da57861868b4",
+      "toolformer:0048:509fbadbafdd",
+      "toolformer:0001:3c577cb0e159",
+      "memorysurvey:0072:8678b7c7d844",
+      "toolformer:0045:a64976c39837",
+      "toolformer:0037:c84a60782753",
+      "selfrag:0005:3616a62906b7",
+      "selfrag:0013:32a49b382aa9",
+      "selfrag:0015:d2112b71ebaa"
+    ],
+    "stop_reason": "partial_answer"
+  },
+  "selected": [
+    "selfrag",
+    "toolformer"
+  ],
+  "calls": [
+    {
+      "stage": "Evidence",
+      "model": "qwen3.5:4b",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_input_tokens": 908,
+      "status": "completed",
+      "started_at": "2026-12-16T12:57:05.733574+00:00",
+      "attempt": 1,
+      "ended_at": "2026-12-16T12:57:05.733595+00:00"
+    },
+    {
+      "stage": "Evidence",
+      "model": "qwen3.5:4b",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_input_tokens": 2467,
+      "status": "completed",
+      "started_at": "2026-12-16T12:57:05.735072+00:00",
+      "attempt": 1,
+      "ended_at": "2026-12-16T12:57:05.735086+00:00"
+    },
+    {
+      "stage": "Evidence",
+      "model": "qwen3.5:4b",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_input_tokens": 3891,
+      "status": "completed",
+      "started_at": "2026-12-16T12:57:05.736264+00:00",
+      "attempt": 1,
+      "ended_at": "2026-12-16T12:57:05.736271+00:00"
+    },
+    {
+      "stage": "Evidence",
+      "model": "qwen3.5:4b",
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "estimated_input_tokens": 4277,
+      "status": "completed",
+      "started_at": "2026-12-16T12:57:05.737384+00:00",
+      "attempt": 1,
+      "ended_at": "2026-12-16T12:57:05.737393+00:00"
+    },
+    {
+      "stage": "EvidenceDecision",
+      "model": "qwen3.5:4b",
+      "input_tokens": 3237,
+      "output_tokens": 199,
+      "estimated_input_tokens": 3686,
+      "status": "completed",
+      "started_at": "2026-12-16T12:57:05.743091+00:00",
+      "attempt": 1,
+      "ended_at": "2026-12-16T12:57:09.334278+00:00"
+    }
+  ]
+}

@@ -1,0 +1,238 @@
+{
+  "question": "比较 webarena 和 agentboard 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "webarena",
+      "cid": "webarena:0001:20ce943e80ca",
+      "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+    },
+    {
+      "pid": "agentboard",
+      "cid": "agentboard:0001:24b8f190aea8",
+      "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+    }
+  ],
+  "serial": {
+    "result": [
+      null,
+      null
+    ],
+    "seconds": 1.5811,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 315,
+      "output_tokens": 78,
+      "total_tokens": 393,
+      "peak_input_tokens": 162,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 162,
+          "output_tokens": 38,
+          "estimated_input_tokens": 76
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 153,
+          "output_tokens": 40,
+          "estimated_input_tokens": 73
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      null,
+      null
+    ],
+    "seconds": 1.6137,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 315,
+      "output_tokens": 78,
+      "total_tokens": 393,
+      "peak_input_tokens": 162,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 153,
+          "output_tokens": 40,
+          "estimated_input_tokens": 73
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 162,
+          "output_tokens": 38,
+          "estimated_input_tokens": 76
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "",
+    "seconds": 0.0,
+    "usage": {
+      "call_count": 0,
+      "reported_calls": 0,
+      "failed_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "peak_input_tokens": 0,
+      "peak_input_estimated": false,
+      "calls": []
+    }
+  },
+  "direct": {
+    "result": "WebArena 构建高保真且可复现的网页任务环境，而 AgentBoard 提供针对大语言模型代理分析评估的综合基准与开源框架。",
+    "seconds": 0.7694,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 229,
+      "output_tokens": 45,
+      "total_tokens": 274,
+      "peak_input_tokens": 229,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 229,
+          "output_tokens": 45,
+          "estimated_input_tokens": 143
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "",
+          "quotes": [
+            {
+              "citation": "[webarena/webarena:0001:20ce943e80ca]",
+              "quote": "In this paper, we build an environment for language-guided agents that is highly realistic and reproducible. Specifically, we focus on agents that perform tasks on the web"
+            },
+            {
+              "citation": "[agentboard/agentboard:0001:24b8f190aea8]",
+              "quote": "we introduce AGENTBOARD, a pioneering comprehensive benchmark and accompanied open-source evaluation framework tailored to analytical evaluation of LLM agents"
+            }
+          ],
+          "errors": [
+            "invalid_text"
+          ],
+          "supported": false,
+          "reason": "引文仅提及构建环境及框架，未包含子句、限定条件、归属或比较关系的具体描述。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 0.8278,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 212,
+      "output_tokens": 40,
+      "total_tokens": 252,
+      "peak_input_tokens": 212,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 212,
+          "output_tokens": 40,
+          "estimated_input_tokens": 124
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 1071,
+    "output_tokens": 241,
+    "total_tokens": 1312,
+    "peak_input_tokens": 229,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 162,
+        "output_tokens": 38,
+        "estimated_input_tokens": 76
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 153,
+        "output_tokens": 40,
+        "estimated_input_tokens": 73
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 153,
+        "output_tokens": 40,
+        "estimated_input_tokens": 73
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 162,
+        "output_tokens": 38,
+        "estimated_input_tokens": 76
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 229,
+        "output_tokens": 45,
+        "estimated_input_tokens": 143
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 212,
+        "output_tokens": 40,
+        "estimated_input_tokens": 124
+      }
+    ]
+  }
+}

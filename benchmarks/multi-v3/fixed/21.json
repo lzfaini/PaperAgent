@@ -1,0 +1,250 @@
+{
+  "question": "比较 longbench 和 promptbench 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "longbench",
+      "cid": "longbench:0001:dae072cd1ce8",
+      "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding"
+    },
+    {
+      "pid": "promptbench",
+      "cid": "promptbench:0001:90ca663e5f74",
+      "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+    }
+  ],
+  "direct": {
+    "result": "LongBench 首创双语多任务长上下文理解基准以进行严谨评估，而 PromptBench 提供了一套易于扩展的统一库来评估大语言模型。",
+    "seconds": 0.7955,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 228,
+      "output_tokens": 45,
+      "total_tokens": 273,
+      "peak_input_tokens": 228,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 228,
+          "output_tokens": 45,
+          "estimated_input_tokens": 140
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "longbench",
+        "cid": "longbench:0001:dae072cd1ce8",
+        "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding",
+        "finding": "LongBench 是首个用于长上下文理解的英双语多任务基准测试，旨在更严谨地评估长上下文理解能力。",
+        "ms": 831
+      },
+      null
+    ],
+    "seconds": 1.6917,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 315,
+      "output_tokens": 87,
+      "total_tokens": 402,
+      "peak_input_tokens": 159,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 156,
+          "output_tokens": 44,
+          "estimated_input_tokens": 75
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 159,
+          "output_tokens": 43,
+          "estimated_input_tokens": 72
+        }
+      ]
+    }
+  },
+  "serial": {
+    "result": [
+      {
+        "pid": "longbench",
+        "cid": "longbench:0001:dae072cd1ce8",
+        "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding",
+        "finding": "LongBench 是首个用于长上下文理解的英双语多任务基准测试，旨在更严谨地评估长上下文理解能力。",
+        "ms": 785
+      },
+      null
+    ],
+    "seconds": 1.7581,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 315,
+      "output_tokens": 87,
+      "total_tokens": 402,
+      "peak_input_tokens": 159,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 156,
+          "output_tokens": 44,
+          "estimated_input_tokens": 75
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 159,
+          "output_tokens": 43,
+          "estimated_input_tokens": 72
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "",
+    "seconds": 0.0,
+    "usage": {
+      "call_count": 0,
+      "reported_calls": 0,
+      "failed_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "peak_input_tokens": 0,
+      "peak_input_estimated": false,
+      "calls": []
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "",
+          "quotes": [
+            {
+              "citation": "[longbench/longbench:0001:dae072cd1ce8]",
+              "quote": "we introduce LongBench, the first bilingual, multi-task benchmark for long context understanding, enabling a more rigorous evaluation of long context understanding"
+            },
+            {
+              "citation": "[promptbench/promptbench:0001:90ca663e5f74]",
+              "quote": "we introduce PromptBench, a unified library to evaluate LLMs. It consists of several key components that can be easily used and extended by researchers"
+            }
+          ],
+          "errors": [
+            "invalid_text"
+          ],
+          "supported": false,
+          "reason": "引文仅提及 LongBench 和 PromptBench 的引入，未包含任何具体子句、限定条件、归属或比较关系的明文依据。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 1.245,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 212,
+      "output_tokens": 57,
+      "total_tokens": 269,
+      "peak_input_tokens": 212,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 212,
+          "output_tokens": 57,
+          "estimated_input_tokens": 121
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 1070,
+    "output_tokens": 276,
+    "total_tokens": 1346,
+    "peak_input_tokens": 228,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 228,
+        "output_tokens": 45,
+        "estimated_input_tokens": 140
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 156,
+        "output_tokens": 44,
+        "estimated_input_tokens": 75
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 159,
+        "output_tokens": 43,
+        "estimated_input_tokens": 72
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 156,
+        "output_tokens": 44,
+        "estimated_input_tokens": 75
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 159,
+        "output_tokens": 43,
+        "estimated_input_tokens": 72
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 212,
+        "output_tokens": 57,
+        "estimated_input_tokens": 121
+      }
+    ]
+  }
+}

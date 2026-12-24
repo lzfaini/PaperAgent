@@ -1,0 +1,286 @@
+{
+  "question": "比较 selfrag 和 reflexion 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "selfrag",
+      "cid": "selfrag:0001:7eb0c351270e",
+      "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection."
+    },
+    {
+      "pid": "reflexion",
+      "cid": "reflexion:0001:ec12c97af578",
+      "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback."
+    }
+  ],
+  "direct": {
+    "result": "Self-RAG 通过检索增强生成提升模型质量与事实性，而 Reflexion 则利用语言反馈强化智能体而非更新权重。",
+    "seconds": 0.7088,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 234,
+      "output_tokens": 41,
+      "total_tokens": 275,
+      "peak_input_tokens": 234,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 234,
+          "output_tokens": 41,
+          "estimated_input_tokens": 137
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "selfrag",
+        "cid": "selfrag:0001:7eb0c351270e",
+        "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection.",
+        "finding": "Self-RAG 通过检索和自反思来增强语言模型的质量和事实性。",
+        "ms": 1566
+      },
+      {
+        "pid": "reflexion",
+        "cid": "reflexion:0001:ec12c97af578",
+        "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback.",
+        "finding": "Reflexion 的核心方法是通过语言反馈来强化语言智能体，而不是通过更新权重。",
+        "ms": 804
+      }
+    ],
+    "seconds": 1.5664,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 318,
+      "output_tokens": 81,
+      "total_tokens": 399,
+      "peak_input_tokens": 165,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 153,
+          "output_tokens": 42,
+          "estimated_input_tokens": 67
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 165,
+          "output_tokens": 39,
+          "estimated_input_tokens": 78
+        }
+      ]
+    }
+  },
+  "serial": {
+    "result": [
+      {
+        "pid": "selfrag",
+        "cid": "selfrag:0001:7eb0c351270e",
+        "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection.",
+        "finding": "Self-RAG 通过检索和自反思来增强语言模型的质量和事实性。",
+        "ms": 712
+      },
+      {
+        "pid": "reflexion",
+        "cid": "reflexion:0001:ec12c97af578",
+        "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback.",
+        "finding": "Reflexion 的核心方法是通过语言反馈来强化语言智能体，而不是通过更新权重。",
+        "ms": 791
+      }
+    ],
+    "seconds": 1.5035,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 318,
+      "output_tokens": 81,
+      "total_tokens": 399,
+      "peak_input_tokens": 165,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 165,
+          "output_tokens": 39,
+          "estimated_input_tokens": 78
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 153,
+          "output_tokens": 42,
+          "estimated_input_tokens": 67
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "Self-RAG 利用检索与自反思提升模型质量及事实性；Reflexion 则通过语言反馈强化智能体而非更新权重。",
+    "seconds": 0.725,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 277,
+      "output_tokens": 42,
+      "total_tokens": 319,
+      "peak_input_tokens": 277,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 277,
+          "output_tokens": 42,
+          "estimated_input_tokens": 200
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "Self-RAG 利用检索与自反思提升模型质量及事实性；Reflexion 则通过语言反馈强化智能体而非更新权重。",
+          "quotes": [
+            {
+              "citation": "[selfrag/selfrag:0001:7eb0c351270e]",
+              "quote": "We introduce a new framework called Self-Reflective Retrieval-Augmented Generation (SELF-RAG) that enhances an LM’s quality and factuality through retrieval and self-reflection."
+            },
+            {
+              "citation": "[reflexion/reflexion:0001:ec12c97af578]",
+              "quote": "We propose Reflexion, a novel framework to reinforce language agents not by updating weights, but instead through linguistic feedback."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "Self-RAG 提升质量与事实性有依据；Reflexion 强化智能体而非更新权重有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.2819976806640625,
+              "neutral": 0.45312386751174927,
+              "contradiction": 0.2648784816265106
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 16
+      }
+    },
+    "seconds": 1.0738,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 247,
+      "output_tokens": 53,
+      "total_tokens": 300,
+      "peak_input_tokens": 247,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 247,
+          "output_tokens": 53,
+          "estimated_input_tokens": 162
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 7,
+    "failed_calls": 0,
+    "input_tokens": 1394,
+    "output_tokens": 298,
+    "total_tokens": 1692,
+    "peak_input_tokens": 277,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 234,
+        "output_tokens": 41,
+        "estimated_input_tokens": 137
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 153,
+        "output_tokens": 42,
+        "estimated_input_tokens": 67
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 165,
+        "output_tokens": 39,
+        "estimated_input_tokens": 78
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 165,
+        "output_tokens": 39,
+        "estimated_input_tokens": 78
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 153,
+        "output_tokens": 42,
+        "estimated_input_tokens": 67
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 277,
+        "output_tokens": 42,
+        "estimated_input_tokens": 200
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 247,
+        "output_tokens": 53,
+        "estimated_input_tokens": 162
+      }
+    ]
+  }
+}

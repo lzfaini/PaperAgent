@@ -1,0 +1,250 @@
+{
+  "question": "比较 anytool 和 toolllm 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "anytool",
+      "cid": "anytool:0001:bb3f34880ca8",
+      "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism"
+    },
+    {
+      "pid": "toolllm",
+      "cid": "toolllm:0001:77cd40274a88",
+      "quote": "we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use"
+    }
+  ],
+  "serial": {
+    "result": [
+      {
+        "pid": "anytool",
+        "cid": "anytool:0001:bb3f34880ca8",
+        "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism",
+        "finding": "AnyTool 的核心方法包含三个要素：具有层级结构的 API 检索器、用于解决用户查询的求解器以及自我反思机制。",
+        "ms": 956
+      },
+      null
+    ],
+    "seconds": 1.7862,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 335,
+      "output_tokens": 91,
+      "total_tokens": 426,
+      "peak_input_tokens": 168,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 167,
+          "output_tokens": 51,
+          "estimated_input_tokens": 84
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 168,
+          "output_tokens": 40,
+          "estimated_input_tokens": 78
+        }
+      ]
+    }
+  },
+  "parallel": {
+    "result": [
+      {
+        "pid": "anytool",
+        "cid": "anytool:0001:bb3f34880ca8",
+        "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism",
+        "finding": "AnyTool 的核心方法包含三个要素：具有层级结构的 API 检索器、用于解决用户查询的求解器以及自我反思机制。",
+        "ms": 1695
+      },
+      null
+    ],
+    "seconds": 1.6958,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 335,
+      "output_tokens": 91,
+      "total_tokens": 426,
+      "peak_input_tokens": 168,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 168,
+          "output_tokens": 40,
+          "estimated_input_tokens": 78
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 167,
+          "output_tokens": 51,
+          "estimated_input_tokens": 84
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "",
+    "seconds": 0.0,
+    "usage": {
+      "call_count": 0,
+      "reported_calls": 0,
+      "failed_calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0,
+      "peak_input_tokens": 0,
+      "peak_input_estimated": false,
+      "calls": []
+    }
+  },
+  "direct": {
+    "result": "AnyTool 提出包含 API 检索器、求解器和自反思机制的三要素框架；ToolLLM 则构建了涵盖数据构建、模型训练与评估的工具使用框架，并发布了 ToolBench 指令微调数据集。",
+    "seconds": 0.9399,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 250,
+      "output_tokens": 59,
+      "total_tokens": 309,
+      "peak_input_tokens": 250,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 250,
+          "output_tokens": 59,
+          "estimated_input_tokens": 155
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "",
+          "quotes": [
+            {
+              "citation": "[anytool/anytool:0001:bb3f34880ca8]",
+              "quote": "AnyTool primarily incorporates three elements: an API retriever with a hierarchical structure, a solver aimed at resolving user queries using a selected set of API candidates, and a self-reflection mechanism"
+            },
+            {
+              "citation": "[toolllm/toolllm:0001:77cd40274a88]",
+              "quote": "we introduce ToolLLM, a general tool-use framework encompassing data construction, model training, and evaluation. We first present ToolBench, an instruction-tuning dataset for tool use"
+            }
+          ],
+          "errors": [
+            "invalid_text"
+          ],
+          "supported": false,
+          "reason": "子句、限定条件、归属和比较关系均无明文依据，无法通过。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 0,
+        "blocked": 0,
+        "ms": 0
+      }
+    },
+    "seconds": 1.031,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 232,
+      "output_tokens": 43,
+      "total_tokens": 275,
+      "peak_input_tokens": 232,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 232,
+          "output_tokens": 43,
+          "estimated_input_tokens": 138
+        }
+      ]
+    }
+  },
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 1152,
+    "output_tokens": 284,
+    "total_tokens": 1436,
+    "peak_input_tokens": 250,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 167,
+        "output_tokens": 51,
+        "estimated_input_tokens": 84
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 168,
+        "output_tokens": 40,
+        "estimated_input_tokens": 78
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 168,
+        "output_tokens": 40,
+        "estimated_input_tokens": 78
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 167,
+        "output_tokens": 51,
+        "estimated_input_tokens": 84
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 250,
+        "output_tokens": 59,
+        "estimated_input_tokens": 155
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 232,
+        "output_tokens": 43,
+        "estimated_input_tokens": 138
+      }
+    ]
+  }
+}

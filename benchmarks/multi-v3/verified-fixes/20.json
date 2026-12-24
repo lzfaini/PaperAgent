@@ -1,0 +1,150 @@
+{
+  "question": "比较 longmemeval 和 memorysurvey 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "longmemeval",
+      "cid": "longmemeval:0001:6c6523429f53",
+      "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention."
+    },
+    {
+      "pid": "memorysurvey",
+      "cid": "memorysurvey:0016:95a4664744cf",
+      "quote": "we discuss three key problems including: (1) what is the memory of LLM-based agents? (2) why do we need the memory in LLM-based agents? and (3) how to implement and evaluate the memory in LLM-based agents?"
+    }
+  ],
+  "scoped_reading": true,
+  "parallel": {
+    "result": [
+      {
+        "pid": "longmemeval",
+        "cid": "longmemeval:0001:6c6523429f53",
+        "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention.",
+        "finding": "LONGMEMEVAL 是一个用于评估聊天助手五项核心长期记忆能力（信息提取、多会话推理、时间推理、知识更新和克制）的综合基准。",
+        "ms": 2123
+      },
+      {
+        "pid": "memorysurvey",
+        "cid": "memorysurvey:0016:95a4664744cf",
+        "quote": "we discuss three key problems including: (1) what is the memory of LLM-based agents? (2) why do we need the memory in LLM-based agents? and (3) how to implement and evaluate the memory in LLM-based agents?",
+        "finding": "该段落指出论文将讨论三个关键问题：LLM 代理的记忆是什么、为什么需要它以及如何实现和评估它，这构成了论文的核心研究框架。",
+        "ms": 1108
+      }
+    ],
+    "seconds": 2.1239,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 450,
+      "output_tokens": 111,
+      "total_tokens": 561,
+      "peak_input_tokens": 229,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 229,
+          "output_tokens": 55,
+          "estimated_input_tokens": 123
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 221,
+          "output_tokens": 56,
+          "estimated_input_tokens": 130
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "LONGMEMEVAL 提出五项核心记忆能力的综合基准以评估聊天助手，而 memorysurvey 则围绕 LLM 代理记忆的定义、必要性及实现评估三个关键问题进行讨论。",
+    "seconds": 0.831,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 346,
+      "output_tokens": 50,
+      "total_tokens": 396,
+      "peak_input_tokens": 346,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 346,
+          "output_tokens": 50,
+          "estimated_input_tokens": 291
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "LONGMEMEVAL 提出五项核心记忆能力的综合基准以评估聊天助手，而 memorysurvey 则围绕 LLM 代理记忆的定义、必要性及实现评估三个关键问题进行讨论。",
+          "quotes": [
+            {
+              "citation": "[longmemeval/longmemeval:0001:6c6523429f53]",
+              "quote": "We introduce LONGMEMEVAL, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention."
+            },
+            {
+              "citation": "[memorysurvey/memorysurvey:0016:95a4664744cf]",
+              "quote": "we discuss three key problems including: (1) what is the memory of LLM-based agents? (2) why do we need the memory in LLM-based agents? and (3) how to implement and evaluate the memory in LLM-based agents?"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "LONGMEMEVAL 五项能力与 memorysurvey 三个问题均有原文直接对应，子句、限定条件及比较关系均成立。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.9251145720481873,
+              "neutral": 0.05918383225798607,
+              "contradiction": 0.01570158265531063
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "advisory": 0,
+        "multi_quote_guard": false,
+        "ms": 87
+      }
+    },
+    "seconds": 1.0352,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 293,
+      "output_tokens": 46,
+      "total_tokens": 339,
+      "peak_input_tokens": 293,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 293,
+          "output_tokens": 46,
+          "estimated_input_tokens": 215
+        }
+      ]
+    }
+  }
+}

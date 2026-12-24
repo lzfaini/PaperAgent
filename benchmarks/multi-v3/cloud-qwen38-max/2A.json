@@ -1,0 +1,269 @@
+{
+  "arm": "A",
+  "question": "比较 LATS 和 Reflexion 的核心机制。它们分别如何改进智能体决策？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "status": "ok",
+  "answer": "在智能体决策领域，大型语言模型常被用作与外部环境交互的目标驱动代理。传统强化学习方法通常需要大量训练样本和昂贵的模型微调，因此让语言代理快速高效地从试错中学习仍具挑战性。LATS 和 Reflexion 分别通过搜索规划和语言反思两种不同机制来改进智能体决策。\n\nLATS 的核心机制是一种通过规划控制问题解决过程的搜索算法 [1]。为了找到最有希望的路径并系统性地平衡探索与利用，LATS 采用了一种蒙特卡洛树搜索（MCTS）的变体，将决策过程构建为树搜索 [1]。在该树搜索中，每个节点代表一个状态，该状态由原始输入、动作序列和观察序列组成 [1]。LATS 的主要技术贡献在于将 MCTS 适配于语言代理 [1]。LATS 将语言模型重新用作代理、状态评估器和反馈生成器，以利用其有用的语言表示 [1]。此外，LATS 在每个步骤采样一组多样化的候选项，以缓解语言模型文本生成的随机性，并在决策和推理空间中实现更大的探索 [1]。\n\nReflexion 的核心机制是通过语言反馈而非更新权重来强化语言代理 [2]。具体而言，Reflexion 代理对任务反馈信号进行口头反思，并将其反思文本维护在情景记忆缓冲区中，从而在后续试验中诱导更好的决策 [2]。Reflexion 足够灵活，能够整合各种类型（标量值或自由形式语言）和来源（外部或内部模拟）的反馈信号 [2]。该方法在顺序决策、编码等多样化任务中，相较于基线代理取得了显著改进 [2]。\n\n两者的核心差异在于：LATS 通过在动作和观察构成的状态树上执行 MCTS 变体搜索来主动规划和探索最优轨迹 [1]。而 Reflexion 则依赖于代理对反馈的语言反思并将经验存入情景记忆，以此在不更新模型权重的情况下改进后续试验的决策 [2]。\n\n参考文献\n[1] Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models；ICML 2024；2024-07；https://proceedings.mlr.press/v235/zhou24r.html\n[2] Reflexion: language agents with verbal reinforcement learning；NeurIPS 2023；2023-12；https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html",
+  "action": "answer",
+  "references": [
+    {
+      "number": 1,
+      "paper_id": "lats",
+      "chunk_ids": [
+        "lats:0026:d387fa642f73"
+      ],
+      "title": "Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models",
+      "source": "https://proceedings.mlr.press/v235/zhou24r.html",
+      "venue": "ICML 2024",
+      "published": "2024-07"
+    },
+    {
+      "number": 2,
+      "paper_id": "reflexion",
+      "chunk_ids": [
+        "reflexion:0001:ec12c97af578"
+      ],
+      "title": "Reflexion: language agents with verbal reinforcement learning",
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/1b44b878bb782e6954cd888628510e90-Abstract-Conference.html",
+      "venue": "NeurIPS 2023",
+      "published": "2023-12"
+    }
+  ],
+  "citations": [
+    "lats:0026:d387fa642f73",
+    "reflexion:0001:ec12c97af578"
+  ],
+  "stages": [
+    [
+      "Guardrails",
+      "ok",
+      3893
+    ],
+    [
+      "NLU",
+      "ok",
+      5596
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      4185
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      5532
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      1
+    ],
+    [
+      "EvidenceTool",
+      "ok",
+      0
+    ],
+    [
+      "Reflect",
+      "ok",
+      29204
+    ],
+    [
+      "Generate",
+      "ok",
+      42340
+    ],
+    [
+      "Memory",
+      "ok",
+      2
+    ],
+    [
+      "Harness",
+      "ok",
+      0
+    ]
+  ],
+  "diagnostic": {
+    "tools": [
+      {
+        "tool": "search_papers",
+        "status": "ok",
+        "ids": [
+          "lats:0001:2b643613bc7e",
+          "lats:0006:9011363861ba",
+          "lats:0026:d387fa642f73",
+          "lats:0055:64327070668c",
+          "lats:0034:2150009a5945"
+        ]
+      },
+      {
+        "tool": "search_papers",
+        "status": "ok",
+        "ids": [
+          "reflexion:0046:c0d82bec23c3",
+          "reflexion:0003:0a8ad78f90dd",
+          "reflexion:0009:7cdcb7619ce7",
+          "reflexion:0006:8060e2e2aff8",
+          "reflexion:0001:ec12c97af578"
+        ]
+      },
+      {
+        "tool": "retrieve_chunk",
+        "status": "ok",
+        "ids": [
+          "lats:0025:00330b65c49c",
+          "lats:0026:d387fa642f73",
+          "lats:0027:ddb0fe98472d"
+        ]
+      },
+      {
+        "tool": "retrieve_chunk",
+        "status": "ok",
+        "ids": [
+          "reflexion:0000:dd98da2ce64f",
+          "reflexion:0001:ec12c97af578",
+          "reflexion:0002:4bcf14e1236b"
+        ]
+      }
+    ],
+    "reflect": [
+      {
+        "status": "ok",
+        "action": "answer",
+        "source": "evidence_loop",
+        "reason": "两篇论文的材料均充分描述了各自的核心机制及如何改进智能体决策。LATS通过将蒙特卡洛树搜索（MCTS）集成到语言模型中，结合环境外部反馈、LM价值函数和自我反思来系统性地平衡探索与利用；Reflexion则通过语言强化（verbal reinforcement），让智能体对任务反馈信号进行口头反思并存入情景记忆缓冲区，从而在后续试验中做出更好的决策。证据覆盖了两篇指定论文。",
+        "evidence_ids": [
+          "lats:0026:d387fa642f73",
+          "reflexion:0001:ec12c97af578"
+        ],
+        "isolated_decision": true,
+        "stop_reason": "supported",
+        "suppressed": 2,
+        "prefetch": false,
+        "available_count": 14
+      }
+    ]
+  },
+  "seconds": 90.757,
+  "usage": {
+    "call_count": 9,
+    "reported_calls": 9,
+    "failed_calls": 0,
+    "input_tokens": 23078,
+    "output_tokens": 2849,
+    "total_tokens": 25927,
+    "peak_input_tokens": 5157,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 594,
+        "output_tokens": 107,
+        "estimated_input_tokens": 772,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:54.749559+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:58.642096+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1554,
+        "output_tokens": 181,
+        "estimated_input_tokens": 2029,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:58.642731+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1088,
+        "ended_at": "2026-12-17T08:30:04.238346+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1150,
+        "output_tokens": 85,
+        "estimated_input_tokens": 1033,
+        "status": "completed",
+        "started_at": "2026-12-17T08:30:04.238875+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:30:06.253261+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 2488,
+        "output_tokens": 87,
+        "estimated_input_tokens": 2657,
+        "status": "completed",
+        "started_at": "2026-12-17T08:30:10.439345+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 1024,
+        "ended_at": "2026-12-17T08:30:12.642129+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 4546,
+        "output_tokens": 55,
+        "estimated_input_tokens": 4374,
+        "status": "completed",
+        "started_at": "2026-12-17T08:30:18.175174+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 2304,
+        "ended_at": "2026-12-17T08:30:20.279523+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 5157,
+        "output_tokens": 56,
+        "estimated_input_tokens": 5070,
+        "status": "completed",
+        "started_at": "2026-12-17T08:30:20.281644+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 4096,
+        "ended_at": "2026-12-17T08:30:22.217270+00:00"
+      },
+      {
+        "stage": "EvidenceDecision",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 3820,
+        "output_tokens": 616,
+        "estimated_input_tokens": 3897,
+        "status": "completed",
+        "started_at": "2026-12-17T08:30:22.221617+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:30:44.969813+00:00"
+      },
+      {
+        "stage": "Generate",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1246,
+        "output_tokens": 654,
+        "estimated_input_tokens": 1670,
+        "status": "completed",
+        "started_at": "2026-12-17T08:30:44.977945+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:31:05.029552+00:00"
+      },
+      {
+        "stage": "Grounding",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 2523,
+        "output_tokens": 1008,
+        "estimated_input_tokens": 2815,
+        "status": "completed",
+        "started_at": "2026-12-17T08:31:05.030280+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:31:29.067189+00:00"
+      }
+    ]
+  }
+}

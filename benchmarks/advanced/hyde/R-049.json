@@ -1,0 +1,1 @@
+{"query": "SWE-agent 在评估中如何考察多次运行之间的性能波动？", "text": "SWE-agent evaluates performance volatility via multiple runs by measuring variance in task completion rates and solution stability metrics.", "ms": 326.9216000044253}

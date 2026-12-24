@@ -1,0 +1,1 @@
+{"query": "A Survey on the Memory Mechanism of Large Language Model-based Agents 提到长上下文记忆在实践中会带来哪些问题？", "text": "The survey highlights practical challenges like memory compression artifacts, retrieval latency spikes, and semantic drift in long-context LLM agent memory mechanisms.", "ms": 381.4801999978954}

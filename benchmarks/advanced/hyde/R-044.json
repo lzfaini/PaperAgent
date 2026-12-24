@@ -1,0 +1,1 @@
+{"query": "DS-Agent 的消融实验显示，去掉 CBR 后平均最佳排名变成多少？", "text": "The DS-Agent ablation study indicates that removing CBR degrades the average best rank to a significantly lower value, as shown in Table 3 of the paper.", "ms": 477.4995000043418}

@@ -1,0 +1,263 @@
+{
+  "arm": "B",
+  "question": "比较 Self-RAG 和 Toolformer 的核心机制。它们如何利用外部信息？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "status": "ok",
+  "answer": "## 研究摘要\n\nSelf-RAG学习生成检索与批评令牌以按需决定检索并评估质量，Toolformer学习自主决定调用外部API的时机、参数及结果融合方式。 [1] [2]\n\n## 跨论文比较\n\nSelf-RAG通过生成检索和批评令牌来按需决定是否需要检索外部文档并评估生成质量，而Toolformer则是通过自监督学习让模型自主决定调用哪些外部API、何时调用以及如何将结果融入预测。 [1] [2]\n\n## 论文发现\n\n**Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection**\n\nSELF-RAG通过端到端训练语言模型生成检索和批评令牌，以按需决定是否需要检索并自我评估生成质量。 [1]\n\n**Toolformer: Language Models Can Teach Themselves to Use Tools**\n\nToolformer通过自监督方式训练模型自主决定调用哪些API、何时调用、传递什么参数以及如何将结果融入未来的token预测中。 [2]\n\n## 原文摘录\n\n[1] selfrag:0004:6b66557d0f52 · Introduction\n\n> This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an LLM’s generation quality, including its factual accuracy without hurting its versatility, via on-demand retrieval and self-reflection. We train an arbitrary LM in an end-to-end manner to learn to reflect on its own generation process given a task input by generating both task output and intermittent special tokens (i.e., reflection tokens). Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right). In particular, given an input prompt and preceding generations, SELF-RAG first determines if augmenting the continued generation with retrieved passages would be helpful.\n\n[2] toolformer:0001:3c577cb0e159 · Abstract\n\n> Abstract Language models (LMs) exhibit remarkable abilities to solve new tasks from just a few examples or textual instructions, especially at scale. They also, paradoxically, struggle with basic functionality, such as arithmetic or factual lookup, where much simpler and smaller specialized models excel. In this paper, we show that LMs can teach themselves to use external tools via simple APIs and achieve the best of both worlds. We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. This is done in a self-supervised way, requiring nothing more than a handful of demonstrations for each API.\n\n引用审核通过 4/4 条。范围仅限本地论文库。",
+  "action": "answer",
+  "references": [
+    {
+      "number": 1,
+      "paper_id": "selfrag",
+      "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+      "chunk_ids": [
+        "selfrag:0004:6b66557d0f52"
+      ],
+      "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/25f7be9694d7b32d5cc670927b8091e1-Paper-Conference.pdf"
+    },
+    {
+      "number": 2,
+      "paper_id": "toolformer",
+      "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+      "chunk_ids": [
+        "toolformer:0001:3c577cb0e159"
+      ],
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2023/file/d842425e4bf79ba039352da0f658a906-Paper-Conference.pdf"
+    }
+  ],
+  "citations": [
+    "[selfrag/selfrag:0004:6b66557d0f52]",
+    "[toolformer/toolformer:0001:3c577cb0e159]"
+  ],
+  "stages": [
+    [
+      "Supervisor",
+      "ok",
+      0
+    ],
+    [
+      "Planner",
+      "ok",
+      2915
+    ],
+    [
+      "Search",
+      "ok",
+      412
+    ],
+    [
+      "Reading",
+      "ok",
+      2427
+    ],
+    [
+      "Comparison",
+      "ok",
+      2709
+    ],
+    [
+      "Writer",
+      "ok",
+      2623
+    ],
+    [
+      "Reviewer",
+      "ok",
+      5134
+    ]
+  ],
+  "audits": [
+    {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "SELF-RAG通过端到端训练语言模型生成检索和批评令牌，以按需决定是否需要检索并自我评估生成质量。",
+          "quotes": [
+            {
+              "citation": "[selfrag/selfrag:0004:6b66557d0f52]",
+              "quote": "This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an LLM’s generation quality, including its factual accuracy without hurting its versatility, via on-demand retrieval and self-reflection. We train an arbitrary LM in an end-to-end manner to learn to reflect on its own generation process given a task input by generating both task output and intermittent special tokens (i.e., reflection tokens). Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right). In particular, given an input prompt and preceding generations, SELF-RAG first determines if augmenting the continued generation with retrieved passages would be helpful."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文明确指出端到端训练生成检索和批评令牌，按需决定检索并评估质量，所有要素均有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.3757164776325226,
+              "neutral": 0.3722197115421295,
+              "contradiction": 0.2520637810230255
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "Toolformer通过自监督方式训练模型自主决定调用哪些API、何时调用、传递什么参数以及如何将结果融入未来的token预测中。",
+          "quotes": [
+            {
+              "citation": "[toolformer/toolformer:0001:3c577cb0e159]",
+              "quote": "Abstract Language models (LMs) exhibit remarkable abilities to solve new tasks from just a few examples or textual instructions, especially at scale. They also, paradoxically, struggle with basic functionality, such as arithmetic or factual lookup, where much simpler and smaller specialized models excel. In this paper, we show that LMs can teach themselves to use external tools via simple APIs and achieve the best of both worlds. We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. This is done in a self-supervised way, requiring nothing more than a handful of demonstrations for each API."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文明确说明自监督方式训练模型决定API调用、时机、参数及结果融入，所有要素均有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.2500690519809723,
+              "neutral": 0.47816047072410583,
+              "contradiction": 0.27177050709724426
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "Self-RAG通过生成检索和批评令牌来按需决定是否需要检索外部文档并评估生成质量，而Toolformer则是通过自监督学习让模型自主决定调用哪些外部API、何时调用以及如何将结果融入预测。",
+          "quotes": [
+            {
+              "citation": "[selfrag/selfrag:0004:6b66557d0f52]",
+              "quote": "This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an LLM’s generation quality, including its factual accuracy without hurting its versatility, via on-demand retrieval and self-reflection. We train an arbitrary LM in an end-to-end manner to learn to reflect on its own generation process given a task input by generating both task output and intermittent special tokens (i.e., reflection tokens). Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right). In particular, given an input prompt and preceding generations, SELF-RAG first determines if augmenting the continued generation with retrieved passages would be helpful."
+            },
+            {
+              "citation": "[toolformer/toolformer:0001:3c577cb0e159]",
+              "quote": "Abstract Language models (LMs) exhibit remarkable abilities to solve new tasks from just a few examples or textual instructions, especially at scale. They also, paradoxically, struggle with basic functionality, such as arithmetic or factual lookup, where much simpler and smaller specialized models excel. In this paper, we show that LMs can teach themselves to use external tools via simple APIs and achieve the best of both worlds. We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. This is done in a self-supervised way, requiring nothing more than a handful of demonstrations for each API."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文分别支持Self-RAG的令牌机制和Toolformer的自监督API决策，对比关系及细节均有明文依据。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.3547469675540924,
+              "neutral": 0.4173150658607483,
+              "contradiction": 0.22793792188167572
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "Self-RAG学习生成检索与批评令牌以按需决定检索并评估质量，Toolformer学习自主决定调用外部API的时机、参数及结果融合方式。",
+          "quotes": [
+            {
+              "citation": "[selfrag/selfrag:0004:6b66557d0f52]",
+              "quote": "This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an LLM’s generation quality, including its factual accuracy without hurting its versatility, via on-demand retrieval and self-reflection. We train an arbitrary LM in an end-to-end manner to learn to reflect on its own generation process given a task input by generating both task output and intermittent special tokens (i.e., reflection tokens). Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right). In particular, given an input prompt and preceding generations, SELF-RAG first determines if augmenting the continued generation with retrieved passages would be helpful."
+            },
+            {
+              "citation": "[toolformer/toolformer:0001:3c577cb0e159]",
+              "quote": "Abstract Language models (LMs) exhibit remarkable abilities to solve new tasks from just a few examples or textual instructions, especially at scale. They also, paradoxically, struggle with basic functionality, such as arithmetic or factual lookup, where much simpler and smaller specialized models excel. In this paper, we show that LMs can teach themselves to use external tools via simple APIs and achieve the best of both worlds. We introduce Toolformer, a model trained to decide which APIs to call, when to call them, what arguments to pass, and how to best incorporate the results into future token prediction. This is done in a self-supervised way, requiring nothing more than a handful of demonstrations for each API."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文分别支持Self-RAG生成令牌评估质量和Toolformer自主决定API调用细节，所有子句均有依据。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.3718203008174896,
+              "neutral": 0.4087591767311096,
+              "contradiction": 0.21942056715488434
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 4,
+        "blocked": 0,
+        "ms": 282
+      }
+    }
+  ],
+  "seconds": 16.243,
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 5566,
+    "output_tokens": 457,
+    "total_tokens": 6023,
+    "peak_input_tokens": 1573,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Planner",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 773,
+        "output_tokens": 75,
+        "estimated_input_tokens": 845,
+        "status": "completed",
+        "started_at": "2026-12-16T12:42:52.813817+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:42:55.727449+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1019,
+        "output_tokens": 42,
+        "estimated_input_tokens": 1231,
+        "status": "completed",
+        "started_at": "2026-12-16T12:42:56.155400+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:42:58.485174+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 915,
+        "output_tokens": 45,
+        "estimated_input_tokens": 1069,
+        "status": "completed",
+        "started_at": "2026-12-16T12:42:56.158014+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:42:58.565403+00:00"
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 609,
+        "output_tokens": 54,
+        "estimated_input_tokens": 770,
+        "status": "completed",
+        "started_at": "2026-12-16T12:42:58.567489+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:43:01.275707+00:00"
+      },
+      {
+        "stage": "Writer",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 677,
+        "output_tokens": 44,
+        "estimated_input_tokens": 873,
+        "status": "completed",
+        "started_at": "2026-12-16T12:43:01.296590+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:43:03.919108+00:00"
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1573,
+        "output_tokens": 197,
+        "estimated_input_tokens": 1923,
+        "status": "completed",
+        "started_at": "2026-12-16T12:43:03.924425+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:43:08.770697+00:00"
+      }
+    ]
+  }
+}

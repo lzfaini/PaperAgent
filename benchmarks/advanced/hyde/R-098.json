@@ -1,0 +1,1 @@
+{"query": "PromptBench 默认支持哪种评估协议，还额外支持哪些协议？", "text": "PromptBench defaults to single-shot evaluation, additionally supporting few-shot and zero-shot protocols per the official benchmark specification.", "ms": 376.35960000625346}

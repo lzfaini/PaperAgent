@@ -1,0 +1,876 @@
+{
+  "best": {
+    "cap": 20,
+    "reserve": 0,
+    "weight": 0.35,
+    "hits": 41,
+    "pairs": 931,
+    "ndcg": 0.6094796986892522
+  },
+  "grid": [
+    {
+      "cap": 10,
+      "reserve": 0,
+      "weight": 0.15,
+      "hits": 37,
+      "pairs": 513,
+      "ndcg": 0.5745155802216257
+    },
+    {
+      "cap": 10,
+      "reserve": 0,
+      "weight": 0.25,
+      "hits": 37,
+      "pairs": 513,
+      "ndcg": 0.5806292453812611
+    },
+    {
+      "cap": 10,
+      "reserve": 0,
+      "weight": 0.35,
+      "hits": 37,
+      "pairs": 513,
+      "ndcg": 0.5715057203980382
+    },
+    {
+      "cap": 10,
+      "reserve": 0,
+      "weight": 0.5,
+      "hits": 38,
+      "pairs": 513,
+      "ndcg": 0.5578563077041967
+    },
+    {
+      "cap": 10,
+      "reserve": 2,
+      "weight": 0.15,
+      "hits": 37,
+      "pairs": 511,
+      "ndcg": 0.5823821954148152
+    },
+    {
+      "cap": 10,
+      "reserve": 2,
+      "weight": 0.25,
+      "hits": 38,
+      "pairs": 511,
+      "ndcg": 0.590119251559506
+    },
+    {
+      "cap": 10,
+      "reserve": 2,
+      "weight": 0.35,
+      "hits": 39,
+      "pairs": 511,
+      "ndcg": 0.5869798326874198
+    },
+    {
+      "cap": 10,
+      "reserve": 2,
+      "weight": 0.5,
+      "hits": 39,
+      "pairs": 511,
+      "ndcg": 0.5798461798842742
+    },
+    {
+      "cap": 10,
+      "reserve": 4,
+      "weight": 0.15,
+      "hits": 35,
+      "pairs": 501,
+      "ndcg": 0.5401192515595059
+    },
+    {
+      "cap": 10,
+      "reserve": 4,
+      "weight": 0.25,
+      "hits": 35,
+      "pairs": 501,
+      "ndcg": 0.548887125326609
+    },
+    {
+      "cap": 10,
+      "reserve": 4,
+      "weight": 0.35,
+      "hits": 36,
+      "pairs": 501,
+      "ndcg": 0.5431291113830936
+    },
+    {
+      "cap": 10,
+      "reserve": 4,
+      "weight": 0.5,
+      "hits": 35,
+      "pairs": 501,
+      "ndcg": 0.5392892200576693
+    },
+    {
+      "cap": 12,
+      "reserve": 0,
+      "weight": 0.15,
+      "hits": 35,
+      "pairs": 609,
+      "ndcg": 0.5532942839676306
+    },
+    {
+      "cap": 12,
+      "reserve": 0,
+      "weight": 0.25,
+      "hits": 37,
+      "pairs": 609,
+      "ndcg": 0.5727734601669735
+    },
+    {
+      "cap": 12,
+      "reserve": 0,
+      "weight": 0.35,
+      "hits": 37,
+      "pairs": 609,
+      "ndcg": 0.5662685302551798
+    },
+    {
+      "cap": 12,
+      "reserve": 0,
+      "weight": 0.5,
+      "hits": 38,
+      "pairs": 609,
+      "ndcg": 0.5564698388656646
+    },
+    {
+      "cap": 12,
+      "reserve": 2,
+      "weight": 0.15,
+      "hits": 37,
+      "pairs": 607,
+      "ndcg": 0.5745155802216257
+    },
+    {
+      "cap": 12,
+      "reserve": 2,
+      "weight": 0.25,
+      "hits": 37,
+      "pairs": 607,
+      "ndcg": 0.5806292453812611
+    },
+    {
+      "cap": 12,
+      "reserve": 2,
+      "weight": 0.35,
+      "hits": 37,
+      "pairs": 607,
+      "ndcg": 0.5715057203980382
+    },
+    {
+      "cap": 12,
+      "reserve": 2,
+      "weight": 0.5,
+      "hits": 38,
+      "pairs": 607,
+      "ndcg": 0.5578563077041967
+    },
+    {
+      "cap": 12,
+      "reserve": 4,
+      "weight": 0.15,
+      "hits": 37,
+      "pairs": 597,
+      "ndcg": 0.581505720398038
+    },
+    {
+      "cap": 12,
+      "reserve": 4,
+      "weight": 0.25,
+      "hits": 37,
+      "pairs": 597,
+      "ndcg": 0.581505720398038
+    },
+    {
+      "cap": 12,
+      "reserve": 4,
+      "weight": 0.35,
+      "hits": 39,
+      "pairs": 597,
+      "ndcg": 0.5869798326874198
+    },
+    {
+      "cap": 12,
+      "reserve": 4,
+      "weight": 0.5,
+      "hits": 39,
+      "pairs": 597,
+      "ndcg": 0.5798461798842742
+    },
+    {
+      "cap": 14,
+      "reserve": 0,
+      "weight": 0.15,
+      "hits": 36,
+      "pairs": 696,
+      "ndcg": 0.5482584024352571
+    },
+    {
+      "cap": 14,
+      "reserve": 0,
+      "weight": 0.25,
+      "hits": 38,
+      "pairs": 696,
+      "ndcg": 0.5865054524017032
+    },
+    {
+      "cap": 14,
+      "reserve": 0,
+      "weight": 0.35,
+      "hits": 37,
+      "pairs": 696,
+      "ndcg": 0.5648820614166477
+    },
+    {
+      "cap": 14,
+      "reserve": 0,
+      "weight": 0.5,
+      "hits": 37,
+      "pairs": 696,
+      "ndcg": 0.5575006564880768
+    },
+    {
+      "cap": 14,
+      "reserve": 2,
+      "weight": 0.15,
+      "hits": 35,
+      "pairs": 703,
+      "ndcg": 0.5532942839676306
+    },
+    {
+      "cap": 14,
+      "reserve": 2,
+      "weight": 0.25,
+      "hits": 37,
+      "pairs": 703,
+      "ndcg": 0.5727734601669735
+    },
+    {
+      "cap": 14,
+      "reserve": 2,
+      "weight": 0.35,
+      "hits": 37,
+      "pairs": 703,
+      "ndcg": 0.5662685302551798
+    },
+    {
+      "cap": 14,
+      "reserve": 2,
+      "weight": 0.5,
+      "hits": 38,
+      "pairs": 703,
+      "ndcg": 0.5564698388656646
+    },
+    {
+      "cap": 14,
+      "reserve": 4,
+      "weight": 0.15,
+      "hits": 36,
+      "pairs": 693,
+      "ndcg": 0.566778524076935
+    },
+    {
+      "cap": 14,
+      "reserve": 4,
+      "weight": 0.25,
+      "hits": 37,
+      "pairs": 693,
+      "ndcg": 0.5806292453812611
+    },
+    {
+      "cap": 14,
+      "reserve": 4,
+      "weight": 0.35,
+      "hits": 38,
+      "pairs": 693,
+      "ndcg": 0.579242776542729
+    },
+    {
+      "cap": 14,
+      "reserve": 4,
+      "weight": 0.5,
+      "hits": 38,
+      "pairs": 693,
+      "ndcg": 0.5578563077041967
+    },
+    {
+      "cap": 16,
+      "reserve": 0,
+      "weight": 0.15,
+      "hits": 37,
+      "pairs": 778,
+      "ndcg": 0.5633768635085189
+    },
+    {
+      "cap": 16,
+      "reserve": 0,
+      "weight": 0.25,
+      "hits": 39,
+      "pairs": 778,
+      "ndcg": 0.6051189835631711
+    },
+    {
+      "cap": 16,
+      "reserve": 0,
+      "weight": 0.35,
+      "hits": 38,
+      "pairs": 778,
+      "ndcg": 0.5766241814712998
+    },
+    {
+      "cap": 16,
+      "reserve": 0,
+      "weight": 0.5,
+      "hits": 38,
+      "pairs": 778,
+      "ndcg": 0.5643612376159907
+    },
+    {
+      "cap": 16,
+      "reserve": 2,
+      "weight": 0.15,
+      "hits": 36,
+      "pairs": 790,
+      "ndcg": 0.5482584024352571
+    },
+    {
+      "cap": 16,
+      "reserve": 2,
+      "weight": 0.25,
+      "hits": 38,
+      "pairs": 790,
+      "ndcg": 0.5865054524017032
+    },
+    {
+      "cap": 16,
+      "reserve": 2,
+      "weight": 0.35,
+      "hits": 37,
+      "pairs": 790,
+      "ndcg": 0.5648820614166477
+    },
+    {
+      "cap": 16,
+      "reserve": 2,
+      "weight": 0.5,
+      "hits": 37,
+      "pairs": 790,
+      "ndcg": 0.5575006564880768
+    },
+    {
+      "cap": 16,
+      "reserve": 4,
+      "weight": 0.15,
+      "hits": 35,
+      "pairs": 789,
+      "ndcg": 0.5532942839676306
+    },
+    {
+      "cap": 16,
+      "reserve": 4,
+      "weight": 0.25,
+      "hits": 37,
+      "pairs": 789,
+      "ndcg": 0.5727734601669735
+    },
+    {
+      "cap": 16,
+      "reserve": 4,
+      "weight": 0.35,
+      "hits": 37,
+      "pairs": 789,
+      "ndcg": 0.5662685302551798
+    },
+    {
+      "cap": 16,
+      "reserve": 4,
+      "weight": 0.5,
+      "hits": 37,
+      "pairs": 789,
+      "ndcg": 0.5487327827209738
+    },
+    {
+      "cap": 18,
+      "reserve": 0,
+      "weight": 0.15,
+      "hits": 39,
+      "pairs": 858,
+      "ndcg": 0.5812326487228063
+    },
+    {
+      "cap": 18,
+      "reserve": 0,
+      "weight": 0.25,
+      "hits": 40,
+      "pairs": 858,
+      "ndcg": 0.6200005224899094
+    },
+    {
+      "cap": 18,
+      "reserve": 0,
+      "weight": 0.35,
+      "hits": 40,
+      "pairs": 858,
+      "ndcg": 0.5969798326874198
+    },
+    {
+      "cap": 18,
+      "reserve": 0,
+      "weight": 0.5,
+      "hits": 38,
+      "pairs": 858,
+      "ndcg": 0.5543612376159907
+    },
+    {
+      "cap": 18,
+      "reserve": 2,
+      "weight": 0.15,
+      "hits": 37,
+      "pairs": 872,
+      "ndcg": 0.5633768635085189
+    },
+    {
+      "cap": 18,
+      "reserve": 2,
+      "weight": 0.25,
+      "hits": 39,
+      "pairs": 872,
+      "ndcg": 0.6051189835631711
+    },
+    {
+      "cap": 18,
+      "reserve": 2,
+      "weight": 0.35,
+      "hits": 38,
+      "pairs": 872,
+      "ndcg": 0.5766241814712998
+    },
+    {
+      "cap": 18,
+      "reserve": 2,
+      "weight": 0.5,
+      "hits": 38,
+      "pairs": 872,
+      "ndcg": 0.5643612376159907
+    },
+    {
+      "cap": 18,
+      "reserve": 4,
+      "weight": 0.15,
+      "hits": 36,
+      "pairs": 876,
+      "ndcg": 0.5482584024352571
+    },
+    {
+      "cap": 18,
+      "reserve": 4,
+      "weight": 0.25,
+      "hits": 38,
+      "pairs": 876,
+      "ndcg": 0.5865054524017032
+    },
+    {
+      "cap": 18,
+      "reserve": 4,
+      "weight": 0.35,
+      "hits": 37,
+      "pairs": 876,
+      "ndcg": 0.5648820614166477
+    },
+    {
+      "cap": 18,
+      "reserve": 4,
+      "weight": 0.5,
+      "hits": 37,
+      "pairs": 876,
+      "ndcg": 0.5575006564880768
+    },
+    {
+      "cap": 20,
+      "reserve": 0,
+      "weight": 0.15,
+      "hits": 40,
+      "pairs": 931,
+      "ndcg": 0.5912326487228063
+    },
+    {
+      "cap": 20,
+      "reserve": 0,
+      "weight": 0.25,
+      "hits": 40,
+      "pairs": 931,
+      "ndcg": 0.6196448712737894
+    },
+    {
+      "cap": 20,
+      "reserve": 0,
+      "weight": 0.35,
+      "hits": 41,
+      "pairs": 931,
+      "ndcg": 0.6094796986892522
+    },
+    {
+      "cap": 20,
+      "reserve": 0,
+      "weight": 0.5,
+      "hits": 39,
+      "pairs": 931,
+      "ndcg": 0.5720982937606814
+    },
+    {
+      "cap": 20,
+      "reserve": 2,
+      "weight": 0.15,
+      "hits": 39,
+      "pairs": 952,
+      "ndcg": 0.5812326487228063
+    },
+    {
+      "cap": 20,
+      "reserve": 2,
+      "weight": 0.25,
+      "hits": 40,
+      "pairs": 952,
+      "ndcg": 0.6200005224899094
+    },
+    {
+      "cap": 20,
+      "reserve": 2,
+      "weight": 0.35,
+      "hits": 40,
+      "pairs": 952,
+      "ndcg": 0.5969798326874198
+    },
+    {
+      "cap": 20,
+      "reserve": 2,
+      "weight": 0.5,
+      "hits": 39,
+      "pairs": 952,
+      "ndcg": 0.5629747687774586
+    },
+    {
+      "cap": 20,
+      "reserve": 4,
+      "weight": 0.15,
+      "hits": 37,
+      "pairs": 958,
+      "ndcg": 0.5633768635085189
+    },
+    {
+      "cap": 20,
+      "reserve": 4,
+      "weight": 0.25,
+      "hits": 39,
+      "pairs": 958,
+      "ndcg": 0.6051189835631711
+    },
+    {
+      "cap": 20,
+      "reserve": 4,
+      "weight": 0.35,
+      "hits": 38,
+      "pairs": 958,
+      "ndcg": 0.5766241814712998
+    },
+    {
+      "cap": 20,
+      "reserve": 4,
+      "weight": 0.5,
+      "hits": 38,
+      "pairs": 958,
+      "ndcg": 0.5643612376159907
+    },
+    {
+      "cap": 24,
+      "reserve": 0,
+      "weight": 0.15,
+      "hits": 40,
+      "pairs": 1026,
+      "ndcg": 0.5838512437942355
+    },
+    {
+      "cap": 24,
+      "reserve": 0,
+      "weight": 0.25,
+      "hits": 40,
+      "pairs": 1026,
+      "ndcg": 0.6096448712737894
+    },
+    {
+      "cap": 24,
+      "reserve": 0,
+      "weight": 0.35,
+      "hits": 41,
+      "pairs": 1026,
+      "ndcg": 0.6094796986892522
+    },
+    {
+      "cap": 24,
+      "reserve": 0,
+      "weight": 0.5,
+      "hits": 39,
+      "pairs": 1026,
+      "ndcg": 0.5747168888321106
+    },
+    {
+      "cap": 24,
+      "reserve": 2,
+      "weight": 0.15,
+      "hits": 40,
+      "pairs": 1084,
+      "ndcg": 0.5912326487228063
+    },
+    {
+      "cap": 24,
+      "reserve": 2,
+      "weight": 0.25,
+      "hits": 40,
+      "pairs": 1084,
+      "ndcg": 0.6196448712737894
+    },
+    {
+      "cap": 24,
+      "reserve": 2,
+      "weight": 0.35,
+      "hits": 41,
+      "pairs": 1084,
+      "ndcg": 0.6094796986892522
+    },
+    {
+      "cap": 24,
+      "reserve": 2,
+      "weight": 0.5,
+      "hits": 39,
+      "pairs": 1084,
+      "ndcg": 0.5747168888321106
+    },
+    {
+      "cap": 24,
+      "reserve": 4,
+      "weight": 0.15,
+      "hits": 40,
+      "pairs": 1111,
+      "ndcg": 0.5912326487228063
+    },
+    {
+      "cap": 24,
+      "reserve": 4,
+      "weight": 0.25,
+      "hits": 40,
+      "pairs": 1111,
+      "ndcg": 0.6196448712737894
+    },
+    {
+      "cap": 24,
+      "reserve": 4,
+      "weight": 0.35,
+      "hits": 41,
+      "pairs": 1111,
+      "ndcg": 0.6094796986892522
+    },
+    {
+      "cap": 24,
+      "reserve": 4,
+      "weight": 0.5,
+      "hits": 39,
+      "pairs": 1111,
+      "ndcg": 0.5720982937606814
+    },
+    {
+      "cap": 28,
+      "reserve": 0,
+      "weight": 0.15,
+      "hits": 41,
+      "pairs": 1056,
+      "ndcg": 0.6038512437942355
+    },
+    {
+      "cap": 28,
+      "reserve": 0,
+      "weight": 0.25,
+      "hits": 41,
+      "pairs": 1056,
+      "ndcg": 0.6222634663452186
+    },
+    {
+      "cap": 28,
+      "reserve": 0,
+      "weight": 0.35,
+      "hits": 42,
+      "pairs": 1056,
+      "ndcg": 0.6220982937606814
+    },
+    {
+      "cap": 28,
+      "reserve": 0,
+      "weight": 0.5,
+      "hits": 40,
+      "pairs": 1056,
+      "ndcg": 0.5847168888321106
+    },
+    {
+      "cap": 28,
+      "reserve": 2,
+      "weight": 0.15,
+      "hits": 41,
+      "pairs": 1139,
+      "ndcg": 0.6038512437942355
+    },
+    {
+      "cap": 28,
+      "reserve": 2,
+      "weight": 0.25,
+      "hits": 41,
+      "pairs": 1139,
+      "ndcg": 0.6222634663452186
+    },
+    {
+      "cap": 28,
+      "reserve": 2,
+      "weight": 0.35,
+      "hits": 42,
+      "pairs": 1139,
+      "ndcg": 0.6220982937606814
+    },
+    {
+      "cap": 28,
+      "reserve": 2,
+      "weight": 0.5,
+      "hits": 40,
+      "pairs": 1139,
+      "ndcg": 0.5847168888321106
+    },
+    {
+      "cap": 28,
+      "reserve": 4,
+      "weight": 0.15,
+      "hits": 40,
+      "pairs": 1206,
+      "ndcg": 0.5838512437942355
+    },
+    {
+      "cap": 28,
+      "reserve": 4,
+      "weight": 0.25,
+      "hits": 40,
+      "pairs": 1206,
+      "ndcg": 0.6096448712737894
+    },
+    {
+      "cap": 28,
+      "reserve": 4,
+      "weight": 0.35,
+      "hits": 41,
+      "pairs": 1206,
+      "ndcg": 0.6094796986892522
+    },
+    {
+      "cap": 28,
+      "reserve": 4,
+      "weight": 0.5,
+      "hits": 39,
+      "pairs": 1206,
+      "ndcg": 0.5747168888321106
+    },
+    {
+      "cap": 40,
+      "reserve": 0,
+      "weight": 0.15,
+      "hits": 41,
+      "pairs": 1060,
+      "ndcg": 0.6038512437942355
+    },
+    {
+      "cap": 40,
+      "reserve": 0,
+      "weight": 0.25,
+      "hits": 41,
+      "pairs": 1060,
+      "ndcg": 0.6222634663452186
+    },
+    {
+      "cap": 40,
+      "reserve": 0,
+      "weight": 0.35,
+      "hits": 42,
+      "pairs": 1060,
+      "ndcg": 0.6220982937606814
+    },
+    {
+      "cap": 40,
+      "reserve": 0,
+      "weight": 0.5,
+      "hits": 40,
+      "pairs": 1060,
+      "ndcg": 0.5847168888321106
+    },
+    {
+      "cap": 40,
+      "reserve": 2,
+      "weight": 0.15,
+      "hits": 41,
+      "pairs": 1154,
+      "ndcg": 0.6038512437942355
+    },
+    {
+      "cap": 40,
+      "reserve": 2,
+      "weight": 0.25,
+      "hits": 41,
+      "pairs": 1154,
+      "ndcg": 0.6222634663452186
+    },
+    {
+      "cap": 40,
+      "reserve": 2,
+      "weight": 0.35,
+      "hits": 42,
+      "pairs": 1154,
+      "ndcg": 0.6220982937606814
+    },
+    {
+      "cap": 40,
+      "reserve": 2,
+      "weight": 0.5,
+      "hits": 40,
+      "pairs": 1154,
+      "ndcg": 0.5847168888321106
+    },
+    {
+      "cap": 40,
+      "reserve": 4,
+      "weight": 0.15,
+      "hits": 41,
+      "pairs": 1240,
+      "ndcg": 0.6038512437942355
+    },
+    {
+      "cap": 40,
+      "reserve": 4,
+      "weight": 0.25,
+      "hits": 41,
+      "pairs": 1240,
+      "ndcg": 0.6222634663452186
+    },
+    {
+      "cap": 40,
+      "reserve": 4,
+      "weight": 0.35,
+      "hits": 42,
+      "pairs": 1240,
+      "ndcg": 0.6220982937606814
+    },
+    {
+      "cap": 40,
+      "reserve": 4,
+      "weight": 0.5,
+      "hits": 40,
+      "pairs": 1240,
+      "ndcg": 0.5847168888321106
+    }
+  ]
+}

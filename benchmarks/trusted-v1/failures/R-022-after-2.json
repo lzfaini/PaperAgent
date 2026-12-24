@@ -1,0 +1,151 @@
+{
+  "id": "R-022",
+  "version": "after",
+  "question": "Self-RAG 在推理时如何决定是否需要检索？",
+  "model": "qwen/qwen3.7-plus",
+  "seconds": 71.79,
+  "trace": "turn-0000-6740cbcf",
+  "action": "refuse",
+  "status": "degraded",
+  "usage": {
+    "call_count": 7,
+    "reported_calls": 6,
+    "failed_calls": 1,
+    "input_tokens": 11455,
+    "output_tokens": 2872,
+    "total_tokens": 14327,
+    "peak_input_tokens": 2794,
+    "peak_input_estimated": true,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 566,
+        "output_tokens": 83,
+        "estimated_input_tokens": 731,
+        "status": "completed",
+        "started_at": "2026-12-16T03:29:55.012567+00:00",
+        "ended_at": "2026-12-16T03:29:58.038983+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1526,
+        "output_tokens": 166,
+        "estimated_input_tokens": 1988,
+        "status": "completed",
+        "started_at": "2026-12-16T03:29:58.039552+00:00",
+        "ended_at": "2026-12-16T03:30:02.004681+00:00"
+      },
+      {
+        "stage": "Evidence",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2517,
+        "output_tokens": 539,
+        "estimated_input_tokens": 2489,
+        "status": "completed",
+        "started_at": "2026-12-16T03:30:11.938743+00:00",
+        "ended_at": "2026-12-16T03:30:21.708739+00:00"
+      },
+      {
+        "stage": "Generate",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 1821,
+        "output_tokens": 506,
+        "estimated_input_tokens": 2190,
+        "status": "completed",
+        "started_at": "2026-12-16T03:30:21.710291+00:00",
+        "ended_at": "2026-12-16T03:30:32.183248+00:00"
+      },
+      {
+        "stage": "Grounding",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2774,
+        "output_tokens": 1183,
+        "estimated_input_tokens": 3026,
+        "status": "completed",
+        "started_at": "2026-12-16T03:30:32.184106+00:00",
+        "ended_at": "2026-12-16T03:30:52.088441+00:00"
+      },
+      {
+        "stage": "Generate",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 2251,
+        "output_tokens": 395,
+        "estimated_input_tokens": 2534,
+        "status": "completed",
+        "started_at": "2026-12-16T03:30:52.090375+00:00",
+        "ended_at": "2026-12-16T03:31:02.746656+00:00"
+      },
+      {
+        "stage": "Grounding",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_input_tokens": 2794,
+        "status": "error",
+        "started_at": "2026-12-16T03:31:02.747209+00:00",
+        "error_type": "APIConnectionError",
+        "http_status": null,
+        "cause": "RemoteProtocolError",
+        "ended_at": "2026-12-16T03:31:14.299581+00:00"
+      }
+    ]
+  },
+  "tools": [
+    {
+      "tool": "search_papers",
+      "cache_hit": false,
+      "new_chunks": 5,
+      "suppressed": 0,
+      "ms": 6698,
+      "status": "ok",
+      "ids": [
+        "selfrag:0016:6f140ed27a9d",
+        "selfrag:0014:9e4625710596",
+        "selfrag:0027:fef9ca7b5f7f",
+        "selfrag:0015:d2112b71ebaa",
+        "selfrag:0017:f43d23580e1b"
+      ]
+    }
+  ],
+  "answer": "回答审查的模型调用失败，本轮未输出答案。输入 /trace 查看具体原因。",
+  "citations": [],
+  "gold": [
+    "selfrag:0015:d2112b71ebaa"
+  ],
+  "reflect": [
+    {
+      "harness": true,
+      "suppressed": 0,
+      "prefetch": true,
+      "stop_reason": "supported"
+    }
+  ],
+  "issues": [
+    [
+      "Generate",
+      "degraded"
+    ]
+  ],
+  "decision": [
+    "The passages explicitly describe that Self-RAG decides whether retrieval is needed by predicting a special 'Retrieve' token based on the input and preceding generation. If the token indicates 'Yes', retrieval is performed; if 'No', the model generates directly. An alternative threshold-based method is also mentioned."
+  ],
+  "cited_text": {},
+  "reference": "对于每个输入及此前生成的文本，模型会解码一个检索标记来评估检索的效用；若不需要检索，模型就像标准语言模型一样预测下一段输出。",
+  "quote": "For every x and preceding generation y<t, the model decodes a retrieval token to evaluate the utility of retrieval. If retrieval is not required, the model predicts the next output segment, as it does in a standard LM.",
+  "audits": [
+    {
+      "valid": false,
+      "error": "Grounding completion failed on attempt 1: APIConnectionError: Connection error.",
+      "failure_type": "api",
+      "method": "sentence_quote_audit",
+      "units": 8,
+      "verified_units": 0,
+      "initial_errors": [
+        "claim 5 is not supported: The cited evidence (Algorithm 1) states that if Retrieve is No, the model predicts yt and then ISUSE. It does not mention predicting an 'ISUSE' token specifically to 'evaluate its utility' in the context of the No branch in the way described, nor does it explicitly name the token 'ISUSE' in the text description provided in the snippet for the No branch (line 9-10 says 'Mgen predicts yt... Mgen predicts ISUSE'). However, the claim says 'predicts ISUSE token to evaluate its utility'. The evidence line 10 says 'Mgen predicts ISUSE given x, yt'. This matches. Wait, let me re-read carefully. The claim says 'predicts ISUSE token to evaluate its utility'. The evidence says 'Mgen predicts ISUSE'. The support seems present. Let me check the quote again. Line 10: 'Mgen predicts ISUSE given x, yt'. The claim is supported.",
+        "claim 7 is not supported: unverified_quote"
+      ]
+    }
+  ]
+}

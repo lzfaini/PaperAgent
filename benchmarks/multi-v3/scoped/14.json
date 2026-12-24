@@ -1,0 +1,147 @@
+{
+  "question": "比较 dsagent 和 sweagent 的核心贡献或方法差异。",
+  "cards": [
+    {
+      "pid": "dsagent",
+      "cid": "dsagent:0001:528a8b8a7dde",
+      "quote": "we present DS-Agent, a novel automatic framework that harnesses LLM agent and case-based reasoning (CBR)"
+    },
+    {
+      "pid": "sweagent",
+      "cid": "sweagent:0001:5308922d1c1b",
+      "quote": "we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent’s custom agent-computer interface (ACI) significantly enhances an agent’s ability"
+    }
+  ],
+  "parallel": {
+    "result": [
+      {
+        "pid": "dsagent",
+        "cid": "dsagent:0001:528a8b8a7dde",
+        "quote": "we present DS-Agent, a novel automatic framework that harnesses LLM agent and case-based reasoning (CBR)",
+        "finding": "DS-Agent 的核心方法是一个结合大语言模型代理与案例推理（CBR）的自动框架。",
+        "ms": 1647
+      },
+      {
+        "pid": "sweagent",
+        "cid": "sweagent:0001:5308922d1c1b",
+        "quote": "we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent’s custom agent-computer interface (ACI) significantly enhances an agent’s ability",
+        "finding": "SWE-agent 通过引入一种自定义的代理 - 计算机接口（ACI），使语言模型代理能够自主使用计算机来解决软件工程任务，从而显著增强了其能力。",
+        "ms": 1010
+      }
+    ],
+    "seconds": 1.6481,
+    "usage": {
+      "call_count": 2,
+      "reported_calls": 2,
+      "failed_calls": 0,
+      "input_tokens": 328,
+      "output_tokens": 97,
+      "total_tokens": 425,
+      "peak_input_tokens": 174,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 174,
+          "output_tokens": 58,
+          "estimated_input_tokens": 94
+        },
+        {
+          "stage": "Reading",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 154,
+          "output_tokens": 39,
+          "estimated_input_tokens": 64
+        }
+      ]
+    }
+  },
+  "multi": {
+    "result": "DS-Agent 提出结合大语言模型代理与案例推理的自动框架；SWE-agent 则通过自定义代理 - 计算机接口，增强模型自主解决软件工程任务的能力。",
+    "seconds": 1.1488,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 306,
+      "output_tokens": 48,
+      "total_tokens": 354,
+      "peak_input_tokens": 306,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Comparison",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 306,
+          "output_tokens": 48,
+          "estimated_input_tokens": 238
+        }
+      ]
+    }
+  },
+  "review": {
+    "result": {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "DS-Agent 提出结合大语言模型代理与案例推理的自动框架；SWE-agent 则通过自定义代理 - 计算机接口，增强模型自主解决软件工程任务的能力。",
+          "quotes": [
+            {
+              "citation": "[dsagent/dsagent:0001:528a8b8a7dde]",
+              "quote": "we present DS-Agent, a novel automatic framework that harnesses LLM agent and case-based reasoning (CBR)"
+            },
+            {
+              "citation": "[sweagent/sweagent:0001:5308922d1c1b]",
+              "quote": "we introduce SWE-agent: a system that facilitates LM agents to autonomously use computers to solve software engineering tasks. SWE-agent’s custom agent-computer interface (ACI) significantly enhances an agent’s ability"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "DS-Agent 框架与案例推理结合、SWE-agent 自定义接口增强能力的描述均有原文直接支持。",
+          "nli": {
+            "status": "ok",
+            "label": "entailment",
+            "scores": {
+              "entailment": 0.6969437003135681,
+              "neutral": 0.1519569307565689,
+              "contradiction": 0.1510993242263794
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "ms": 35
+      }
+    },
+    "seconds": 1.227,
+    "usage": {
+      "call_count": 1,
+      "reported_calls": 1,
+      "failed_calls": 0,
+      "input_tokens": 262,
+      "output_tokens": 48,
+      "total_tokens": 310,
+      "peak_input_tokens": 262,
+      "peak_input_estimated": false,
+      "calls": [
+        {
+          "stage": "Reviewer",
+          "model": "qwen3.5:4b",
+          "status": "ok",
+          "input_tokens": 262,
+          "output_tokens": 48,
+          "estimated_input_tokens": 182
+        }
+      ]
+    }
+  }
+}

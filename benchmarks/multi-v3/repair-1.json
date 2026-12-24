@@ -1,0 +1,63 @@
+{
+  "question": "比较 Self-RAG 和 Toolformer 的核心机制。它们如何利用外部信息？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "seconds": 5.172,
+  "events": [],
+  "diagnostic": [
+    {
+      "stage": "Reflect",
+      "status": "ok",
+      "decision": {
+        "sufficient": false,
+        "action": "clarify",
+        "missing_information": "NLU deterministic route",
+        "rewritten_query": "",
+        "reason": "NLU deterministic route",
+        "source": "deterministic_route"
+      },
+      "meta": {
+        "source": "deterministic_route"
+      }
+    }
+  ],
+  "answer": "请补充要检索的论文、方法或比较条件。",
+  "status": "degraded",
+  "references": [],
+  "usage": {
+    "call_count": 2,
+    "reported_calls": 1,
+    "failed_calls": 1,
+    "input_tokens": 592,
+    "output_tokens": 96,
+    "total_tokens": 688,
+    "peak_input_tokens": 2028,
+    "peak_input_estimated": true,
+    "calls": [
+      {
+        "stage": "Guardrails",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": 592,
+        "output_tokens": 96,
+        "estimated_input_tokens": 771,
+        "status": "completed",
+        "started_at": "2026-12-16T12:51:34.648081+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-16T12:51:39.168268+00:00"
+      },
+      {
+        "stage": "NLU",
+        "model": "qwen/qwen3.7-plus",
+        "input_tokens": null,
+        "output_tokens": null,
+        "estimated_input_tokens": 2028,
+        "status": "error",
+        "started_at": "2026-12-16T12:51:39.169478+00:00",
+        "attempt": 1,
+        "error_type": "PermissionDeniedError",
+        "http_status": 403,
+        "cause": "NoneType",
+        "ended_at": "2026-12-16T12:51:39.809533+00:00"
+      }
+    ]
+  }
+}

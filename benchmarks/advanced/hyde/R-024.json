@@ -1,0 +1,1 @@
+{"query": "Self-RAG 在实验中与哪些模型比较，取得了怎样的整体结果？", "text": "Self-RAG outperformed baseline models like LLaMA and GPT-3.5 in retrieval-augmented generation benchmarks, demonstrating superior accuracy and coherence across diverse tasks.", "ms": 662.6568000065163}

@@ -1,0 +1,330 @@
+{
+  "arm": "B",
+  "question": "比较 LATS 和 Reflexion 的核心机制。它们分别如何改进智能体决策？ 请分别说明两篇论文的方法或贡献，明确指出差异，并引用两篇论文。",
+  "status": "ok",
+  "answer": "## 研究摘要\n\nLATS将蒙特卡洛树搜索集成到语言模型智能体中，结合价值函数与自我反思实现更优探索与决策；Reflexion则将环境反馈转化为文本摘要作为额外上下文，帮助智能体从失败中学习。 [1] [2]\n\n## 跨论文比较\n\nLATS通过将蒙特卡洛树搜索集成到语言模型智能体中并结合LM驱动的价值函数与自我反思机制来改进决策，而Reflexion则通过将环境反馈转化为文本摘要形式的语言强化并作为额外上下文加入来帮助智能体从失败中学习。 [1] [2]\n\n## 论文发现\n\n**Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models**\n\nLATS通过将蒙特卡洛树搜索集成到语言模型智能体中，并结合LM驱动的价值函数与自我反思机制来实现更优的探索与决策。 [1]\n\n**Reflexion: language agents with verbal reinforcement learning**\n\nReflexion提出了一种语言强化方法，将环境中的二元或标量反馈转化为文本摘要形式的语言反馈并作为额外上下文加入，从而帮助智能体从过去的失败中学习。 [2]\n\n## 原文摘录\n\n[1] lats:0001:2b643613bc7e · Abstract\n\n> Abstract While language models (LMs) have shown potential across a range of decision-making tasks, their reliance on simple acting processes limits their broad deployment as autonomous agents. In this paper, we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning. By leveraging the in-context learning ability of LMs, we integrate Monte Carlo Tree Search into LATS to enable LMs as agents, along with LM-powered value functions and self-reflections for proficient exploration and enhanced decision-making.\n\n[2] reflexion:0003:0a8ad78f90dd · Introduction\n\n> These methods use LLMs to generate text and ‘actions‘ that can be used in API calls and executed in an environment. Since they rely on massive models with an enormous number of parameters, such approaches have been so far limited to using in-context examples as a way of teaching the agents, since more traditional optimization schemes like reinforcement learning with gradient descent require substantial amounts of compute and time. In this paper, we propose an alternative approach called Reflexion that uses verbal reinforcement to help agents learn from prior failings. Reflexion converts binary or scalar feedback from the environment into verbal feedback in the form of a textual summary, which is then added as additional context\n\n引用审核通过 4/4 条。范围仅限本地论文库。",
+  "action": "answer",
+  "references": [
+    {
+      "number": 1,
+      "paper_id": "lats",
+      "title": "Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models",
+      "chunk_ids": [
+        "lats:0001:2b643613bc7e"
+      ],
+      "source": "https://raw.githubusercontent.com/mlresearch/v235/main/assets/zhou24r/zhou24r.pdf"
+    },
+    {
+      "number": 2,
+      "paper_id": "reflexion",
+      "title": "Reflexion: language agents with verbal reinforcement learning",
+      "chunk_ids": [
+        "reflexion:0003:0a8ad78f90dd"
+      ],
+      "source": "https://proceedings.neurips.cc/paper_files/paper/2023/file/1b44b878bb782e6954cd888628510e90-Paper-Conference.pdf"
+    }
+  ],
+  "citations": [
+    "[lats/lats:0001:2b643613bc7e]",
+    "[reflexion/reflexion:0003:0a8ad78f90dd]"
+  ],
+  "stages": [
+    [
+      "Supervisor",
+      "ok",
+      0
+    ],
+    [
+      "Planner",
+      "ok",
+      1986
+    ],
+    [
+      "Search",
+      "ok",
+      397
+    ],
+    [
+      "Reading",
+      "ok",
+      2555
+    ],
+    [
+      "Comparison",
+      "ok",
+      2679
+    ],
+    [
+      "Writer",
+      "ok",
+      2097
+    ],
+    [
+      "Reviewer",
+      "ok",
+      5725
+    ],
+    [
+      "Writer",
+      "ok",
+      2608
+    ],
+    [
+      "Reviewer",
+      "ok",
+      2700
+    ]
+  ],
+  "audits": [
+    {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "LATS通过将蒙特卡洛树搜索集成到语言模型智能体中，并结合LM驱动的价值函数与自我反思机制来实现更优的探索与决策。",
+          "quotes": [
+            {
+              "citation": "[lats/lats:0001:2b643613bc7e]",
+              "quote": "Abstract While language models (LMs) have shown potential across a range of decision-making tasks, their reliance on simple acting processes limits their broad deployment as autonomous agents. In this paper, we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning. By leveraging the in-context learning ability of LMs, we integrate Monte Carlo Tree Search into LATS to enable LMs as agents, along with LM-powered value functions and self-reflections for proficient exploration and enhanced decision-making."
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文明确提及LATS集成蒙特卡洛树搜索、LM驱动价值函数与自我反思以实现探索与决策。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.36319833993911743,
+              "neutral": 0.4578358232975006,
+              "contradiction": 0.17896585166454315
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "Reflexion提出了一种语言强化方法，将环境中的二元或标量反馈转化为文本摘要形式的语言反馈并作为额外上下文加入，从而帮助智能体从过去的失败中学习。",
+          "quotes": [
+            {
+              "citation": "[reflexion/reflexion:0003:0a8ad78f90dd]",
+              "quote": "These methods use LLMs to generate text and ‘actions‘ that can be used in API calls and executed in an environment. Since they rely on massive models with an enormous number of parameters, such approaches have been so far limited to using in-context examples as a way of teaching the agents, since more traditional optimization schemes like reinforcement learning with gradient descent require substantial amounts of compute and time. In this paper, we propose an alternative approach called Reflexion that uses verbal reinforcement to help agents learn from prior failings. Reflexion converts binary or scalar feedback from the environment into verbal feedback in the form of a textual summary, which is then added as additional context"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "引文明确说明Reflexion将二元或标量反馈转化为文本摘要形式的语言反馈并作为额外上下文加入。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.29256412386894226,
+              "neutral": 0.4446563422679901,
+              "contradiction": 0.26277956366539
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "LATS通过将蒙特卡洛树搜索集成到语言模型智能体中并结合LM驱动的价值函数与自我反思机制来改进决策，而Reflexion则通过将环境反馈转化为文本摘要形式的语言强化并作为额外上下文加入来帮助智能体从失败中学习。",
+          "quotes": [
+            {
+              "citation": "[lats/lats:0001:2b643613bc7e]",
+              "quote": "Abstract While language models (LMs) have shown potential across a range of decision-making tasks, their reliance on simple acting processes limits their broad deployment as autonomous agents. In this paper, we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning. By leveraging the in-context learning ability of LMs, we integrate Monte Carlo Tree Search into LATS to enable LMs as agents, along with LM-powered value functions and self-reflections for proficient exploration and enhanced decision-making."
+            },
+            {
+              "citation": "[reflexion/reflexion:0003:0a8ad78f90dd]",
+              "quote": "These methods use LLMs to generate text and ‘actions‘ that can be used in API calls and executed in an environment. Since they rely on massive models with an enormous number of parameters, such approaches have been so far limited to using in-context examples as a way of teaching the agents, since more traditional optimization schemes like reinforcement learning with gradient descent require substantial amounts of compute and time. In this paper, we propose an alternative approach called Reflexion that uses verbal reinforcement to help agents learn from prior failings. Reflexion converts binary or scalar feedback from the environment into verbal feedback in the form of a textual summary, which is then added as additional context"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "两段引文分别完整支持LATS与Reflexion的描述，比较关系由各自独立引文共同支撑。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.2110036015510559,
+              "neutral": 0.41495954990386963,
+              "contradiction": 0.3740368187427521
+            }
+          }
+        },
+        {
+          "kind": "paper",
+          "text": "LATS学习结合树搜索、价值函数与自我反思的决策，Reflexion学习基于语言强化反馈从失败中改进的决策。",
+          "quotes": [
+            {
+              "citation": "[lats/lats:0001:2b643613bc7e]",
+              "quote": "Abstract While language models (LMs) have shown potential across a range of decision-making tasks, their reliance on simple acting processes limits their broad deployment as autonomous agents. In this paper, we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning. By leveraging the in-context learning ability of LMs, we integrate Monte Carlo Tree Search into LATS to enable LMs as agents, along with LM-powered value functions and self-reflections for proficient exploration and enhanced decision-making."
+            },
+            {
+              "citation": "[reflexion/reflexion:0003:0a8ad78f90dd]",
+              "quote": "These methods use LLMs to generate text and ‘actions‘ that can be used in API calls and executed in an environment. Since they rely on massive models with an enormous number of parameters, such approaches have been so far limited to using in-context examples as a way of teaching the agents, since more traditional optimization schemes like reinforcement learning with gradient descent require substantial amounts of compute and time. In this paper, we propose an alternative approach called Reflexion that uses verbal reinforcement to help agents learn from prior failings. Reflexion converts binary or scalar feedback from the environment into verbal feedback in the form of a textual summary, which is then added as additional context"
+            }
+          ],
+          "errors": [],
+          "supported": false,
+          "reason": "引文支持各组件描述，但“学习…的决策”表述无明文依据，原文为“实现更优探索与决策”。"
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 3,
+        "blocked": 0,
+        "advisory": 0,
+        "multi_quote_guard": false,
+        "ms": 57
+      }
+    },
+    {
+      "claims": [
+        {
+          "kind": "paper",
+          "text": "LATS将蒙特卡洛树搜索集成到语言模型智能体中，结合价值函数与自我反思实现更优探索与决策；Reflexion则将环境反馈转化为文本摘要作为额外上下文，帮助智能体从失败中学习。",
+          "quotes": [
+            {
+              "citation": "[lats/lats:0001:2b643613bc7e]",
+              "quote": "Abstract While language models (LMs) have shown potential across a range of decision-making tasks, their reliance on simple acting processes limits their broad deployment as autonomous agents. In this paper, we introduce Language Agent Tree Search (LATS) – the first general framework that synergizes the capabilities of LMs in reasoning, acting, and planning. By leveraging the in-context learning ability of LMs, we integrate Monte Carlo Tree Search into LATS to enable LMs as agents, along with LM-powered value functions and self-reflections for proficient exploration and enhanced decision-making."
+            },
+            {
+              "citation": "[reflexion/reflexion:0003:0a8ad78f90dd]",
+              "quote": "These methods use LLMs to generate text and ‘actions‘ that can be used in API calls and executed in an environment. Since they rely on massive models with an enormous number of parameters, such approaches have been so far limited to using in-context examples as a way of teaching the agents, since more traditional optimization schemes like reinforcement learning with gradient descent require substantial amounts of compute and time. In this paper, we propose an alternative approach called Reflexion that uses verbal reinforcement to help agents learn from prior failings. Reflexion converts binary or scalar feedback from the environment into verbal feedback in the form of a textual summary, which is then added as additional context"
+            }
+          ],
+          "errors": [],
+          "supported": true,
+          "reason": "LATS集成MCTS、价值函数与自我反思及Reflexion将环境反馈转为文本摘要均有引文明确支持。",
+          "nli": {
+            "status": "ok",
+            "label": "neutral",
+            "scores": {
+              "entailment": 0.2165650725364685,
+              "neutral": 0.4329719543457031,
+              "contradiction": 0.35046303272247314
+            }
+          }
+        }
+      ],
+      "nli": {
+        "mode": "guard",
+        "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+        "threshold": 0.85,
+        "checked": 1,
+        "blocked": 0,
+        "advisory": 0,
+        "multi_quote_guard": false,
+        "ms": 16
+      }
+    }
+  ],
+  "seconds": 20.747,
+  "usage": {
+    "call_count": 8,
+    "reported_calls": 8,
+    "failed_calls": 0,
+    "input_tokens": 6569,
+    "output_tokens": 453,
+    "total_tokens": 7022,
+    "peak_input_tokens": 1486,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Planner",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 776,
+        "output_tokens": 39,
+        "estimated_input_tokens": 846,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:32.003232+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:33.988468+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 961,
+        "output_tokens": 46,
+        "estimated_input_tokens": 1213,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:34.390505+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:38.721739+00:00"
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1148,
+        "output_tokens": 41,
+        "estimated_input_tokens": 1335,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:34.388085+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:38.930695+00:00"
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 592,
+        "output_tokens": 58,
+        "estimated_input_tokens": 758,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:38.931385+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:41.609864+00:00"
+      },
+      {
+        "stage": "Writer",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 668,
+        "output_tokens": 34,
+        "estimated_input_tokens": 876,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:41.610163+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:43.706501+00:00"
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 1486,
+        "output_tokens": 144,
+        "estimated_input_tokens": 1836,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:43.708126+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:49.374066+00:00"
+      },
+      {
+        "stage": "Writer",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 364,
+        "output_tokens": 53,
+        "estimated_input_tokens": 520,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:49.431502+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:52.039842+00:00"
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen/qwen3.8-max",
+        "input_tokens": 574,
+        "output_tokens": 38,
+        "estimated_input_tokens": 711,
+        "status": "completed",
+        "started_at": "2026-12-17T08:29:52.040215+00:00",
+        "attempt": 1,
+        "cached_input_tokens": 0,
+        "ended_at": "2026-12-17T08:29:54.723093+00:00"
+      }
+    ]
+  }
+}

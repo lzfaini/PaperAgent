@@ -1,0 +1,328 @@
+{
+  "turn_id": "turn-0000-198ac4f1",
+  "turn_index": 0,
+  "user_message": "比较 Self-RAG 和 Toolformer 如何学习在生成过程中使用外部信息？",
+  "status": "degraded",
+  "started_at": "2026-12-16T12:35:17.433853+00:00",
+  "ended_at": "2026-12-16T12:35:33.422845+00:00",
+  "stages": [
+    {
+      "stage": "Supervisor",
+      "status": "ok",
+      "started_at": "2026-12-16T12:35:17.447664+00:00",
+      "ended_at": "2026-12-16T12:35:17.447672+00:00",
+      "duration_ms": 0,
+      "input": null,
+      "output": {
+        "message": "本地研究，最多4篇、2个并行阅读任务",
+        "named": [
+          "selfrag",
+          "toolformer"
+        ]
+      },
+      "input_summary": "",
+      "output_summary": "{\"message\": \"本地研究，最多4篇、2个并行阅读任务\", \"named\": [\"selfrag\", \"toolformer\"]}",
+      "error": null,
+      "meta": {}
+    },
+    {
+      "stage": "Planner",
+      "status": "ok",
+      "started_at": "2026-12-16T12:35:18.700745+00:00",
+      "ended_at": "2026-12-16T12:35:18.700755+00:00",
+      "duration_ms": 1253.0,
+      "input": null,
+      "output": {
+        "message": "规划论文与检索词",
+        "result": {
+          "selfrag": "Self-RAG retrieval generation critique self-reflection",
+          "toolformer": "Toolformer language models teach themselves use tools"
+        }
+      },
+      "input_summary": "",
+      "output_summary": "{\"message\": \"规划论文与检索词\", \"result\": {\"selfrag\": \"Self-RAG retrieval generation critique self-reflection\", \"toolformer\": \"Toolformer language models teach themselves use tools\"}}",
+      "error": null,
+      "meta": {
+        "checkpoint": false
+      }
+    },
+    {
+      "stage": "Search",
+      "status": "ok",
+      "started_at": "2026-12-16T12:35:22.875863+00:00",
+      "ended_at": "2026-12-16T12:35:22.875877+00:00",
+      "duration_ms": 4175.0,
+      "input": null,
+      "output": {
+        "message": "按论文执行混合检索",
+        "result": {
+          "selfrag": [
+            "selfrag:0014:9e4625710596",
+            "selfrag:0004:6b66557d0f52",
+            "selfrag:0049:a88bf32e470e",
+            "selfrag:0000:4af3c6c27f5d",
+            "selfrag:0016:6f140ed27a9d"
+          ],
+          "toolformer": [
+            "toolformer:0001:3c577cb0e159",
+            "toolformer:0000:0a543dc3ce62",
+            "toolformer:0043:4ab4ea7d9918",
+            "toolformer:0008:59239e576457",
+            "toolformer:0048:509fbadbafdd"
+          ]
+        }
+      },
+      "input_summary": "",
+      "output_summary": "{\"message\": \"按论文执行混合检索\", \"result\": {\"selfrag\": [\"selfrag:0014:9e4625710596\", \"selfrag:0004:6b66557d0f52\", \"selfrag:0049:a88bf32e470e\", \"selfrag:0000:4af3c6c27f5d\", \"selfrag:0016:6f140ed27a9d\"], \"toolformer\": [\"toolformer:0001:3c577cb0e159\", \"toolformer:0000:0a543dc3ce62\", \"toolformer:0043:4ab4ea7d9918\", \"toolformer:0008:59239e576457\", \"toolformer:0048:509fbadbafdd\"]}}",
+      "error": null,
+      "meta": {
+        "checkpoint": false
+      }
+    },
+    {
+      "stage": "Reading",
+      "status": "ok",
+      "started_at": "2026-12-16T12:35:25.215433+00:00",
+      "ended_at": "2026-12-16T12:35:25.215446+00:00",
+      "duration_ms": 2339.3,
+      "input": null,
+      "output": {
+        "message": "并行阅读并定位原文",
+        "result": [
+          {
+            "pid": "selfrag",
+            "cid": "selfrag:0004:6b66557d0f52",
+            "quote": "This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an LLM’s generation quality, including its factual accuracy without hurting its versatility, via on-demand retrieval and self-reflection. We train an arbitrary LM in an end-to-end manner to learn to reflect on its own generation process given a task input by generating both task output and intermittent special tokens (i.e., reflection tokens). Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right). In particular, given an input prompt and preceding generations, SELF-RAG first determines if augmenting the continued generation with retrieved passages would be helpful.",
+            "finding": "SELF-RAG learns to reflect on its own generation process by generating both task output and intermittent special tokens (i.e., reflection tokens), which are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively.",
+            "ms": 1363
+          },
+          {
+            "pid": "toolformer",
+            "cid": "toolformer:0043:4ab4ea7d9918",
+            "quote": "The way these models learn to use tools can roughly be divided into two approaches: Either they rely on large amounts of human supervision (Komeili et al., 2022; Nakano et al., 2021; Thoppilan et al., 2022) or they work by prompting the language model in a few-shot setup tailored towards a specific task where it is known a priori which tools needs to be used (Gao et al., 2022; Lazaridou et al., 2022; Yao et al., 2022). In contrast, the self-supervised nature of Toolformer enables it to learn how and when to use tools without requiring a specific prompt that shows task-specific examples of how a tool could be used. Perhaps most closely related to our work is TALM (Parisi et al., 2022), an approach that uses a similar self-supervised objective for teaching a model to",
+            "finding": "与需要特定提示来展示工具使用示例的方法不同，Toolformer 的自监督性质使其能够在无需针对特定任务定制提示的情况下学习何时以及如何使用工具。",
+            "ms": 2334
+          }
+        ]
+      },
+      "input_summary": "",
+      "output_summary": "{\"message\": \"并行阅读并定位原文\", \"result\": [{\"cid\": \"selfrag:0004:6b66557d0f52\", \"finding\": \"SELF-RAG learns to reflect on its own generation process by generating both task output and intermittent special tokens (i.e., reflection tokens), which are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively.\", \"ms\": 1363, \"pid\": \"selfrag\", \"quote\": \"This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an…",
+      "error": null,
+      "meta": {
+        "checkpoint": false
+      }
+    },
+    {
+      "stage": "Comparison",
+      "status": "ok",
+      "started_at": "2026-12-16T12:35:26.180881+00:00",
+      "ended_at": "2026-12-16T12:35:26.180893+00:00",
+      "duration_ms": 965.3,
+      "input": null,
+      "output": {
+        "message": "对比方法和适用条件",
+        "result": "Self-RAG 通过生成包含检索和批判需求的特殊标记来在生成过程中进行自我反思以决定是否需要外部信息，而 Toolformer 则利用自监督机制学习何时及如何使用工具，无需依赖针对特定任务定制的提示示例。"
+      },
+      "input_summary": "",
+      "output_summary": "{\"message\": \"对比方法和适用条件\", \"result\": \"Self-RAG 通过生成包含检索和批判需求的特殊标记来在生成过程中进行自我反思以决定是否需要外部信息，而 Toolformer 则利用自监督机制学习何时及如何使用工具，无需依赖针对特定任务定制的提示示例。\"}",
+      "error": null,
+      "meta": {
+        "checkpoint": false
+      }
+    },
+    {
+      "stage": "Writer",
+      "status": "ok",
+      "started_at": "2026-12-16T12:35:27.156646+00:00",
+      "ended_at": "2026-12-16T12:35:27.156663+00:00",
+      "duration_ms": 975.7,
+      "input": null,
+      "output": {
+        "message": "撰写研究报告摘要",
+        "result": "两项研究均通过自监督机制使模型在生成过程中自主判断并调用外部资源，其中 Self-RAG 采用特殊标记进行自我反思以决定检索需求，而 Toolformer 则利用自监督目标学习工具使用策略。"
+      },
+      "input_summary": "",
+      "output_summary": "{\"message\": \"撰写研究报告摘要\", \"result\": \"两项研究均通过自监督机制使模型在生成过程中自主判断并调用外部资源，其中 Self-RAG 采用特殊标记进行自我反思以决定检索需求，而 Toolformer 则利用自监督目标学习工具使用策略。\"}",
+      "error": null,
+      "meta": {
+        "checkpoint": false
+      }
+    },
+    {
+      "stage": "Reviewer",
+      "status": "ok",
+      "started_at": "2026-12-16T12:35:33.422578+00:00",
+      "ended_at": "2026-12-16T12:35:33.422588+00:00",
+      "duration_ms": 6265.8,
+      "input": null,
+      "output": {
+        "message": "审核逐条结论与原文",
+        "result": {
+          "claims": [
+            {
+              "kind": "paper",
+              "text": "SELF-RAG learns to reflect on its own generation process by generating both task output and intermittent special tokens (i.e., reflection tokens), which are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively.",
+              "quotes": [
+                {
+                  "citation": "[selfrag/selfrag:0004:6b66557d0f52]",
+                  "quote": "This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an LLM’s generation quality, including its factual accuracy without hurting its versatility, via on-demand retrieval and self-reflection. We train an arbitrary LM in an end-to-end manner to learn to reflect on its own generation process given a task input by generating both task output and intermittent special tokens (i.e., reflection tokens). Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right). In particular, given an input prompt and preceding generations, SELF-RAG first determines if augmenting the continued generation with retrieved passages would be helpful."
+                }
+              ],
+              "errors": [],
+              "supported": true,
+              "reason": "原文明确提及生成特殊标记并分类为检索和批判，依据充分。",
+              "nli": {
+                "status": "ok",
+                "label": "entailment",
+                "scores": {
+                  "entailment": 0.7864800691604614,
+                  "neutral": 0.16220353543758392,
+                  "contradiction": 0.05131644755601883
+                }
+              }
+            },
+            {
+              "kind": "paper",
+              "text": "与需要特定提示来展示工具使用示例的方法不同，Toolformer 的自监督性质使其能够在无需针对特定任务定制提示的情况下学习何时以及如何使用工具。",
+              "quotes": [
+                {
+                  "citation": "[toolformer/toolformer:0043:4ab4ea7d9918]",
+                  "quote": "The way these models learn to use tools can roughly be divided into two approaches: Either they rely on large amounts of human supervision (Komeili et al., 2022; Nakano et al., 2021; Thoppilan et al., 2022) or they work by prompting the language model in a few-shot setup tailored towards a specific task where it is known a priori which tools needs to be used (Gao et al., 2022; Lazaridou et al., 2022; Yao et al., 2022). In contrast, the self-supervised nature of Toolformer enables it to learn how and when to use tools without requiring a specific prompt that shows task-specific examples of how a tool could be used. Perhaps most closely related to our work is TALM (Parisi et al., 2022), an approach that uses a similar self-supervised objective for teaching a model to"
+                }
+              ],
+              "errors": [],
+              "supported": true,
+              "reason": "原文指出 Toolformer 无需特定提示即可学习工具使用，依据充分。",
+              "nli": {
+                "status": "ok",
+                "label": "entailment",
+                "scores": {
+                  "entailment": 0.5802846550941467,
+                  "neutral": 0.30082160234451294,
+                  "contradiction": 0.11889377236366272
+                }
+              }
+            },
+            {
+              "kind": "paper",
+              "text": "Self-RAG 通过生成包含检索和批判需求的特殊标记来在生成过程中进行自我反思以决定是否需要外部信息，而 Toolformer 则利用自监督机制学习何时及如何使用工具，无需依赖针对特定任务定制的提示示例。",
+              "quotes": [
+                {
+                  "citation": "[selfrag/selfrag:0004:6b66557d0f52]",
+                  "quote": "This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an LLM’s generation quality, including its factual accuracy without hurting its versatility, via on-demand retrieval and self-reflection. We train an arbitrary LM in an end-to-end manner to learn to reflect on its own generation process given a task input by generating both task output and intermittent special tokens (i.e., reflection tokens). Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right). In particular, given an input prompt and preceding generations, SELF-RAG first determines if augmenting the continued generation with retrieved passages would be helpful."
+                },
+                {
+                  "citation": "[toolformer/toolformer:0043:4ab4ea7d9918]",
+                  "quote": "The way these models learn to use tools can roughly be divided into two approaches: Either they rely on large amounts of human supervision (Komeili et al., 2022; Nakano et al., 2021; Thoppilan et al., 2022) or they work by prompting the language model in a few-shot setup tailored towards a specific task where it is known a priori which tools needs to be used (Gao et al., 2022; Lazaridou et al., 2022; Yao et al., 2022). In contrast, the self-supervised nature of Toolformer enables it to learn how and when to use tools without requiring a specific prompt that shows task-specific examples of how a tool could be used. Perhaps most closely related to our work is TALM (Parisi et al., 2022), an approach that uses a similar self-supervised objective for teaching a model to"
+                }
+              ],
+              "errors": [],
+              "supported": true,
+              "reason": "原文分别描述了 Self-RAG 的反思机制与 Toolformer 的自监督特性，依据充分。",
+              "nli": {
+                "status": "ok",
+                "label": "entailment",
+                "scores": {
+                  "entailment": 0.6722021698951721,
+                  "neutral": 0.21907514333724976,
+                  "contradiction": 0.10872268676757812
+                }
+              }
+            },
+            {
+              "kind": "paper",
+              "text": "两项研究均通过自监督机制使模型在生成过程中自主判断并调用外部资源，其中 Self-RAG 采用特殊标记进行自我反思以决定检索需求，而 Toolformer 则利用自监督目标学习工具使用策略。",
+              "quotes": [
+                {
+                  "citation": "[selfrag/selfrag:0004:6b66557d0f52]",
+                  "quote": "This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an LLM’s generation quality, including its factual accuracy without hurting its versatility, via on-demand retrieval and self-reflection. We train an arbitrary LM in an end-to-end manner to learn to reflect on its own generation process given a task input by generating both task output and intermittent special tokens (i.e., reflection tokens). Reflection tokens are categorized into retrieval and critique tokens to indicate the need for retrieval and its generation quality respectively (Figure 1 right). In particular, given an input prompt and preceding generations, SELF-RAG first determines if augmenting the continued generation with retrieved passages would be helpful."
+                },
+                {
+                  "citation": "[toolformer/toolformer:0043:4ab4ea7d9918]",
+                  "quote": "The way these models learn to use tools can roughly be divided into two approaches: Either they rely on large amounts of human supervision (Komeili et al., 2022; Nakano et al., 2021; Thoppilan et al., 2022) or they work by prompting the language model in a few-shot setup tailored towards a specific task where it is known a priori which tools needs to be used (Gao et al., 2022; Lazaridou et al., 2022; Yao et al., 2022). In contrast, the self-supervised nature of Toolformer enables it to learn how and when to use tools without requiring a specific prompt that shows task-specific examples of how a tool could be used. Perhaps most closely related to our work is TALM (Parisi et al., 2022), an approach that uses a similar self-supervised objective for teaching a model to"
+                }
+              ],
+              "errors": [],
+              "supported": false,
+              "reason": "Self-RAG 依赖特殊标记而非通用自监督目标进行判断，Toolformer 虽用自监督但非通过生成特殊标记实现，两者机制不同，原文未支持‘均通过自监督机制使模型...自主判断’这一共同点的描述。"
+            }
+          ],
+          "nli": {
+            "mode": "guard",
+            "revision": "0a71e92a985b6e1ad1828cf67ce9c459639c1dca",
+            "threshold": 0.85,
+            "checked": 3,
+            "blocked": 0,
+            "ms": 3620
+          }
+        }
+      },
+      "input_summary": "",
+      "output_summary": "{\"message\": \"审核逐条结论与原文\", \"result\": {\"claims\": [{\"errors\": [], \"kind\": \"paper\", \"nli\": {\"label\": \"entailment\", \"scores\": {\"contradiction\": 0.05131644755601883, \"entailment\": 0.7864800691604614, \"neutral\": 0.16220353543758392}, \"status\": \"ok\"}, \"quotes\": [{\"citation\": \"[selfrag/selfrag:0004:6b66557d0f52]\", \"quote\": \"This work introduces Self-Reflective Retrieval-augmented Generation (SELF-RAG) to improve an LLM’s generation quality, including its factual accuracy without hurting its versatility, …",
+      "error": null,
+      "meta": {
+        "checkpoint": false
+      }
+    }
+  ],
+  "usage": {
+    "call_count": 6,
+    "reported_calls": 6,
+    "failed_calls": 0,
+    "input_tokens": 4970,
+    "output_tokens": 482,
+    "total_tokens": 5452,
+    "peak_input_tokens": 1519,
+    "peak_input_estimated": false,
+    "calls": [
+      {
+        "stage": "Planner",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 520,
+        "output_tokens": 74,
+        "estimated_input_tokens": 462
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 842,
+        "output_tokens": 62,
+        "estimated_input_tokens": 857
+      },
+      {
+        "stage": "Reading",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 811,
+        "output_tokens": 49,
+        "estimated_input_tokens": 791
+      },
+      {
+        "stage": "Comparison",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 609,
+        "output_tokens": 61,
+        "estimated_input_tokens": 598
+      },
+      {
+        "stage": "Writer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 669,
+        "output_tokens": 60,
+        "estimated_input_tokens": 690
+      },
+      {
+        "stage": "Reviewer",
+        "model": "qwen3.5:4b",
+        "status": "ok",
+        "input_tokens": 1519,
+        "output_tokens": 176,
+        "estimated_input_tokens": 1590
+      }
+    ]
+  }
+}
